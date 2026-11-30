@@ -704,14 +704,18 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Battery_Management:MCP73832-2-OT"
+		(symbol "AO3400A_1"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -7.62 6.35 0)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -721,8 +725,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "MCP73832-2-OT"
-				(at 1.27 6.35 0)
+			(property "Value" "AO3400A"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -732,8 +736,8 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 1.27 -6.35 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -745,8 +749,8 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf"
-				(at 0 -18.796 0)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -754,9 +758,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Description" "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Open-Drain Status Output, in SOT23-5 package"
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -767,7 +772,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "battery charger lithium"
+			(property "ki_keywords" "N-Channel MOSFET"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -789,10 +794,317 @@
 					)
 				)
 			)
-			(symbol "MCP73832-2-OT_0_1"
+			(symbol "AO3400A_1_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3400A_1_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Battery_Management:LTC4054ES5-4.2"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.842 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LTC4054ES5-4.2"
+				(at 1.524 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-5"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/405442xf.pdf"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Constant-current/constant-voltage linear charger for single cell lithium-ion batteries with 2.9V Trickle Charge, 4.5V to 6.5V VDD, -40 to +85 degree Celsius, TSOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Constant-current constant-voltage linear charger single cell lithium-ion battery"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TSOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LTC4054ES5-4.2_0_1"
 				(rectangle
 					(start -7.62 5.08)
-					(end 7.62 -5.08)
+					(end 7.62 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -802,11 +1114,11 @@
 					)
 				)
 			)
-			(symbol "MCP73832-2-OT_1_1"
+			(symbol "LTC4054ES5-4.2_1_1"
 				(pin open_collector line
-					(at 10.16 -2.54 180)
+					(at -10.16 0 0)
 					(length 2.54)
-					(name "STAT"
+					(name "~{CHRG}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -822,9 +1134,9 @@
 					)
 				)
 				(pin power_in line
-					(at 0 -7.62 90)
+					(at 0 -10.16 90)
 					(length 2.54)
-					(name "V_{SS}"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -840,9 +1152,9 @@
 					)
 				)
 				(pin power_out line
-					(at 10.16 2.54 180)
+					(at 10.16 0 180)
 					(length 2.54)
-					(name "V_{BAT}"
+					(name "BAT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -860,7 +1172,7 @@
 				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
-					(name "V_{DD}"
+					(name "V_{CC}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -875,7 +1187,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -10.16 -2.54 0)
 					(length 2.54)
 					(name "PROG"
@@ -12935,6 +13247,106 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_1_1")
+			(embedded_fonts no)
+		)
 		(symbol "Memory_Flash:W25Q128JVS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -18473,321 +18885,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Si1308EDL"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Si1308EDL"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/63399/si1308edl.pdf"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "30V Vds, 1.4A Id, N-Channel MOSFET, SC-70"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "N-Channel MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?323*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Si1308EDL_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Si1308EDL_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "VBUS_1"
 			(power global)
 			(pin_numbers
@@ -20641,6 +20738,17 @@
 		)
 		(uuid "6b8fe744-c6c9-4b0b-b1d0-f8d0c99550fb")
 	)
+	(text "Notes\n- Circuit: GDEY029T94-FL03 datasheet, section 12.\n- Q4: AO3400A in place of Si1308EDL; it meets the listed limits.\n- C23-C32 are rated 25 V or more.\n- J4 pin 8 low selects 4-wire SPI.\n- J4: pin 1 must meet pad 1 of the cable."
+		(exclude_from_sim no)
+		(at 106.68 196.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "71711b2e-c310-40a0-a871-9496db815ce9")
+	)
 	(text "USB detect"
 		(exclude_from_sim no)
 		(at 327.66 165.1 0)
@@ -20767,17 +20875,6 @@
 			(justify left top)
 		)
 		(uuid "ef9b841e-f3ad-46f5-a327-02392346ed72")
-	)
-	(text "Notes\n- Circuit: GDEY029T94-FL03 datasheet, section 12.\n- C23-C32 are rated 25 V or more.\n- J4 pin 8 low selects 4-wire SPI.\n- J4: pin 1 must meet pad 1 of the cable."
-		(exclude_from_sim no)
-		(at 106.68 196.85 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "f3808728-3a21-49b0-a822-4c954ead7431")
 	)
 	(junction
 		(at 241.3 271.78)
@@ -21146,12 +21243,28 @@
 		(uuid "fe1e2da1-65b9-4596-9819-801e588f5123")
 	)
 	(no_connect
+		(at 190.5 144.78)
+		(uuid "0748c567-6243-4cf6-be3f-452d70a98b41")
+	)
+	(no_connect
+		(at 190.5 137.16)
+		(uuid "3bafcb00-e980-4560-b70a-e8e48ab3e575")
+	)
+	(no_connect
+		(at 190.5 78.74)
+		(uuid "46eb1de0-666e-480e-8374-482be2109856")
+	)
+	(no_connect
 		(at 264.16 261.62)
 		(uuid "481e5b06-6a3b-4cb1-81c8-9cc96a117cbb")
 	)
 	(no_connect
 		(at 175.26 220.98)
 		(uuid "50d63f4e-88f3-4d71-9bfe-4bf12692191a")
+	)
+	(no_connect
+		(at 190.5 73.66)
+		(uuid "649879b2-0547-4cb3-9055-76f4890a3a8b")
 	)
 	(no_connect
 		(at 243.84 78.74)
@@ -21166,20 +21279,68 @@
 		(uuid "81bd3e52-eb2d-4f87-a80f-024f406dbcf2")
 	)
 	(no_connect
+		(at 190.5 119.38)
+		(uuid "883057e2-1c51-4f6d-b8a6-54a8e967d408")
+	)
+	(no_connect
 		(at 175.26 208.28)
 		(uuid "8a654df6-99ef-4293-9f0f-fd5744c6b4d6")
+	)
+	(no_connect
+		(at 190.5 86.36)
+		(uuid "8b991953-0630-4ae7-8720-476e5dfe70d2")
+	)
+	(no_connect
+		(at 190.5 101.6)
+		(uuid "8e8a2ffa-24b3-471b-adbe-2a482166cb3f")
+	)
+	(no_connect
+		(at 190.5 116.84)
+		(uuid "96d76bca-8874-4213-b2f6-314c6dce7cab")
+	)
+	(no_connect
+		(at 190.5 124.46)
+		(uuid "a5f13057-9121-4e9e-8ece-228905db36e3")
+	)
+	(no_connect
+		(at 190.5 147.32)
+		(uuid "a8125da5-8a4c-4605-878f-52139ea5b15c")
 	)
 	(no_connect
 		(at 175.26 254)
 		(uuid "b3e05c11-b88a-4efa-a790-ae790de0fed5")
 	)
 	(no_connect
+		(at 190.5 121.92)
+		(uuid "bd644e30-1c3a-4618-bcb0-44c0c35b4eaa")
+	)
+	(no_connect
 		(at 175.26 215.9)
 		(uuid "be828bb6-e23c-4cc3-8496-e9a9dea31eab")
 	)
 	(no_connect
+		(at 190.5 127)
+		(uuid "cf27e804-289f-4148-b2ea-8a6c8b2fcc7d")
+	)
+	(no_connect
+		(at 190.5 76.2)
+		(uuid "ded53894-e67c-4139-90b3-22b48e2d86cb")
+	)
+	(no_connect
+		(at 190.5 114.3)
+		(uuid "e9914f3f-be38-4c61-acf6-eb7a843b3f89")
+	)
+	(no_connect
 		(at 175.26 223.52)
 		(uuid "edfeb8ec-a308-48fb-b7d2-f3190ac45bfb")
+	)
+	(no_connect
+		(at 190.5 83.82)
+		(uuid "fe3bfcdd-1bac-413e-ab22-c9e4e7610131")
+	)
+	(no_connect
+		(at 190.5 149.86)
+		(uuid "ffffe84d-a4d5-4328-a5fc-2ffd8531d0f7")
 	)
 	(wire
 		(pts
@@ -21210,16 +21371,6 @@
 			(type default)
 		)
 		(uuid "023c006a-10ae-4fba-9dc5-b875fdad687d")
-	)
-	(wire
-		(pts
-			(xy 233.68 137.16) (xy 233.68 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03877769-465e-42b2-b90b-00fc8eba4e02")
 	)
 	(wire
 		(pts
@@ -21440,16 +21591,6 @@
 			(type default)
 		)
 		(uuid "1dca470d-d930-4164-8a5f-e3517fcd8115")
-	)
-	(wire
-		(pts
-			(xy 190.5 114.3) (xy 193.04 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1de623e5-b14b-4801-bebb-4285f15bb79a")
 	)
 	(wire
 		(pts
@@ -21733,6 +21874,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 96.52) (xy 193.04 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36b1d066-7544-4348-86a2-b3584afc2b9b")
+	)
+	(wire
+		(pts
 			(xy 76.2 220.98) (xy 76.2 228.6)
 		)
 		(stroke
@@ -21740,6 +21891,16 @@
 			(type default)
 		)
 		(uuid "37d02c54-851e-43a9-985d-af70276352ae")
+	)
+	(wire
+		(pts
+			(xy 190.5 88.9) (xy 193.04 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38ee9de3-0d2c-44d0-b271-70993e46ce6e")
 	)
 	(wire
 		(pts
@@ -21963,16 +22124,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 119.38) (xy 193.04 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "598ec446-afd9-4535-bba7-4185abd5945c")
-	)
-	(wire
-		(pts
 			(xy 104.14 127) (xy 104.14 132.08)
 		)
 		(stroke
@@ -22053,13 +22204,13 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 132.08) (xy 251.46 132.08)
+			(xy 190.5 93.98) (xy 193.04 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6111398d-e4c6-4ef1-a980-52b069a56bdd")
+		(uuid "619a4650-7896-4ff4-ad36-d7d608705571")
 	)
 	(wire
 		(pts
@@ -22143,16 +22294,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 121.92) (xy 193.04 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "686f7232-06ff-434d-bbaf-0e74c063756c")
-	)
-	(wire
-		(pts
 			(xy 86.36 35.56) (xy 96.52 35.56)
 		)
 		(stroke
@@ -22170,6 +22311,16 @@
 			(type default)
 		)
 		(uuid "6a7912a9-f1c2-4962-b48c-c790248428a6")
+	)
+	(wire
+		(pts
+			(xy 223.52 132.08) (xy 251.46 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ae19cb8-ed84-458b-8861-618db23aaaa7")
 	)
 	(wire
 		(pts
@@ -22303,6 +22454,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 137.16) (xy 223.52 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f87b9b-dbc1-40a6-9952-94c30d589fb6")
+	)
+	(wire
+		(pts
 			(xy 175.26 264.16) (xy 172.72 264.16)
 		)
 		(stroke
@@ -22383,16 +22544,6 @@
 	)
 	(wire
 		(pts
-			(xy 261.62 144.78) (xy 266.7 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80edca4c-4eae-4509-9732-25d1fd67749b")
-	)
-	(wire
-		(pts
 			(xy 243.84 48.26) (xy 251.46 48.26)
 		)
 		(stroke
@@ -22413,16 +22564,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 132.08) (xy 251.46 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84f3f004-f6d5-486f-b6ae-c8935ff0d1f3")
-	)
-	(wire
-		(pts
 			(xy 226.06 187.96) (xy 223.52 187.96)
 		)
 		(stroke
@@ -22440,6 +22581,16 @@
 			(type default)
 		)
 		(uuid "8721afc4-81a7-4528-b96d-ea7544b6ead5")
+	)
+	(wire
+		(pts
+			(xy 190.5 81.28) (xy 193.04 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8928a067-c5f7-4f24-9e48-7f7e69b69ec6")
 	)
 	(wire
 		(pts
@@ -22583,16 +22734,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 127) (xy 193.04 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9514a601-8855-4805-ab87-e76df33a9221")
-	)
-	(wire
-		(pts
 			(xy 175.26 63.5) (xy 177.8 63.5)
 		)
 		(stroke
@@ -22703,16 +22844,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 124.46) (xy 193.04 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e4b05ef-bffc-41a8-bd19-1c85c82dd370")
-	)
-	(wire
-		(pts
 			(xy 391.16 203.2) (xy 391.16 205.74)
 		)
 		(stroke
@@ -22730,6 +22861,16 @@
 			(type default)
 		)
 		(uuid "a0069707-eaaf-4462-9044-6e4d7c1c6aa3")
+	)
+	(wire
+		(pts
+			(xy 190.5 99.06) (xy 193.04 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a043e1d0-4a41-43c9-a900-d56e4a4d11a7")
 	)
 	(wire
 		(pts
@@ -22873,6 +23014,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 91.44) (xy 193.04 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae59c8b8-009f-4ef9-ad3e-f51864dbf4dd")
+	)
+	(wire
+		(pts
 			(xy 175.26 35.56) (xy 185.42 35.56)
 		)
 		(stroke
@@ -22900,16 +23051,6 @@
 			(type default)
 		)
 		(uuid "b1a431d1-fe18-4714-8412-ab45f89cc173")
-	)
-	(wire
-		(pts
-			(xy 241.3 144.78) (xy 241.3 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2bdbd2b-ec9f-4449-9859-1f5e9381ce25")
 	)
 	(wire
 		(pts
@@ -23463,6 +23604,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 139.7) (xy 236.22 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb0ff635-64e4-438a-8ce2-cc2eb95da992")
+	)
+	(wire
+		(pts
 			(xy 119.38 127) (xy 119.38 128.27)
 		)
 		(stroke
@@ -23470,6 +23621,16 @@
 			(type default)
 		)
 		(uuid "ebd8085e-0088-4db4-946f-9a27d951b821")
+	)
+	(wire
+		(pts
+			(xy 241.3 142.24) (xy 241.3 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec30df68-b158-406f-92ab-0a7b16738c1f")
 	)
 	(wire
 		(pts
@@ -23540,16 +23701,6 @@
 			(type default)
 		)
 		(uuid "efc8a75e-b703-4a6d-a207-ac54ddd8c281")
-	)
-	(wire
-		(pts
-			(xy 190.5 116.84) (xy 193.04 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f182fe39-edfb-44ba-81dc-2355ca655bf2")
 	)
 	(wire
 		(pts
@@ -23791,25 +23942,15 @@
 		)
 		(uuid "ffde34d8-15a8-4a12-b7ea-6672e2a40377")
 	)
-	(label "EPD_MOSI"
-		(at 193.04 121.92 0)
+	(label "EPD_BUSY"
+		(at 193.04 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "0338061f-d46d-4429-a84d-18fc155f3d31")
-	)
-	(label "EPD_CS"
-		(at 193.04 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0875715d-3e46-4770-98f8-6153769e1624")
+		(uuid "00d28cb3-043d-4b08-b60f-8ae3c83c277e")
 	)
 	(label "USB_C_D+"
 		(at 254 66.04 0)
@@ -23871,16 +24012,6 @@
 		)
 		(uuid "2157f7f3-7129-49c7-a812-ad4782215781")
 	)
-	(label "EPD_DC"
-		(at 193.04 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "252bae27-9e6a-49c3-b7e4-8a152ec2a8d5")
-	)
 	(label "SWDIO"
 		(at 96.52 165.1 0)
 		(effects
@@ -23921,16 +24052,6 @@
 		)
 		(uuid "408df9d4-6941-4257-a279-8fc73f520795")
 	)
-	(label "EPD_RST"
-		(at 193.04 127 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40b5fa18-f0fd-4920-8700-4fc6a7e67b83")
-	)
 	(label "VBUS_SENSE"
 		(at 193.04 134.62 0)
 		(effects
@@ -23950,6 +24071,16 @@
 			(justify right bottom)
 		)
 		(uuid "44d5b4f7-2e65-48a2-b11b-b2e5845293b5")
+	)
+	(label "EPD_CS"
+		(at 193.04 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4cbd8d4e-a19d-47b3-94a9-0e7e425ef043")
 	)
 	(label "EPD_VDD"
 		(at 66.04 261.62 0)
@@ -24031,6 +24162,16 @@
 		)
 		(uuid "6d100661-707a-47c2-ac16-40340048eba7")
 	)
+	(label "CHG_STAT"
+		(at 236.22 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "70dc0e86-1752-417b-971c-cc1f582c9f56")
+	)
 	(label "QSPI_SD0"
 		(at 104.14 111.76 0)
 		(effects
@@ -24091,6 +24232,16 @@
 		)
 		(uuid "8581268b-aed8-441e-9e51-4a739d2419d7")
 	)
+	(label "EPD_MOSI"
+		(at 193.04 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "85cfbec9-5918-4ea5-989d-04bf5577efc1")
+	)
 	(label "EPD_RST"
 		(at 172.72 231.14 180)
 		(effects
@@ -24100,6 +24251,16 @@
 			(justify right bottom)
 		)
 		(uuid "870ea54f-aa32-4cea-ad03-440c908361f6")
+	)
+	(label "EPD_SCK"
+		(at 193.04 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8716a2f8-dae4-44b2-8739-1312505cfa1b")
 	)
 	(label "EPD_SCK"
 		(at 172.72 238.76 180)
@@ -24241,16 +24402,6 @@
 		)
 		(uuid "bbe13644-1677-434c-b9c0-9546b2a58df8")
 	)
-	(label "EPD_SCK"
-		(at 193.04 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c33580bd-ebf2-4001-b3d8-339b9131d7c5")
-	)
 	(label "PREVGL"
 		(at 99.06 205.74 0)
 		(effects
@@ -24300,6 +24451,16 @@
 			(justify right bottom)
 		)
 		(uuid "d112d9f9-8e0f-4f8f-85f5-f0c3d0a8475c")
+	)
+	(label "EPD_DC"
+		(at 193.04 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d315b7a9-b460-41a0-a404-74ab8b2ca756")
 	)
 	(label "SWDIO"
 		(at 134.62 147.32 180)
@@ -24381,16 +24542,6 @@
 		)
 		(uuid "df566d1d-4306-422e-97f5-261fa329cd14")
 	)
-	(label "EPD_BUSY"
-		(at 193.04 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e188287b-b415-49f1-b9b4-463421dc16ff")
-	)
 	(label "CHG_STAT"
 		(at 193.04 132.08 0)
 		(effects
@@ -24411,16 +24562,6 @@
 		)
 		(uuid "e593d6f0-449a-43fb-8036-d2e2237a050b")
 	)
-	(label "CHG_STAT"
-		(at 266.7 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e612f565-acbd-424b-9f21-f7e2d1051cb2")
-	)
 	(label "VBUS_SENSE"
 		(at 223.52 187.96 180)
 		(effects
@@ -24430,6 +24571,16 @@
 			(justify right bottom)
 		)
 		(uuid "e9926de4-7e2c-421c-9e2a-6eca7ef4f97d")
+	)
+	(label "EPD_RST"
+		(at 193.04 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eb972d2b-5265-4486-851f-6527a703397c")
 	)
 	(label "BAT_SENSE"
 		(at 193.04 142.24 0)
@@ -24677,6 +24828,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25768"
+			(at 378.46 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "08822347-3257-4601-a58a-f8adf8552c84")
 		)
@@ -24687,6 +24849,75 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Mechanical:MountingHole")
+		(lib_id "Mechanical:MountingHole")
+		(at 50.8 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "0adc07c8-857c-4d94-8737-f52bfc1b866e")
+		(property "Reference" "H3"
+			(at 50.8 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 50.8 177.165 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 50.8 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "koireader"
+				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -25634,6 +25865,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2128"
+			(at 353.06 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ccc40cd6-45e3-4d8f-af24-6fd81b09b648")
 		)
@@ -25728,6 +25970,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 241.3 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 241.3 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -25916,6 +26169,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C82942"
+			(at 274.32 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3f55b872-1960-44b1-8488-881fd3453a17")
 		)
@@ -25935,118 +26199,6 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Battery_Management:MCP73832-2-OT")
-		(at 251.46 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "276575d2-53cb-489d-9542-886f1720ec4a")
-		(property "Reference" "U4"
-			(at 243.84 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MCP73832T-2ACI/OT"
-			(at 252.73 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 251.46 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf"
-			(at 251.46 161.036 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Open-Drain Status Output, in SOT23-5 package"
-			(at 251.46 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "MCP73832T-2ACI/OT"
-			(at 251.46 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Microchip"
-			(at 251.46 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b4f96d1f-edf9-4b8c-b04f-45ac4fabf8b7")
-		)
-		(pin "2"
-			(uuid "f0045712-df93-4dcc-9aca-31559adc45f8")
-		)
-		(pin "3"
-			(uuid "6062b1b9-e168-4641-88dd-7f79c8136a7c")
-		)
-		(pin "4"
-			(uuid "20dc6790-59b4-4350-9246-fe5b4561828a")
-		)
-		(pin "5"
-			(uuid "b5224b25-7d66-4922-89cc-e9d2dcb981e4")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -26285,6 +26437,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 368.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 368.3 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -26553,6 +26716,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 116.84 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "67776b71-a9cc-457b-b356-ebfc0defd9de")
 		)
@@ -26607,6 +26781,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 107.95 266.7 0)
@@ -26635,12 +26814,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 107.95 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 107.95 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "0faca1b1-7112-4335-a53f-bdaa759023b1")
@@ -26736,7 +26936,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x01")
 		(lib_id "Connector_Generic:Conn_01x01")
 		(at 312.42 147.32 0)
 		(unit 1)
@@ -26774,6 +26973,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 312.42 147.32 0)
@@ -26888,7 +27092,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic_MountingPin:Conn_01x06_MountingPin")
 		(lib_id "Connector_Generic_MountingPin:Conn_01x06_MountingPin")
 		(at 269.24 261.62 0)
 		(unit 1)
@@ -26924,6 +27127,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 269.24 261.62 0)
@@ -26952,12 +27160,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Hirose"
 			(at 269.24 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C224194"
+			(at 269.24 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "29b9a87d-1c9b-48ef-8716-791eaf307c9c")
@@ -27066,6 +27295,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 368.3 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -27248,7 +27488,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic:Conn_01x01")
 		(lib_id "Connector_Generic:Conn_01x01")
 		(at 312.42 139.7 0)
 		(unit 1)
@@ -27286,6 +27525,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 312.42 139.7 0)
@@ -27487,6 +27731,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25768"
+			(at 378.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f8a8bb1-b783-4848-86fd-de43c58fd588")
 		)
@@ -27590,6 +27845,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 147.32 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c9405a1f-d8b0-4517-a78a-7bd21a7fc1ce")
 		)
@@ -27606,7 +27872,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Connector_Generic_MountingPin:Conn_01x24_MountingPin")
 		(lib_id "Connector_Generic_MountingPin:Conn_01x24_MountingPin")
 		(at 180.34 236.22 0)
 		(unit 1)
@@ -27642,6 +27907,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 180.34 236.22 0)
@@ -27670,12 +27940,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Hirose"
 			(at 180.34 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C324726"
+			(at 180.34 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a38f6f87-865c-4b37-ae9e-8576f495189d")
@@ -27762,99 +28053,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:Si1308EDL")
-		(lib_id "Transistor_FET:Si1308EDL")
-		(at 73.66 233.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b65a373-c695-4acf-8e0c-a6bdf1314715")
-		(property "Reference" "Q4"
-			(at 78.7 232.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Si1308EDL"
-			(at 78.7 234.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 73.66 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/63399/si1308edl.pdf"
-			(at 78.74 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "30V Vds, 1.4A Id, N-Channel MOSFET, SC-70"
-			(at 73.66 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SI1308EDL-T1-GE3"
-			(at 73.66 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Manufacturer" "Vishay"
-			(at 73.66 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(pin "1"
-			(uuid "2ab3116b-b3c1-481a-8376-abd0b3596c4a")
-		)
-		(pin "2"
-			(uuid "38525eb2-80c2-4024-a10b-f025b5fa2dd4")
-		)
-		(pin "3"
-			(uuid "7eb2123f-caee-4a92-a0f2-0b027b642e26")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "Q4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 195.58 40.64 0)
 		(unit 1)
@@ -27932,6 +28130,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 195.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 195.58 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -28033,6 +28242,17 @@
 			)
 		)
 		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+			(at 228.6 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
 			(at 228.6 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -28225,6 +28445,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25768"
+			(at 378.46 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d992d2b3-fafb-4e33-8d53-76ad7e1e3000")
 		)
@@ -28318,6 +28549,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 127 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 127 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -28431,6 +28673,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 185.42 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7df8f409-d89d-4bf1-bd71-8866e6b8f420")
 		)
@@ -28525,6 +28778,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 289.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
 			(at 289.56 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -28816,11 +29080,16 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 45.72 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 45.72 223.52 0)
@@ -28844,17 +29113,38 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61E475KE11D"
+		(property "MPN" "CL21A475KAQNNNE"
 			(at 45.72 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung"
 			(at 45.72 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 45.72 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "9eaa8050-ef1c-4a4f-8605-7425283b0e30")
@@ -28874,7 +29164,7 @@
 	(symbol
 		(lib_name "C_Small_2")
 		(lib_id "Device:C_Small")
-		(at 233.68 139.7 0)
+		(at 223.52 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28884,29 +29174,29 @@
 		(dnp no)
 		(uuid "45adfed9-aea2-450b-9afc-542a6dde3bea")
 		(property "Reference" "C17"
-			(at 233.934 137.922 0)
+			(at 222 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 233.934 141.732 0)
+			(at 222 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 233.68 139.7 0)
+			(at 223.52 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28917,7 +29207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 139.7 0)
+			(at 223.52 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28928,7 +29218,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 233.68 149.86 0)
+			(at 223.52 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28939,7 +29229,7 @@
 			)
 		)
 		(property "MPN" "CL10A475KO8NNNC"
-			(at 233.68 139.7 0)
+			(at 223.52 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28950,7 +29240,18 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
-			(at 233.68 139.7 0)
+			(at 223.52 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
+			(at 223.52 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -29064,6 +29365,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 251.46 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7edad081-0abf-4e94-84c6-0d2ea31d2878")
 		)
@@ -29156,6 +29468,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 256.54 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
 			(at 256.54 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -29530,6 +29853,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 52.07 266.7 0)
@@ -29558,12 +29886,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 52.07 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 52.07 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "13fffab9-66e1-4fdd-9773-4e8156c53968")
@@ -29601,7 +29950,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "27pF"
 			(at 115.4 140.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29644,7 +29993,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG150J500NT"
+		(property "MPN" "0402CG270J500NT"
 			(at 109.22 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -29656,6 +30005,17 @@
 			)
 		)
 		(property "Manufacturer" "FH"
+			(at 109.22 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1557"
 			(at 109.22 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -29760,6 +30120,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 340.36 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 340.36 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -30016,6 +30387,17 @@
 			)
 		)
 		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+			(at 353.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
 			(at 353.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -30285,6 +30667,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 391.16 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16e49d65-2ac4-4841-b3f1-2e568be54bfa")
 		)
@@ -30398,7 +30791,7 @@
 				)
 			)
 		)
-		(property "Value" "15pF"
+		(property "Value" "27pF"
 			(at 113.03 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30441,7 +30834,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402CG150J500NT"
+		(property "MPN" "0402CG270J500NT"
 			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
@@ -30453,6 +30846,17 @@
 			)
 		)
 		(property "Manufacturer" "FH"
+			(at 109.22 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1557"
 			(at 109.22 127 0)
 			(hide yes)
 			(show_name no)
@@ -30509,7 +30913,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -30542,7 +30946,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF270JTCE"
+		(property "MPN" "0603WAF270JT5E"
 			(at 127 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -30554,6 +30958,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25190"
 			(at 127 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -30665,6 +31080,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2128"
+			(at 353.06 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e2d13afa-b152-4547-8710-ae39e86431f5")
 		)
@@ -30675,6 +31101,129 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Battery_Management:LTC4054ES5-4.2")
+		(at 251.46 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66495f2d-4a71-47fc-9516-0cb79c64b3dd")
+		(property "Reference" "U4"
+			(at 243.84 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TP4054"
+			(at 259.08 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 251.46 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/405442xf.pdf"
+			(at 251.46 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Constant-current/constant-voltage linear charger for single cell lithium-ion batteries with 2.9V Trickle Charge, 4.5V to 6.5V VDD, -40 to +85 degree Celsius, TSOT-23-5"
+			(at 251.46 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TP4054-42-SOT25R"
+			(at 251.46 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TOPPOWER"
+			(at 251.46 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C32574"
+			(at 251.46 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "285b5983-7956-4ffe-a3e8-86715f689a2f")
+		)
+		(pin "2"
+			(uuid "dc96e46e-794a-463c-b375-b594b49d4705")
+		)
+		(pin "3"
+			(uuid "be55d9da-2de1-492e-9b9b-73902b99529a")
+		)
+		(pin "4"
+			(uuid "e80d3fd8-6dec-42a4-9228-0fbc28f3dc58")
+		)
+		(pin "5"
+			(uuid "88f6c6df-2385-4157-b70c-e3f4c62c00eb")
+		)
+		(instances
+			(project "koireader"
+				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -31157,6 +31706,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 175.26 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5d8afaf3-42dc-4af7-8a8f-18aa377a7b98")
 		)
@@ -31167,6 +31727,125 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "AO3400A_1")
+		(lib_id "Transistor_FET:AO3400A")
+		(at 73.66 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c8b197a-6347-47f9-adee-a7a2d48ac037")
+		(property "Reference" "Q4"
+			(at 78.7 232.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 78.7 234.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 73.66 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+			(at 78.74 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+			(at 73.66 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 73.66 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Alpha & Omega Semicon"
+			(at 73.66 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 73.66 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "caebb756-89b7-454d-bf23-f8095243ba23")
+		)
+		(pin "2"
+			(uuid "05df68bd-9c4e-4365-a2ec-700a098a6a2d")
+		)
+		(pin "3"
+			(uuid "a291abf8-9308-435c-bbbb-f2d51fcaf445")
+		)
+		(instances
+			(project "koireader"
+				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
+					(reference "Q4")
 					(unit 1)
 				)
 			)
@@ -31490,6 +32169,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2128"
+			(at 228.6 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91abbf17-a409-4c51-aebb-2cc512e070b0")
 		)
@@ -31583,6 +32273,17 @@
 			)
 		)
 		(property "Manufacturer" "Raspberry Pi"
+			(at 165.1 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2040"
 			(at 165.1 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -31812,6 +32513,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 38.1 266.7 0)
@@ -31840,12 +32546,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 38.1 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 38.1 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8ff60f8d-76d5-43c1-8db4-209c19aca4b1")
@@ -31901,6 +32628,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 135.89 266.7 0)
@@ -31929,12 +32661,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 135.89 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 135.89 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bf24cd6e-0138-4f04-9a32-88cb313ebb3c")
@@ -32117,6 +32870,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8c201c3a-a340-45c2-8442-019a5a984c88")
 		)
@@ -32210,6 +32974,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 96.52 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -32478,6 +33253,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 368.3 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "89264f7d-3c9c-4843-8ac8-aa080f112f8d")
 		)
@@ -32649,6 +33435,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 86.36 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -32839,6 +33636,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C97521"
+			(at 88.9 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5e98332a-d837-4447-a0e4-ce15c8732f1c")
 		)
@@ -32950,7 +33758,75 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:L_Small")
+		(lib_name "Mechanical:MountingHole")
+		(lib_id "Mechanical:MountingHole")
+		(at 30.48 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8d81056f-1cbb-4012-8978-3dda4ff521c8")
+		(property "Reference" "H1"
+			(at 30.48 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 30.48 177.165 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 30.48 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "koireader"
+				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L_Small")
 		(at 58.42 220.98 90)
 		(unit 1)
@@ -32986,6 +33862,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 58.42 220.98 0)
@@ -33014,12 +33895,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "cjiang"
 			(at 58.42 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C167888"
+			(at 58.42 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "e319dbef-3b53-4ee5-9271-5928dceeb4bb")
@@ -33115,6 +34017,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 340.36 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
 			(at 340.36 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -33334,6 +34247,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 66.04 266.7 0)
@@ -33362,12 +34280,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 66.04 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 66.04 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6c1d33c0-9e5c-4de9-822a-cec6f82c5c60")
@@ -33379,6 +34318,75 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "Mechanical:MountingHole")
+		(lib_id "Mechanical:MountingHole")
+		(at 40.64 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "95ed4e06-4ada-4601-9df1-e2b1ba9dce17")
+		(property "Reference" "H2"
+			(at 40.64 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 40.64 177.165 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 40.64 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "koireader"
+				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -33423,6 +34431,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 93.98 266.7 0)
@@ -33451,12 +34464,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 93.98 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 93.98 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "538f29ee-8d4f-4976-a692-95e343a59506")
@@ -33639,6 +34673,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15127"
+			(at 360.68 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7ba6a46-925f-44bc-bee4-80ea256ca5b1")
 		)
@@ -33735,6 +34780,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 66.04 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 66.04 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -33917,6 +34973,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 297.18 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 297.18 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -34211,6 +35278,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 68.58 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "552e8cea-b11f-4cda-b8ea-fd44a65c0458")
 		)
@@ -34343,6 +35421,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 241.3 274.32 0)
@@ -34371,12 +35454,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 241.3 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 241.3 274.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "a3b48e01-de19-46cc-9dce-dfa658063363")
@@ -34427,11 +35531,16 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 76.2 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 76.2 215.9 0)
@@ -34455,17 +35564,38 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R61E475KE11D"
+		(property "MPN" "CL21A475KAQNNNE"
 			(at 76.2 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung"
 			(at 76.2 215.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 76.2 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d858991e-a5d0-400c-bfe7-97fa88702906")
@@ -34723,6 +35853,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C8598"
+			(at 345.44 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8e23c58-32e0-4adb-9568-c24ba03a3fa6")
 		)
@@ -34824,6 +35965,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 129.54 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "81bf8963-79e4-48a8-b799-84e68ff31618")
 		)
@@ -34861,7 +36013,7 @@
 				)
 			)
 		)
-		(property "Value" "MBR0530"
+		(property "Value" "B5819W"
 			(at 90.8 213.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34876,6 +36028,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 86.36 210.82 90)
@@ -34899,17 +36056,38 @@
 				)
 			)
 		)
-		(property "MPN" "MBR0530T1G"
+		(property "MPN" "B5819W SL"
 			(at 86.36 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
 			(at 86.36 210.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8598"
+			(at 86.36 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "baadda96-fceb-4007-89e2-25cc4eef4493")
@@ -35083,6 +36261,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 381 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19666"
 			(at 381 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -35274,6 +36463,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C7519"
+			(at 289.56 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5d1d11d1-e9f6-4e72-bdb1-4df093622372")
 		)
@@ -35323,7 +36523,7 @@
 				)
 			)
 		)
-		(property "Value" "39R"
+		(property "Value" "47R"
 			(at 250.2 254.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35333,11 +36533,16 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 246.38 256.54 0)
@@ -35361,17 +36566,38 @@
 				)
 			)
 		)
-		(property "MPN" "1206W4F390JT5E"
+		(property "MPN" "0805W8F470JT5E"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17714"
+			(at 246.38 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3b69cbc4-a8e1-417c-a0ac-594faae20643")
@@ -35553,6 +36779,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 45.72 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9427f8c1-8311-4bbe-b8fc-af0be8318781")
 		)
@@ -35646,6 +36883,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 137.16 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -35757,6 +37005,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C318884"
+			(at 45.72 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc665b0a-3a41-4955-8503-29907263b250")
 		)
@@ -35773,7 +37032,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Transistor_FET:AO3400A")
 		(lib_id "Transistor_FET:AO3400A")
 		(at 251.46 271.78 0)
 		(unit 1)
@@ -35811,6 +37069,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
 			(at 256.54 275.59 0)
@@ -35840,12 +37103,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semicon"
 			(at 251.46 271.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 251.46 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "763f1b84-6ae4-4f5d-aaf7-56bbfb54497f")
@@ -35954,6 +37238,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 368.3 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "833d78ae-c576-44a4-8574-78ec9eb5f9fc")
 		)
@@ -36050,7 +37345,7 @@
 	(symbol
 		(lib_name "GND_5")
 		(lib_id "power:GND")
-		(at 233.68 142.24 0)
+		(at 223.52 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36060,7 +37355,7 @@
 		(dnp no)
 		(uuid "c5e56def-52d6-44f2-988d-cd568095be2b")
 		(property "Reference" "#PWR25"
-			(at 233.68 148.59 0)
+			(at 223.52 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36071,7 +37366,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.68 146.05 0)
+			(at 223.52 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36081,7 +37376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 142.24 0)
+			(at 223.52 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36092,7 +37387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 142.24 0)
+			(at 223.52 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36103,7 +37398,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 233.68 142.24 0)
+			(at 223.52 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36158,7 +37453,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 342.9 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -36191,7 +37486,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS-1187A-B-A-B"
+		(property "MPN" "SKRTLAE010"
 			(at 342.9 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -36202,7 +37497,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection"
+		(property "Manufacturer" "ALPSALPINE"
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C110293"
 			(at 342.9 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -36549,6 +37855,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 241.3 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41f3ffb2-a499-4304-bd61-8d9a31c66fac")
 		)
@@ -36653,6 +37970,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 381 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "50606c11-8a04-423b-867a-8c5b50977090")
 		)
@@ -36707,6 +38035,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 80.01 266.7 0)
@@ -36735,12 +38068,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 80.01 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 80.01 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "42dd044d-dbc8-4971-a06d-e476e7e7b1fc")
@@ -36944,7 +38298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -36977,7 +38331,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF270JTCE"
+		(property "MPN" "0603WAF270JT5E"
 			(at 127 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -36989,6 +38343,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 127 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25190"
 			(at 127 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -37047,7 +38412,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -37080,7 +38445,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS-1187A-B-A-B"
+		(property "MPN" "SKRTLAE010"
 			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -37091,7 +38456,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection"
+		(property "Manufacturer" "ALPSALPINE"
+			(at 342.9 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C110293"
 			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -37273,6 +38649,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 106.68 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 106.68 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -37570,6 +38957,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 121.92 266.7 0)
@@ -37598,12 +38990,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Samsung"
 			(at 121.92 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 121.92 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "f1643625-e7e3-4a70-b22b-9691e72fe925")
@@ -37642,7 +39055,7 @@
 				)
 			)
 		)
-		(property "Value" "MBR0530"
+		(property "Value" "B5819W"
 			(at 90.8 202.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37657,6 +39070,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 86.36 205.74 90)
@@ -37680,17 +39098,38 @@
 				)
 			)
 		)
-		(property "MPN" "MBR0530T1G"
+		(property "MPN" "B5819W SL"
 			(at 86.36 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
 			(at 86.36 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8598"
+			(at 86.36 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "8908c3fc-9efe-4948-a67e-a785b10277a4")
@@ -37786,6 +39225,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 297.18 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 297.18 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -37998,7 +39448,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 342.9 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -38031,7 +39481,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS-1187A-B-A-B"
+		(property "MPN" "SKRTLAE010"
 			(at 342.9 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -38042,7 +39492,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection"
+		(property "Manufacturer" "ALPSALPINE"
+			(at 342.9 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C110293"
 			(at 342.9 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -38157,6 +39618,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C8545"
+			(at 365.76 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab30e66e-a87a-4683-830e-0de1c5fa9f91")
 		)
@@ -38252,6 +39724,17 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
+			(at 266.7 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
 			(at 266.7 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -38418,7 +39901,7 @@
 				)
 			)
 		)
-		(property "MPN" "ABM8-272-T3"
+		(property "MPN" "X322512MSB4SI"
 			(at 119.38 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -38429,7 +39912,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Abracon"
+		(property "Manufacturer" "YXC"
+			(at 119.38 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9002"
 			(at 119.38 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -38617,6 +40111,75 @@
 		)
 	)
 	(symbol
+		(lib_name "Mechanical:MountingHole")
+		(lib_id "Mechanical:MountingHole")
+		(at 60.96 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "eda4c5d6-a066-4c20-9f79-2c97be42efaf")
+		(property "Reference" "H4"
+			(at 60.96 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "M3"
+			(at 60.96 177.165 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 60.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Datasheet" ""
+			(at 60.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 60.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "koireader"
+				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 228.6 63.5 0)
 		(unit 1)
@@ -38692,6 +40255,17 @@
 			)
 		)
 		(property "Manufacturer" "Korean Hroparts Elec"
+			(at 228.6 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C165948"
 			(at 228.6 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -38801,6 +40375,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 76.2 243.84 0)
@@ -38829,12 +40408,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 76.2 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22939"
+			(at 76.2 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "55fe348e-5015-4ee3-b221-60aec72a7cc0")
@@ -39200,6 +40800,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 63.5 238.76 0)
@@ -39228,12 +40833,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 63.5 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26083"
+			(at 63.5 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "244cc9da-e414-451f-9d8d-c1b7f3521650")
@@ -39339,6 +40965,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 381 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "191e43ff-4a92-461b-8c69-4526cd2c32f7")
 		)
@@ -39376,7 +41013,7 @@
 				)
 			)
 		)
-		(property "Value" "MBR0530"
+		(property "Value" "B5819W"
 			(at 93.3 224 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39391,6 +41028,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 88.9 220.98 90)
@@ -39414,17 +41056,38 @@
 				)
 			)
 		)
-		(property "MPN" "MBR0530T1G"
+		(property "MPN" "B5819W SL"
 			(at 88.9 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
 			(at 88.9 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8598"
+			(at 88.9 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "51661161-6344-4482-8dec-3177151b7f77")
@@ -39599,6 +41262,17 @@
 			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semicon"
+			(at 378.46 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15127"
 			(at 378.46 185.42 0)
 			(hide yes)
 			(show_name no)

@@ -4,7 +4,7 @@
   "source": "koireader.kicad_pcb",
   "qty": 5,
   "options": {
-    "layers": 4,
+    "layers": 2,
     "thickness_mm": 1.0
   },
   "features": {

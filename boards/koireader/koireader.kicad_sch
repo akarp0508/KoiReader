@@ -25185,7 +25185,7 @@
 				)
 			)
 		)
-		(property "Value" "M3"
+		(property "Value" "M2.5"
 			(at 50.8 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25195,7 +25195,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 50.8 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -32162,6 +32162,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 45.72 172.72 0)
@@ -32190,18 +32195,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "XKB Connection"
 			(at 45.72 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C318884"
 			(at 45.72 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "db064ee3-bf25-4114-a851-9074bd76c2f4")
@@ -34264,7 +34284,7 @@
 				)
 			)
 		)
-		(property "Value" "M3"
+		(property "Value" "M2.5"
 			(at 30.48 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34274,7 +34294,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 30.48 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -34834,7 +34854,7 @@
 				)
 			)
 		)
-		(property "Value" "M3"
+		(property "Value" "M2.5"
 			(at 40.64 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34844,7 +34864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 40.64 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -40625,7 +40645,7 @@
 				)
 			)
 		)
-		(property "Value" "M3"
+		(property "Value" "M2.5"
 			(at 60.96 177.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40635,7 +40655,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
 			(at 60.96 180.34 0)
 			(hide yes)
 			(show_name no)

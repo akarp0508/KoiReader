@@ -25345,7 +25345,7 @@
 		)
 		(uuid "2efc6943-4a42-4e3d-9d0d-16d6502d46f1")
 	)
-	(label "BTN_PREV"
+	(label "BTN_A"
 		(at 193.04 104.14 0)
 		(effects
 			(font
@@ -25445,7 +25445,7 @@
 		)
 		(uuid "5cd2b725-63d4-4c8f-866b-8260d7b1d704")
 	)
-	(label "BTN_MENU"
+	(label "BTN_C"
 		(at 386.08 86.36 0)
 		(effects
 			(font
@@ -25475,7 +25475,7 @@
 		)
 		(uuid "69ead016-d783-4bdd-8362-3a05571a8e9b")
 	)
-	(label "BTN_PREV"
+	(label "BTN_A"
 		(at 386.08 40.64 0)
 		(effects
 			(font
@@ -25895,7 +25895,7 @@
 		)
 		(uuid "dedaf795-4526-4f92-8f1e-49af39d8ba49")
 	)
-	(label "BTN_NEXT"
+	(label "BTN_B"
 		(at 193.04 106.68 0)
 		(effects
 			(font
@@ -25965,7 +25965,7 @@
 		)
 		(uuid "ebac3265-1c89-44a9-a9ae-bd0e8ac33665")
 	)
-	(label "BTN_MENU"
+	(label "BTN_C"
 		(at 193.04 109.22 0)
 		(effects
 			(font
@@ -26005,7 +26005,7 @@
 		)
 		(uuid "fd62243f-1ee9-4671-98f3-d6d52a9c90b0")
 	)
-	(label "BTN_NEXT"
+	(label "BTN_B"
 		(at 386.08 63.5 0)
 		(effects
 			(font
@@ -37038,6 +37038,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 45.72 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8481fbb5-d9c0-4941-b26f-3b31db2a5d5d")
 		)
@@ -41467,9 +41478,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e504eea8-f2c0-4cf3-9185-9a3b448981f6")
 		(property "Reference" "SW6"
@@ -41493,7 +41504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -41526,7 +41537,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS-1187A-B-A-B"
+		(property "MPN" "SKRTLAE010"
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -41537,7 +41548,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XKB Connection"
+		(property "Manufacturer" "ALPSALPINE"
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -41548,7 +41559,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C318884"
+		(property "LCSC" "C110293"
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -41559,7 +41570,7 @@
 				)
 			)
 		)
-		(property "Assembly" "Hand solder"
+		(property "Assembly" ""
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)

@@ -1,12 +1,16 @@
 # koireader
 
-A minimal pocket e-book reader on a custom PCB: the final version of an earlier
-prototype, very similar to it, with some improvements.
+A minimal pocket e-book reader on a custom PCB, with an RP2040 and a 2.9″
+e-ink display. It is the final version of an earlier prototype, very similar to
+it, with some improvements. Open source hardware, designed with heavy AI
+assistance.
 
-Status: first full draft of the schematic. No board yet.
-The KiCad project is in `boards/koireader/`.
+**Status:** schematic and board layout are drawn: a 2-layer, 1.0 mm board of
+88 × 46 mm. No firmware and no case yet. The KiCad project is in
+`boards/koireader/`. Open items are in
+[TODO.md](TODO.md).
 
-## Goals
+## What it should be
 
 - Fits snugly in a pocket, even a very small one
 - Long battery life: powered only while turning a page, the e-ink holds the image
@@ -15,41 +19,38 @@ The KiCad project is in `boards/koireader/`.
 - Full UTF-8 text, with bitmap fonts
 - Interface made of icons, not words
 - Books converted from EPUB, PDF or text on a PC and loaded over USB
+- Improvements over the prototype: more memory, several books at once, handier
+  buttons, frontlight, battery charging
 
-## Improvements over the prototype
+## Assumptions
 
-- More memory
-- Several books at once
-- Handier buttons
-- Frontlight
-- Battery charging
+Decisions taken so far. Any of them can change.
 
-## Design decisions
-
-- Custom PCB
-- PCB ordered from the fab: every component on it must be in the fab's stock
-- USB-C connector
+**Hardware**
+- RP2040: enough for the job, and a simpler design than the RP2350
+- No Wi-Fi or Bluetooth: it keeps the device minimal, and a cable is fine
+- Display: Good Display GDEY029T94-FL03, 2.9″ e-ink, 296×128, with a frontlight
 - Three buttons on an edge, pressed from the side: next page, previous page,
   menu or lock
-- RP2040 microcontroller: enough for the job, and a simpler design than the
-  RP2350
-- No Wi-Fi or Bluetooth: it keeps the device minimal, and a cable is fine
-- Display: Good Display GDEY029T94-FL03, 2.9″ e-ink, 296×128, with a
-  frontlight
+- USB-C connector
+- Books stored in 16 MB of onboard flash, no SD card
+- LiPo battery of about 600 mAh (the frontlight is for occasional use), with no
+  connector: its wires are soldered to two pads by hand
+
+**Manufacturing**
+- Custom PCB from a fab that assembles it: every component must be in the fab's
+  stock, and parts without a loading fee are preferred
+- Only the battery wires are soldered by hand
+- 3D-printed case in two halves
+- Face smaller than the Badger 2040 (about 85 × 48 mm), balancing face size
+  against thickness
+
+**Behaviour**
 - Read in landscape
-- Frontlight with a few brightness levels, dimmed by PWM
-- Off after 2 minutes without a button press
-- Face smaller than the Badger 2040 (about 85 × 48 mm), with a balance between
-  face size and thickness
 - Every character shows, laid out left to right, with basic line breaks for
   Chinese and Japanese
-- 3D-printed case in two halves
-- The fab assembles all parts; only the battery wires are soldered by hand.
-  Parts without a loading fee are preferred
-- No battery connector: the cell's wires are soldered to two pads by hand
-- Books stored in 16 MB of onboard flash, no SD card
-- LiPo battery of about 600 mAh: the frontlight is for occasional use
-- Fresh project, designed with heavy AI assistance
+- Frontlight with a few brightness levels, dimmed by PWM
+- Off after 2 minutes without a button press
 
 ## Draft plan
 
@@ -67,7 +68,6 @@ A starting point only. No part number is decided.
 | Display circuit | The panel datasheet's reference circuit with an AO3400A switch, over SPI |
 | Display connectors | Hirose FH34SRJ, 24 and 6 pins, contacts on both sides |
 | Frontlight drive | Resistor from the battery rail (39 Ω), switched by PWM |
-| Parts with a loading fee | RP2040, crystal, USB-C, two display connectors, inductor, side buttons, USB protection, regulator, booster diodes, frontlight resistor |
 | Charge current | About 100 mA, within the cell's nominal 0.2C (112 mA; maximum 0.5C) |
 
 ## Frontlight
@@ -89,14 +89,12 @@ Estimates, not measured. The panel specification gives no brightness figure.
 - The firmware can use the battery reading to keep the lower levels steady.
 - Low should be enough to read in total darkness.
 
-**Test before ordering the board:** feed the panel's light about 1, 3 and 9 mA
-from a bench supply through a resistor, in a dark room, staying below 60 mA and
-3.3 V. Check brightness and evenness, then settle the levels and the resistor.
+## License
 
-## Open questions
+| What | License |
+|---|---|
+| Hardware: `boards/`, `mech/`, case files | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
+| Firmware (when it exists) | [GPL-3.0-or-later](LICENSES/GPL-3.0-or-later.txt) |
 
-- Fonts
-- Frontlight: level values and how buttons control it
-- Buttons: which edge
-- How to lock and unlock
-- Battery: confirm the cell's length and its charging temperature range
+Third-party parts keep their own terms, such as the manufacturers' 3D models in
+`boards/koireader/koireader.3dshapes/`.

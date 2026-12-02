@@ -15,19 +15,23 @@ Pending decisions and checks, roughly in order.
   bench supply through a resistor, in a dark room, staying below 60 mA and
   3.3 V. Check brightness and evenness, then settle the levels and the
   resistor.
-- Confirm the battery's length and its charging temperature range.
+- Confirm the battery's length and its charging temperature range, and which
+  side its wires leave from: the wire pads are on the left edge.
+- Decide the frontlight resistor: the schematic has 47 Ω, the first estimates
+  were for 39 Ω. The bench test above settles it.
 
 ## Open questions
 
 - Fonts
 - Frontlight: level values and how buttons control it
-- Buttons: which edge
-- How to lock and unlock
+- How the unlock button works (firmware): hold to lock, press to unlock
 
 ## Board
 
 - Layout is drawn (88 × 46 mm, 2 layers). Run a final DRC and a review of the
   routing, silkscreen and 3D view before ordering.
+- The USB-C sits 0.2 mm off the board's centre line (x 44.2 instead of 44.0).
+  Centring it means re-routing its pad connections.
 
 ## Not started
 

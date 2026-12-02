@@ -35,4 +35,9 @@
 	(pad "24" smd rect (at -5.75 -1.6) (size 0.3 0.8) (layers "F.Cu" "F.Mask" "F.Paste"))
 	(pad "MP" smd rect (at 6.75 0.9) (size 0.4 0.8) (layers "F.Cu" "F.Mask" "F.Paste"))
 	(pad "MP" smd rect (at -6.75 0.9) (size 0.4 0.8) (layers "F.Cu" "F.Mask" "F.Paste"))
+	(model "${KIPRJMOD}/koireader.3dshapes/Hirose_FH34SRJ-24S-0.5SH.step"
+		(offset (xyz 0 0.4 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 180))
+	)
 )

@@ -33506,7 +33506,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "koireader:SW_Push_1P1T_XKB_TS-1187A"
 			(at 45.72 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -38902,7 +38902,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "koireader:SW_Push_1P1T_XKB_TS-1187A"
 			(at 45.72 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -39405,7 +39405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
+		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 342.9 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -40364,7 +40364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
+		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -41504,7 +41504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
+		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 345.44 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -41629,7 +41629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
+		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
 			(at 342.9 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -42395,7 +42395,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "koireader:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 228.6 63.5 0)
 			(hide yes)
 			(show_name no)

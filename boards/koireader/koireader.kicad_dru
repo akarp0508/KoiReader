@@ -42,7 +42,7 @@
 	(constraint text_thickness (min 0.15mm)))
 
 (rule "Side button pegs: maker's land pattern"
-	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010') && B.memberOfFootprint('Button_Switch_SMD:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010')")
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010') && B.memberOfFootprint('koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010')")
 	(constraint hole_clearance (min 0.09mm))
 )
 

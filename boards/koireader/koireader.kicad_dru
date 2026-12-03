@@ -47,3 +47,8 @@
 )
 
 # END Backplane fab profile
+
+(rule "Battery + pad: wider gap to the ground pour"
+	(condition "A.Type == 'Pad' && A.memberOfFootprint('J2')")
+	(constraint clearance (min 0.5mm))
+)

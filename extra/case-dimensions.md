@@ -15,8 +15,9 @@ x goes right, y goes up (the USB-C edge is at the top). All values in mm. The bo
 | Part | Position |
 |---|---|
 | USB-C (top edge) | centre x 44.2, sticks out 1.0 past the top edge (to y 47.0), shell 8.94 wide × 3.26 high above the board |
-| Side buttons A, B, C (bottom edge) | centres x 20.0, 44.0, 68.0, 24.0 apart; the actuators are 2.0 wide and their tips end 0.04 past the bottom edge (y -0.04); the switch bodies stand 3.34 above the board's top face |
-| Unlock button (top edge) | centre x 23.0, tip 0.04 past the top edge (y 46.04) |
+| Side buttons A, B, C (bottom edge) | centres x 20.0, 44.0, 68.75 (A is 0.75 further right to clear the frontlight connector); the switches are set back 2.1 from the edge: body front at y 2.6, actuator tip at y 2.06 (2.0 wide); the bodies stand 3.34 above the board's top face |
+| Button notch (bottom edge) | one continuous cut for all three buttons: x 12.0 to 76.75 (8.0 beyond C and A's centres on each side), 2.0 deep (y 0 to 2.0), through the board, for the plastic button parts that press the actuators. The notch floor (y 2.0) leaves a 0.6 ledge in front of the switch pads. Inner corners are square, the fab rounds them to its router radius |
+| Unlock button (top edge) | centre x 21.0, set back 2.1 like A, B, C (actuator tip y 43.94, body 2.1 inside the edge); notch in the top edge x 15.0 to 27.0 (12.0 wide), 2.0 deep (y 44.0 to 46.0), through the board, square inner corners |
 | Reset and boot | on the parts side, pressed from the back, at x 82.2 and 76.55, both at y 33.75 (5.1 × 5.1 switches, 1.5 high) |
 
 Each side button needs a slot in the wall at least 2.0 wide, and the wall should be flush with the board edge.

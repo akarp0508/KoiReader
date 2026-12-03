@@ -20197,7 +20197,7 @@
 			(uuid "e168fb49-902d-464e-9ee5-081f80e32370")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -2 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "7d17dc0b-b035-4294-ba10-7d1ce1d27705")
 			(effects
@@ -25521,7 +25521,7 @@
 		)
 	)
 	(gr_text "UNLOCK"
-		(at 118.5507 64.9 0)
+		(at 116.5507 67 0)
 		(layer "F.SilkS")
 		(uuid "dde03d79-da00-46da-bc5b-73d7f1f84bf7")
 		(effects

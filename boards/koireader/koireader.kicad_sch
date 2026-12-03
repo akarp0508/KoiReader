@@ -21891,7 +21891,7 @@
 	)
 	(text "Notes\n- Values follow Raspberry Pi's \"Hardware design with RP2040\".\n- Crystal load is 10 pF: two 15 pF plus about 3 pF of stray capacitance.\n- R2 is not fitted: this flash needs no pull-up on chip select.\n- USB boot: hold SW1 while powering up or while releasing RUN."
 		(exclude_from_sim no)
-		(at 111.76 170.18 0)
+		(at 113.538 164.846 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -21995,7 +21995,7 @@
 	)
 	(text "A pressed button reads high and wakes the reader.\nFirmware: turn off the internal pulls on BTN pins."
 		(exclude_from_sim no)
-		(at 327.66 101.6 0)
+		(at 347.98 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22567,7 +22567,7 @@
 	)
 	(wire
 		(pts
-			(xy 375.92 109.22) (xy 378.46 109.22)
+			(xy 375.92 101.6) (xy 378.46 101.6)
 		)
 		(stroke
 			(width 0)
@@ -22734,16 +22734,6 @@
 			(type default)
 		)
 		(uuid "167a7aae-ef8c-4c4e-bd4e-e1e34888ca8b")
-	)
-	(wire
-		(pts
-			(xy 388.62 111.76) (xy 388.62 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16862304-edd0-47b8-81b2-907417c5d546")
 	)
 	(wire
 		(pts
@@ -23077,7 +23067,7 @@
 	)
 	(wire
 		(pts
-			(xy 335.28 109.22) (xy 340.36 109.22)
+			(xy 335.28 101.6) (xy 340.36 101.6)
 		)
 		(stroke
 			(width 0)
@@ -23367,7 +23357,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 109.22) (xy 368.3 109.22)
+			(xy 370.84 101.6) (xy 368.3 101.6)
 		)
 		(stroke
 			(width 0)
@@ -23377,7 +23367,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 106.68) (xy 388.62 104.14)
+			(xy 388.62 99.06) (xy 388.62 96.52)
 		)
 		(stroke
 			(width 0)
@@ -24297,7 +24287,7 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 109.22) (xy 363.22 109.22)
+			(xy 360.68 101.6) (xy 363.22 101.6)
 		)
 		(stroke
 			(width 0)
@@ -24487,7 +24477,7 @@
 	)
 	(wire
 		(pts
-			(xy 350.52 109.22) (xy 355.6 109.22)
+			(xy 350.52 101.6) (xy 355.6 101.6)
 		)
 		(stroke
 			(width 0)
@@ -25326,17 +25316,7 @@
 		(uuid "2a11c82e-185c-400b-8b94-86736c6ad1f7")
 	)
 	(label "UNLOCK_SW"
-		(at 353.06 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2ab5878b-6cdb-49cc-90f0-78748b804fbf")
-	)
-	(label "UNLOCK_SW"
-		(at 353.06 109.22 180)
+		(at 353.06 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25606,7 +25586,7 @@
 		(uuid "94982130-629a-4820-827a-d9ad881975f4")
 	)
 	(label "PWR_EN"
-		(at 363.22 109.22 180)
+		(at 363.22 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25636,7 +25616,7 @@
 		(uuid "9c599e41-151b-47df-9736-8f10fbbf7fa3")
 	)
 	(label "BTN_UNLOCK"
-		(at 388.62 104.14 180)
+		(at 388.62 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25656,7 +25636,7 @@
 		(uuid "9f3396c0-1fd6-45dc-889d-3601767dbf0f")
 	)
 	(label "BTN_UNLOCK"
-		(at 378.46 109.22 180)
+		(at 378.46 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -25936,7 +25916,7 @@
 		(uuid "e9926de4-7e2c-421c-9e2a-6eca7ef4f97d")
 	)
 	(label "UNLOCK_SW"
-		(at 368.3 109.22 180)
+		(at 368.3 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -26229,7 +26209,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 50.8 180.34 0)
+		(at 150 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26239,7 +26219,7 @@
 		(dnp no)
 		(uuid "0adc07c8-857c-4d94-8737-f52bfc1b866e")
 		(property "Reference" "H3"
-			(at 50.8 175.26 0)
+			(at 150 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26249,7 +26229,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 50.8 177.165 0)
+			(at 150 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26259,7 +26239,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 50.8 180.34 0)
+			(at 150 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -26270,7 +26250,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 180.34 0)
+			(at 150 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26281,7 +26261,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 50.8 180.34 0)
+			(at 150 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31769,7 +31749,7 @@
 	(symbol
 		(lib_name "VCC_2")
 		(lib_id "power:VCC")
-		(at 335.28 109.22 0)
+		(at 335.28 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31779,7 +31759,7 @@
 		(dnp no)
 		(uuid "562882c1-0f72-4a3c-a472-c84fdb04074d")
 		(property "Reference" "#PWR80"
-			(at 335.28 113.03 0)
+			(at 335.28 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31790,7 +31770,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 335.28 105.664 0)
+			(at 335.28 98.044 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31800,7 +31780,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 335.28 109.22 0)
+			(at 335.28 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31811,7 +31791,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 335.28 109.22 0)
+			(at 335.28 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31822,7 +31802,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 335.28 109.22 0)
+			(at 335.28 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31847,7 +31827,7 @@
 	(symbol
 		(lib_name "R_Small_US_21")
 		(lib_id "Device:R_Small_US")
-		(at 388.62 109.22 0)
+		(at 388.62 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31857,7 +31837,7 @@
 		(dnp no)
 		(uuid "56a3844e-8d36-46b1-aa2a-32f7bf30b618")
 		(property "Reference" "R26"
-			(at 389.382 108.712 0)
+			(at 389.382 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31868,7 +31848,7 @@
 			)
 		)
 		(property "Value" "22kR"
-			(at 389.382 110.236 0)
+			(at 389.382 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31879,7 +31859,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 388.62 109.22 0)
+			(at 388.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31890,7 +31870,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 109.22 0)
+			(at 388.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31901,7 +31881,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 388.62 109.22 0)
+			(at 388.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31912,7 +31892,7 @@
 			)
 		)
 		(property "MPN" "0402WGF2202TCE"
-			(at 388.62 109.22 0)
+			(at 388.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31923,7 +31903,7 @@
 			)
 		)
 		(property "LCSC" "C25768"
-			(at 388.62 109.22 0)
+			(at 388.62 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -32869,7 +32849,7 @@
 	(symbol
 		(lib_name "R_Small_US_20")
 		(lib_id "Device:R_Small_US")
-		(at 373.38 109.22 90)
+		(at 373.38 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -32879,7 +32859,7 @@
 		(dnp no)
 		(uuid "687afd64-671d-4b64-9aa9-7344cc1266bf")
 		(property "Reference" "R25"
-			(at 374.142 108.712 0)
+			(at 374.142 101.092 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32890,7 +32870,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 374.142 110.236 0)
+			(at 374.142 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32901,7 +32881,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 373.38 109.22 0)
+			(at 373.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -32912,7 +32892,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 373.38 109.22 0)
+			(at 373.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32923,7 +32903,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 373.38 109.22 0)
+			(at 373.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32934,7 +32914,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 373.38 109.22 0)
+			(at 373.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -32945,7 +32925,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 373.38 109.22 0)
+			(at 373.38 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -33486,7 +33466,7 @@
 		(dnp no)
 		(uuid "6bf4fdf5-d295-4b60-9eb5-6c5502117359")
 		(property "Reference" "SW5"
-			(at 46.99 175.26 0)
+			(at 43.688 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33497,7 +33477,7 @@
 			)
 		)
 		(property "Value" "RESET"
-			(at 45.72 179.324 0)
+			(at 50.038 177.546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35614,7 +35594,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 30.48 180.34 0)
+		(at 130 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -35624,7 +35604,7 @@
 		(dnp no)
 		(uuid "8d81056f-1cbb-4012-8978-3dda4ff521c8")
 		(property "Reference" "H1"
-			(at 30.48 175.26 0)
+			(at 130 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35634,7 +35614,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 30.48 177.165 0)
+			(at 130 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35644,7 +35624,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 30.48 180.34 0)
+			(at 130 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -35655,7 +35635,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 180.34 0)
+			(at 130 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35666,7 +35646,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 30.48 180.34 0)
+			(at 130 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36184,7 +36164,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 40.64 180.34 0)
+		(at 140 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36194,7 +36174,7 @@
 		(dnp no)
 		(uuid "95ed4e06-4ada-4601-9df1-e2b1ba9dce17")
 		(property "Reference" "H2"
-			(at 40.64 175.26 0)
+			(at 140 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36204,7 +36184,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 40.64 177.165 0)
+			(at 140 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36214,7 +36194,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 40.64 180.34 0)
+			(at 140 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -36225,7 +36205,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 180.34 0)
+			(at 140 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36236,7 +36216,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 40.64 180.34 0)
+			(at 140 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36568,7 +36548,7 @@
 	(symbol
 		(lib_name "GND_41")
 		(lib_id "power:GND")
-		(at 388.62 114.3 0)
+		(at 388.62 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -36578,7 +36558,7 @@
 		(dnp no)
 		(uuid "9b5c6679-94e6-4006-96c9-2ab0cfd264cb")
 		(property "Reference" "#PWR078"
-			(at 388.62 120.65 0)
+			(at 388.62 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36589,7 +36569,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 388.62 118.11 0)
+			(at 388.62 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36599,7 +36579,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 388.62 114.3 0)
+			(at 388.62 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36610,7 +36590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 114.3 0)
+			(at 388.62 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36621,7 +36601,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 388.62 114.3 0)
+			(at 388.62 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38882,7 +38862,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bae42acd-d986-4354-91c8-36bf4265d838")
-		(property "Reference" "SW1"
+		(property "Reference" "SW6"
 			(at 53.34 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38977,7 +38957,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW1")
+					(reference "SW6")
 					(unit 1)
 				)
 			)
@@ -39384,7 +39364,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c763189d-e423-464c-81b9-24096015b9c3")
-		(property "Reference" "SW3"
+		(property "Reference" "SW2"
 			(at 344.17 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39480,7 +39460,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW3")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -40343,7 +40323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d76f94d2-bc26-46d3-8fa7-0494704db000")
-		(property "Reference" "SW2"
+		(property "Reference" "SW1"
 			(at 344.17 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40439,7 +40419,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW2")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -40717,7 +40697,7 @@
 	(symbol
 		(lib_name "D_Small_1")
 		(lib_id "Device:D_Small")
-		(at 358.14 109.22 180)
+		(at 358.14 101.6 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40727,7 +40707,7 @@
 		(dnp no)
 		(uuid "dcd29fa3-0b62-4135-968c-886544595159")
 		(property "Reference" "D10"
-			(at 356.87 107.188 0)
+			(at 356.87 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40738,7 +40718,7 @@
 			)
 		)
 		(property "Value" "1N4148WS"
-			(at 354.33 111.252 0)
+			(at 354.33 103.632 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40749,7 +40729,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 358.14 109.22 0)
+			(at 358.14 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40760,7 +40740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 109.22 90)
+			(at 358.14 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40771,7 +40751,7 @@
 			)
 		)
 		(property "Description" "Diode, small symbol"
-			(at 358.14 109.22 0)
+			(at 358.14 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40782,7 +40762,7 @@
 			)
 		)
 		(property "MPN" "1N4148WS"
-			(at 358.14 109.22 0)
+			(at 358.14 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40793,7 +40773,7 @@
 			)
 		)
 		(property "LCSC" "C2128"
-			(at 358.14 109.22 0)
+			(at 358.14 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41474,7 +41454,7 @@
 	(symbol
 		(lib_name "SW_Push_5")
 		(lib_id "Switch:SW_Push")
-		(at 345.44 109.22 0)
+		(at 345.44 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -41483,8 +41463,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e504eea8-f2c0-4cf3-9185-9a3b448981f6")
-		(property "Reference" "SW6"
-			(at 346.71 106.68 0)
+		(property "Reference" "SW4"
+			(at 346.71 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41495,7 +41475,7 @@
 			)
 		)
 		(property "Value" "UNLOCK"
-			(at 345.44 110.744 0)
+			(at 345.44 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41505,7 +41485,7 @@
 			)
 		)
 		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
-			(at 345.44 109.22 0)
+			(at 345.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41516,7 +41496,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 345.44 104.14 0)
+			(at 345.44 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41527,7 +41507,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 345.44 109.22 0)
+			(at 345.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41538,7 +41518,7 @@
 			)
 		)
 		(property "MPN" "SKRTLAE010"
-			(at 345.44 109.22 0)
+			(at 345.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41549,7 +41529,7 @@
 			)
 		)
 		(property "Manufacturer" "ALPSALPINE"
-			(at 345.44 109.22 0)
+			(at 345.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41560,7 +41540,7 @@
 			)
 		)
 		(property "LCSC" "C110293"
-			(at 345.44 109.22 0)
+			(at 345.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41571,7 +41551,7 @@
 			)
 		)
 		(property "Assembly" ""
-			(at 345.44 109.22 0)
+			(at 345.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -41590,7 +41570,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW6")
+					(reference "SW4")
 					(unit 1)
 				)
 			)
@@ -41608,7 +41588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e68bbcde-7e2e-428f-9f65-7c08bb25e106")
-		(property "Reference" "SW4"
+		(property "Reference" "SW3"
 			(at 344.17 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41704,7 +41684,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW4")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -42293,7 +42273,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 60.96 180.34 0)
+		(at 160 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -42303,7 +42283,7 @@
 		(dnp no)
 		(uuid "eda4c5d6-a066-4c20-9f79-2c97be42efaf")
 		(property "Reference" "H4"
-			(at 60.96 175.26 0)
+			(at 160 181.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42313,7 +42293,7 @@
 			)
 		)
 		(property "Value" "M2.5"
-			(at 60.96 177.165 0)
+			(at 160 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42323,7 +42303,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 60.96 180.34 0)
+			(at 160 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -42334,7 +42314,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 180.34 0)
+			(at 160 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42345,7 +42325,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 60.96 180.34 0)
+			(at 160 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

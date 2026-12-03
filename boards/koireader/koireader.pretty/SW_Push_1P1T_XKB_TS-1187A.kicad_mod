@@ -423,7 +423,7 @@
 		(uuid "bc77dbbd-56d3-4c6c-aa13-ea19fc3167c2")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -3.75 0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(uuid "c6cead17-e57a-4afe-84eb-9de8c8bcf151")
 		(effects

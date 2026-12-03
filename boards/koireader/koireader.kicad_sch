@@ -27245,7 +27245,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "koireader:D_SOD-323"
 			(at 353.06 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -29632,7 +29632,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "koireader:D_SOD-323"
 			(at 228.6 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -31959,7 +31959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "koireader:D_SOD-323"
 			(at 353.06 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -32642,7 +32642,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "koireader:D_SOD-323"
 			(at 353.06 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -33949,7 +33949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "koireader:D_SOD-323"
 			(at 228.6 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -37730,7 +37730,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "koireader:D_SOD-123"
 			(at 345.44 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -37955,7 +37955,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "koireader:D_SOD-123"
 			(at 86.36 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -40728,7 +40728,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "koireader:D_SOD-323"
 			(at 358.14 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -41101,7 +41101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "koireader:D_SOD-123"
 			(at 86.36 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -43188,7 +43188,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "koireader:D_SOD-123"
 			(at 88.9 220.98 0)
 			(hide yes)
 			(show_name no)

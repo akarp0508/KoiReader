@@ -28,7 +28,7 @@ Pending decisions and checks, roughly in order.
 
 ## Board
 
-- Layout is drawn (88 × 46 mm, 2 layers). Run a final DRC and a review of the
+- Layout is drawn (88 × 48 mm, 2 layers). Run a final DRC and a review of the
   routing, silkscreen and 3D view before ordering.
 - The USB-C sits 0.2 mm off the board's centre line (x 44.2 instead of 44.0).
   Centring it means re-routing its pad connections.

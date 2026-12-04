@@ -26240,7 +26240,7 @@
 				)
 			)
 		)
-		(property "Value" "M2.5"
+		(property "Value" "M2"
 			(at 150 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26250,7 +26250,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 150 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -35625,7 +35625,7 @@
 				)
 			)
 		)
-		(property "Value" "M2.5"
+		(property "Value" "M2"
 			(at 130 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35635,7 +35635,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 130 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -36195,7 +36195,7 @@
 				)
 			)
 		)
-		(property "Value" "M2.5"
+		(property "Value" "M2"
 			(at 140 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36205,7 +36205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 140 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -42304,7 +42304,7 @@
 				)
 			)
 		)
-		(property "Value" "M2.5"
+		(property "Value" "M2"
 			(at 160 183.515 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42314,7 +42314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 160 186.69 0)
 			(hide yes)
 			(show_name no)

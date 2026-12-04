@@ -6,7 +6,7 @@ it, with some improvements. Open source hardware, designed with heavy AI
 assistance.
 
 **Status:** schematic and board layout are drawn: a 2-layer, 1.0 mm board of
-88 × 46 mm. No firmware and no case yet. The KiCad project is in
+88 × 48 mm. No firmware and no case yet. The KiCad project is in
 `boards/koireader/`. Open items are in [TODO.md](TODO.md); the design review
 is in [extra/review.md](extra/review.md).
 
@@ -48,7 +48,7 @@ Decisions taken so far. Any of them can change.
   stock, and parts without a loading fee are preferred
 - Only the battery wires are soldered by hand
 - 3D-printed case in two halves
-- Board of 88 × 46 mm, about the size of the Badger 2040's face (85 × 48 mm):
+- Board of 88 × 48 mm, about the size of the Badger 2040's face (85 × 48 mm):
   a little longer and a little narrower, so the case face stays close to it
 
 **Behaviour**

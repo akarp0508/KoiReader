@@ -1,9 +1,10 @@
 # KoiReader
 
 A minimal pocket e-book reader: a custom RP2040 board, a 2.9″ e-ink display
-with a frontlight, and a 3D-printed case. It is the final version of an earlier
-prototype, very similar to it, with some improvements. Open source hardware,
-designed with heavy AI assistance.
+with a frontlight, and a 3D-printed case. It is the final version of an
+[earlier prototype](https://github.com/akarp0508/badger-ereader) built on the
+Pimoroni Badger 2040, very similar to it, with some improvements. Open source
+hardware, designed with heavy AI assistance.
 
 ![The assembled reader](docs/reader-front.png)
 

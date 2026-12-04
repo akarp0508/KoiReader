@@ -5,10 +5,15 @@ e-ink display. It is the final version of an earlier prototype, very similar to
 it, with some improvements. Open source hardware, designed with heavy AI
 assistance.
 
-**Status:** schematic and board layout are drawn: a 2-layer, 1.0 mm board of
-88 × 48 mm. No firmware and no case yet. The KiCad project is in
-`boards/koireader/`. Open items are in [TODO.md](TODO.md); the design review
-is in [extra/review.md](extra/review.md).
+**Status:** schematic and board layout are drawn (a 2-layer, 1.0 mm board of
+88 × 48 mm) and the case is modelled. Neither has been made or printed yet,
+and there is no firmware. Open items are in [TODO.md](TODO.md); the design
+review is in [extra/review.md](extra/review.md).
+
+| Folder | What is in it |
+|---|---|
+| `boards/koireader/` | KiCad project |
+| `mech/` | SolidCraft models: the case, the assembly, and the board, screen and battery in `mech/hardware/` |
 
 | Parts side | Screen side |
 |---|---|
@@ -47,9 +52,10 @@ Decisions taken so far. Any of them can change.
 - Custom PCB from a fab that assembles it: every component must be in the fab's
   stock, and parts without a loading fee are preferred
 - Only the battery wires are soldered by hand
-- 3D-printed case in two halves
+- 3D-printed case in two halves: printed A, B, C and unlock button caps, and
+  flexible tongues in the back plate for reset and boot
 - Board of 88 × 48 mm, about the size of the Badger 2040's face (85 × 48 mm):
-  a little longer and a little narrower, so the case face stays close to it
+  3 mm longer. The case is about 91.6 × 51.6 mm
 
 **Behaviour**
 - Read in landscape

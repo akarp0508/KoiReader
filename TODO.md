@@ -28,12 +28,28 @@ Pending decisions and checks, roughly in order.
 
 ## Board
 
-- Layout is drawn (88 × 48 mm, 2 layers). Run a final DRC and a review of the
-  routing, silkscreen and 3D view before ordering.
+- Layout is drawn (88 × 48 mm, 2 layers). Review the routing, silkscreen and
+  3D view before ordering, above all around the USB-C, which was moved out and
+  re-routed after the design review.
+- The A, B and C side buttons have a no-copper area under them on the top
+  layer; the unlock button has none, and a VSYS track runs under it near
+  (116.5, 63.6). Move the track and add the area, or confirm it is not needed.
+- Regenerate the fab files: the board has changed since they were made.
+- Check the fab's placement preview for the USB-C, which overhangs the top edge
+  by 1 mm.
+- Silkscreen warnings left: the USB-C outline at the board edge, and the display
+  glue outline crossing two of its shield holes.
 - The USB-C sits 0.2 mm off the board's centre line (x 44.2 instead of 44.0).
   Centring it means re-routing its pad connections.
 
+## Case
+
+- Test print and check: a USB cable clicks in fully, the button caps move and
+  press cleanly, the reset and boot tongues bend without breaking, the halves
+  close flush around the lip, and the screw holes' printed bridges.
+- Nothing holds the battery in place yet.
+- Route the battery wires to their pads and check they clear the lip.
+
 ## Not started
 
-- Case
 - Firmware (GPL-3.0-or-later)

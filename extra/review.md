@@ -2,6 +2,11 @@
 
 Date: 2026-12-04. Files reviewed: `boards/koireader/koireader.kicad_sch` and `koireader.kicad_pcb` as committed in `a9e193f`.
 
+> The board has changed since this review: it is 48 mm wide (not 46), the holes
+> are M2 and 2.5 mm from every edge, and the USB-C moved 1 mm out with its nets
+> re-routed. Dimensions below are the old ones. Open items are in
+> [TODO.md](../TODO.md).
+
 ## Verdict
 
 **I found no design error that would stop the board from working.** The power path, charger, regulator, power latch, RP2040 core, flash, USB, display booster and frontlight are all wired correctly. Every pin I checked matches its datasheet. Before you order, deal with these items:

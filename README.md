@@ -7,9 +7,8 @@ assistance.
 
 **Status:** schematic and board layout are drawn: a 2-layer, 1.0 mm board of
 88 × 46 mm. No firmware and no case yet. The KiCad project is in
-`boards/koireader/`. The dimensions to design a case around are in
-[extra/case-dimensions.md](extra/case-dimensions.md). Open items are in
-[TODO.md](TODO.md).
+`boards/koireader/`. Open items are in [TODO.md](TODO.md); the design review
+is in [extra/review.md](extra/review.md).
 
 | Parts side | Screen side |
 |---|---|

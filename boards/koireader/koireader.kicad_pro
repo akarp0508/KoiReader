@@ -723,7 +723,7 @@
     },
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "../../build/layout/koireader.net",
       "plot": "",
       "specctra_dsn": "",
       "step": "",

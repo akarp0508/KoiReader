@@ -31,10 +31,7 @@ Pending decisions and checks, roughly in order.
 - Layout is drawn (88 × 48 mm, 2 layers). Review the routing, silkscreen and
   3D view before ordering, above all around the USB-C, which was moved out and
   re-routed after the design review.
-- The A, B and C side buttons have a no-copper area under them on the top
-  layer; the unlock button has none, and a VSYS track runs under it near
-  (116.5, 63.6). Move the track and add the area, or confirm it is not needed.
-- Regenerate the fab files: the board has changed since they were made.
+- Regenerate the fab files if the board changes again.
 - Check the fab's placement preview for the USB-C, which overhangs the top edge
   by 1 mm.
 - Silkscreen warnings left: the USB-C outline at the board edge, and the display

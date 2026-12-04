@@ -77,6 +77,57 @@ Currents are for a battery at 3.8 V. The maximum is about 29 mA on a full
 battery, and about 39 mA typical (47 mA worst case) on USB. Low should be
 enough to read in total darkness.
 
+### Battery life
+
+Rough estimates, not measurements: nothing has been built yet.
+
+**Assumptions**
+- 560 mAh cell, of which about 475 mAh is usable before the 3.4–3.5 V shutdown
+- With the light off, the firmware cuts the power as soon as the page is drawn
+- 35 mA while awake for a page turn (microcontroller, flash and display
+  together; only the display's 3 mA comes from a datasheet)
+- A full refresh keeps the reader awake for 3.5 s and a fast one for 2 s,
+  including start-up (the display takes 3 s and 1.5 s of that)
+
+**Light off**
+
+| Refresh | Per page turn | Page turns per charge | Reading, a page every 30 s |
+|---|---|---|---|
+| Full | 0.034 mAh | about 14,000 | about 115 hours |
+| Fast | 0.019 mAh | about 24,000 | about 200 hours |
+
+Fast refreshes leave ghosting, so the display maker advises a full one after
+every five, which puts real use between the two rows.
+
+**Light on**
+
+The reader has to stay awake to drive the light, assumed to cost 20 mA on top
+of the LEDs.
+
+| Level | Total current | Reading time |
+|---|---|---|
+| Very low | 21 mA | about 22 hours |
+| Low | 22.5 mA | about 21 hours |
+| Medium | 27.5 mA | about 17 hours |
+| High | 41 mA | about 11 hours |
+
+At the lower levels the microcontroller uses far more than the light, so
+slowing its clock while it waits is the biggest saving available.
+
+**Switched off:** a few µA to about 20 µA, about as much as the battery loses
+by itself.
+
+**How long a charge lasts**
+
+| Pages a day | Light off, full refresh | Light off, fast refresh | Light on low |
+|---|---|---|---|
+| 25 | about 8 months | about 11 months | about 12 weeks |
+| 100 | about 3.5 months | about 5 months | about 3 weeks |
+| 250 | about 7 weeks | about 12 weeks | about 10 days |
+
+These add 1 mAh a day for the switched-off drain and the battery's
+self-discharge together. "Light on low" assumes 30 s of reading per page.
+
 ## Case
 
 Two printed halves, about 91.6 × 51.6 × 10.6 mm, held together by four M2 × 6

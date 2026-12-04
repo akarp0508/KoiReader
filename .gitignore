@@ -20,3 +20,6 @@ Thumbs.db
 # FreeCAD backups and script logs
 *.FCBak
 mech/*.log
+
+# SolidCraft lock files: open-design state with machine and user names
+.~*.sc.lock

@@ -132,7 +132,8 @@ self-discharge together. "Light on low" assumes 30 s of reading per page.
 ## Case
 
 Two printed halves, about 91.6 × 51.6 × 10.6 mm, held together by four M2 × 6
-screws with thin flat heads. The models are in `mech/` (SolidCraft).
+socket head screws that cut their own thread in the back half, so there are no
+nuts or inserts. The models are in `mech/` (SolidCraft).
 
 ![Screws, front half, display, board, button caps, battery and back half](docs/reader-exploded.png)
 
@@ -172,13 +173,13 @@ screws with thin flat heads. The models are in `mech/` (SolidCraft).
 | Assembled board | 1 | 2 layers, 1.0 mm, 88 × 48 mm; the fab places every component |
 | Good Display GDEY029T94-FL03 | 1 | the version with the frontlight |
 | LiPo cell with protection and bare wires | 1 | about 600 mAh and no bigger than 40 × 30 × 5 mm |
-| M2 × 6 screws, thin flat head, black | 4 | head up to 4.5 mm across and 1 mm high |
+| M2 × 6 socket head cap screws, black | 4 | standard machine screws, 1.5 mm hex |
 | Printed case | 1 | front half, back half and four button caps |
 | Adhesive for the display and battery | | thin double-sided tape or glue |
 | USB-C cable | 1 | one that carries data |
 
-You also need a soldering iron for the two battery wires, and a 3D printer
-with black filament or a print service.
+You also need a soldering iron for the two battery wires, a 1.5 mm hex key, and
+a 3D printer with black filament or a print service.
 
 ### Steps
 
@@ -195,7 +196,8 @@ with black filament or a print service.
 6. **Install the firmware**, once there is some: connect USB, hold BOOT, tap
    RESET, and copy the file to the drive that appears.
 7. **Close the case.** Put the button caps in the back half, add the board,
-   fit the front half and tighten the screws gently.
+   fit the front half and drive the screws in gently by hand: they thread into
+   the plastic, which strips if overtightened.
 
 ## Firmware
 

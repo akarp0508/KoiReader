@@ -88,16 +88,17 @@ Rough estimates, not measurements: nothing has been built yet.
   together; only the display's 3 mA comes from a datasheet)
 - A full refresh keeps the reader awake for 3.5 s and a fast one for 2 s,
   including start-up (the display takes 3 s and 1.5 s of that)
+- Pages turn with fast refreshes, and a full one clears the ghosting every 20th
+  page. The 20 is a guess to be tuned on the real screen; the display maker
+  advises every 5th
 
 **Light off**
 
-| Refresh | Per page turn | Page turns per charge | Reading, a page every 30 s |
-|---|---|---|---|
-| Full | 0.034 mAh | about 14,000 | about 115 hours |
-| Fast | 0.019 mAh | about 24,000 | about 200 hours |
+| Per page turn, on average | Page turns per charge | Reading, a page every 30 s |
+|---|---|---|
+| 0.020 mAh | about 23,500 | about 195 hours |
 
-Fast refreshes leave ghosting, so the display maker advises a full one after
-every five, which puts real use between the two rows.
+A full refresh every 5th page would give about 21,000 turns.
 
 **Light on**
 
@@ -119,11 +120,11 @@ by itself.
 
 **How long a charge lasts**
 
-| Pages a day | Light off, full refresh | Light off, fast refresh | Light on low |
-|---|---|---|---|
-| 25 | about 8 months | about 11 months | about 12 weeks |
-| 100 | about 3.5 months | about 5 months | about 3 weeks |
-| 250 | about 7 weeks | about 12 weeks | about 10 days |
+| Pages a day | Light off | Light on low |
+|---|---|---|
+| 25 | about 10 months | about 12 weeks |
+| 100 | about 5 months | about 3 weeks |
+| 250 | about 11 weeks | about 10 days |
 
 These add 1 mAh a day for the switched-off drain and the battery's
 self-discharge together. "Light on low" assumes 30 s of reading per page.

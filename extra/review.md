@@ -4,8 +4,7 @@ Date: 2026-12-04. Files reviewed: `boards/koireader/koireader.kicad_sch` and `ko
 
 > The board has changed since this review: it is 48 mm wide (not 46), the holes
 > are M2 and 2.5 mm from every edge, and the USB-C moved 1 mm out with its nets
-> re-routed. Dimensions below are the old ones. Open items are in
-> [TODO.md](../TODO.md).
+> re-routed. Dimensions below are the old ones.
 
 ## Verdict
 
@@ -159,7 +158,7 @@ Use the board's positions for the case, and make sure they match the side the ba
 - **Debug test pads.** Add pads for UART0 (GPIO0/1) and 3V3. They help with bring-up and current measurements and cost nothing at the fab.
 - **Battery polarity.** Nothing protects against swapped battery wires: the TP4054's BAT pin would take the reverse current until the cell's protection trips. The + and − silkscreen is there. Solder carefully, or use a red/black-wired cell.
 - **Off-state drain.** It is estimated at a few µA to about 20 µA. The main contributors are D7's Schottky reverse leakage at higher temperatures, the TP4054's BAT drain and the ME6211 in shutdown. That still means more than a year on the shelf. Measure it on the first board: connect a meter in series with the battery and leave the board off.
-- **USB-C centring.** The connector sits 0.2 mm off centre (already in TODO.md). Cosmetic, and the case can absorb it.
+- **USB-C centring.** The connector sits 0.2 mm off centre (known). Cosmetic, and the case can absorb it.
 
 ## Before ordering (from earlier decisions)
 
@@ -177,4 +176,4 @@ Use the board's positions for the case, and make sure they match the side the ba
   - The ME6211 could become a basic-class 3.3 V LDO with an enable pin.
   - The USBLC6 could be dropped or replaced with a basic ESD part.
   - The RP2040, connectors, side switches and inductor have no practical basic-class alternative.
-- **Frontlight resistor.** Bench-test the frontlight to settle R23 (47 Ω or 39 Ω); this is in TODO.md.
+- **Frontlight resistor.** Bench-test the frontlight to settle R23 (47 Ω or 39 Ω).

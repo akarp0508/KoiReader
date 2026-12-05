@@ -10,7 +10,7 @@ hardware, designed with heavy AI assistance.
 
 **Status:** the board is designed and the case is modelled. Neither has been
 made or printed yet, and there is no firmware. The pictures are renders of the
-models. Open items are in [TODO.md](TODO.md).
+models.
 
 ## What it is and how to use it
 
@@ -157,7 +157,13 @@ screws with thin flat heads. The models are in `mech/` (SolidCraft).
 
 > **Not ready to build yet.** Nothing here has been made or tested: not the
 > board, not the case, and there is no firmware. What follows is the plan.
-> Check [TODO.md](TODO.md) before ordering anything.
+>
+> Before ordering:
+> - some parts carry a per-part loading fee at the fab: accept it or swap them
+> - check that the side-button rule is still in `koireader.kicad_dru`
+> - bench-test the frontlight to settle its resistor (47 Ω now)
+> - confirm the battery's size, charging temperature range and wire side
+> - look over the routing around the USB-C
 
 ### Parts
 

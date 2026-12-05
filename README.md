@@ -153,6 +153,44 @@ screws with thin flat heads. The models are in `mech/` (SolidCraft).
 | `koireader_assembly.sc` | case, board, screen, battery and screws together |
 | `hardware/` | the board (exported from KiCad), screen, battery and screw models |
 
+## Building one
+
+> **Not ready to build yet.** Nothing here has been made or tested: not the
+> board, not the case, and there is no firmware. What follows is the plan.
+> Check [TODO.md](TODO.md) before ordering anything.
+
+### Parts
+
+| Part | Quantity | Notes |
+|---|---|---|
+| Assembled board | 1 | 2 layers, 1.0 mm, 88 × 48 mm; the fab places every component |
+| Good Display GDEY029T94-FL03 | 1 | the version with the frontlight |
+| LiPo cell with protection and bare wires | 1 | about 600 mAh and no bigger than 40 × 30 × 5 mm |
+| M2 × 6 screws, thin flat head, black | 4 | head up to 4.5 mm across and 1 mm high |
+| Printed case | 1 | front half, back half and four button caps |
+| Adhesive for the display and battery | | thin double-sided tape or glue |
+| USB-C cable | 1 | one that carries data |
+
+You also need a soldering iron for the two battery wires, and a 3D printer
+with black filament or a print service.
+
+### Steps
+
+1. **Order the board.** Run `tools/export_fab.sh`, then upload the gerbers, BOM
+   and placement file from `build/fab/` to a fab with assembly. Check the
+   placement preview, above all the USB-C, which overhangs the edge.
+2. **Print the case**, as described under [Case](#case).
+3. **Solder the battery** to the `+` and `−` pads. Check the polarity first:
+   nothing on the board protects against swapped wires.
+4. **Connect the display.** Fold its two cables round the end of the board into
+   the `SCREEN` and `LIGHT` connectors.
+5. **Glue the display** to the marked area on the screen side, and the battery
+   inside its outline on the parts side.
+6. **Install the firmware**, once there is some: connect USB, hold BOOT, tap
+   RESET, and copy the file to the drive that appears.
+7. **Close the case.** Put the button caps in the back half, add the board,
+   fit the front half and tighten the screws gently.
+
 ## Firmware
 
 Not written yet. It will be licensed GPL-3.0-or-later. What the board expects

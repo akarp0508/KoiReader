@@ -69,7 +69,7 @@ def explode_script():
         step("occurrence.move", occurrence=occurrence, space="world", translate=[0, 0, z], capture=True)
 
     # joints would pull the parts back together
-    for joint in ["case to board"] + [f"{kind} {place}" for kind in ["screw", "insert"] for place in PLACES]:
+    for joint in ["case to board"] + [f"screw {place}" for place in PLACES]:
         step("joint.delete", joint=joint)
     step("component.break_link", component="case")  # so its bodies can move one by one
     step("occurrence.ground", occurrence="board:1", grounded=False)
@@ -78,7 +78,6 @@ def explode_script():
     move_part("battery:1", -18)
     for place in PLACES:
         move_part(f"screw {place}:1", 52)
-        move_part(f"insert {place}:1", -24)
     for bodies, offset in [(["case_front"], [0, 0, 36]),
                            (["case_back"], [0, 0, -38]),
                            (["button_a", "button_b", "button_c"], [0, -12, 0]),

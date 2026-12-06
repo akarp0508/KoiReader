@@ -95,7 +95,7 @@ The firmware should shut down at about 3.3–3.4 V anyway (see S4), so this marg
   - USB-C centre at x 44.2
   - reset and boot at (82.2, 33.75) and (76.55, 33.75)
   - holes 3 mm from every edge, each with a Ø5 copper keepout
-  - nothing on the screen side, and no parts inside the 42 × 30 battery bay
+  - nothing on the screen side, and no parts inside the battery bay (then drawn 42 × 30, now 40 × 30)
 - **Grounding.** GND is poured on both layers and stitched with 98 vias.
 - **Booster loop** (L1, Q4, R26, D10, C31). It is compact, within about 8 mm, and close to J4.
 - **Crystal.** Its traces to XIN/XOUT are about 6 mm, with the load caps next to it. That is acceptable.

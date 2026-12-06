@@ -3860,129 +3860,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -21794,18 +21671,6 @@
 		)
 		(uuid "06ac72ed-d70f-4d91-9d7c-dd67c7641a21")
 	)
-	(text "Debug pads"
-		(exclude_from_sim no)
-		(at 76.2 149.86 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "0b4330f6-746f-444a-bd71-7c5c25a4c1e1")
-	)
 	(text "12 MHz crystal"
 		(exclude_from_sim no)
 		(at 110.49 148.59 0)
@@ -22134,12 +21999,6 @@
 		(uuid "1a7bcba2-5458-4d47-916f-b79a56f43881")
 	)
 	(junction
-		(at 127 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1cf148e8-2076-4721-9a6e-5b03e6f3b23a")
-	)
-	(junction
 		(at 259.08 256.54)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -22252,12 +22111,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78611182-c1f6-47d1-955a-6c31b7e1f68d")
-	)
-	(junction
-		(at 127 45.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7b5fa261-f429-4812-915c-a1d6860822f9")
 	)
 	(junction
 		(at 289.56 185.42)
@@ -22468,6 +22321,10 @@
 		(uuid "50d63f4e-88f3-4d71-9bfe-4bf12692191a")
 	)
 	(no_connect
+		(at 139.7 147.32)
+		(uuid "56830746-989a-4724-9f0d-df471de9d90e")
+	)
+	(no_connect
 		(at 190.5 73.66)
 		(uuid "649879b2-0547-4cb3-9055-76f4890a3a8b")
 	)
@@ -22498,6 +22355,10 @@
 	(no_connect
 		(at 190.5 101.6)
 		(uuid "8e8a2ffa-24b3-471b-adbe-2a482166cb3f")
+	)
+	(no_connect
+		(at 139.7 144.78)
+		(uuid "95953063-9868-44c7-91a8-9368a25ca0d9")
 	)
 	(no_connect
 		(at 190.5 116.84)
@@ -22809,16 +22670,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 35.56) (xy 137.16 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a0d7179-a6ed-4aed-87b4-dda8dd651a42")
-	)
-	(wire
-		(pts
 			(xy 104.14 137.16) (xy 104.14 139.7)
 		)
 		(stroke
@@ -22926,16 +22777,6 @@
 			(type default)
 		)
 		(uuid "29a72e18-583b-41d6-bd9d-7d13279886bb")
-	)
-	(wire
-		(pts
-			(xy 91.44 172.72) (xy 96.52 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29e14fb9-eca6-4b6a-b693-8de12d3b94bf")
 	)
 	(wire
 		(pts
@@ -23089,16 +22930,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 165.1) (xy 96.52 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3474022e-30ef-4d42-9f79-dc3a795759b5")
-	)
-	(wire
-		(pts
 			(xy 294.64 63.5) (xy 299.72 63.5)
 		)
 		(stroke
@@ -23249,16 +23080,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 45.72) (xy 137.16 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4285bcb8-af52-4011-8164-07a251f4c01f")
-	)
-	(wire
-		(pts
 			(xy 147.32 38.1) (xy 147.32 35.56)
 		)
 		(stroke
@@ -23276,16 +23097,6 @@
 			(type default)
 		)
 		(uuid "4809f3b7-4391-4c63-81c5-cce2c675953d")
-	)
-	(wire
-		(pts
-			(xy 91.44 180.34) (xy 96.52 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a187d84-e9b3-460f-866d-dad60ec86325")
 	)
 	(wire
 		(pts
@@ -23556,16 +23367,6 @@
 			(type default)
 		)
 		(uuid "6a5e7ec6-33ee-4a51-965a-8219349a65ce")
-	)
-	(wire
-		(pts
-			(xy 139.7 144.78) (xy 134.62 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a7912a9-f1c2-4962-b48c-c790248428a6")
 	)
 	(wire
 		(pts
@@ -23926,16 +23727,6 @@
 			(type default)
 		)
 		(uuid "8ffd8e15-014f-4039-a5da-a1c68cb43cfb")
-	)
-	(wire
-		(pts
-			(xy 91.44 157.48) (xy 96.52 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90e7a0d9-5678-4320-a6ef-88f32bb9e789")
 	)
 	(wire
 		(pts
@@ -24499,7 +24290,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 45.72) (xy 127 45.72)
+			(xy 116.84 45.72) (xy 137.16 45.72)
 		)
 		(stroke
 			(width 0)
@@ -24536,16 +24327,6 @@
 			(type default)
 		)
 		(uuid "c32952e2-24fd-43b5-a521-63514a1c9e58")
-	)
-	(wire
-		(pts
-			(xy 127 38.1) (xy 127 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c33bbb68-2905-4c4b-bd11-7cf533698623")
 	)
 	(wire
 		(pts
@@ -25039,16 +24820,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 147.32) (xy 134.62 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3ca3125-d784-4f48-a8ea-23453a75f526")
-	)
-	(wire
-		(pts
 			(xy 124.46 99.06) (xy 116.84 99.06)
 		)
 		(stroke
@@ -25219,16 +24990,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 43.18) (xy 127 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fddfd113-1d11-430e-80c4-80aaa408984d")
-	)
-	(wire
-		(pts
 			(xy 76.2 210.82) (xy 76.2 205.74)
 		)
 		(stroke
@@ -25239,7 +25000,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 35.56) (xy 127 35.56)
+			(xy 116.84 35.56) (xy 137.16 35.56)
 		)
 		(stroke
 			(width 0)
@@ -25276,16 +25037,6 @@
 			(justify left bottom)
 		)
 		(uuid "0b708e62-9793-4146-ac70-e3ff8ec1bfc8")
-	)
-	(label "RUN"
-		(at 45.72 170.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0d7050f2-5d04-4e98-9f6f-959c50348d70")
 	)
 	(label "USB_D-"
 		(at 116.84 93.98 180)
@@ -25356,16 +25107,6 @@
 			(justify right bottom)
 		)
 		(uuid "2a11c82e-185c-400b-8b94-86736c6ad1f7")
-	)
-	(label "SWDIO"
-		(at 96.52 165.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2efc6943-4a42-4e3d-9d0d-16d6502d46f1")
 	)
 	(label "BTN_A"
 		(at 193.04 104.14 0)
@@ -25627,16 +25368,6 @@
 		)
 		(uuid "9643ed88-eda1-491c-9204-56ae38b083fc")
 	)
-	(label "RUN"
-		(at 96.52 172.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "977dab25-646a-4aec-8b9c-71939ce4a39c")
-	)
 	(label "EPD_GDR"
 		(at 58.42 233.68 180)
 		(effects
@@ -25707,16 +25438,6 @@
 		)
 		(uuid "af8a256c-d95d-4e00-8c45-c982478b892c")
 	)
-	(label "SWCLK"
-		(at 96.52 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b1a8644a-55fa-4904-ba09-d1942c892d17")
-	)
 	(label "EPD_SCK"
 		(at 203.2 88.9 180)
 		(effects
@@ -25777,6 +25498,16 @@
 		)
 		(uuid "bbe13644-1677-434c-b9c0-9546b2a58df8")
 	)
+	(label "RUN"
+		(at 45.72 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc0fd08f-1055-4b2f-aa6e-9b7bedef21d7")
+	)
 	(label "PREVGL"
 		(at 99.06 205.74 0)
 		(effects
@@ -25827,16 +25558,6 @@
 		)
 		(uuid "d112d9f9-8e0f-4f8f-85f5-f0c3d0a8475c")
 	)
-	(label "SWDIO"
-		(at 134.62 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d3d08a35-c3fe-4224-a3e6-4190990a8515")
-	)
 	(label "QSPI_SS"
 		(at 104.14 106.68 0)
 		(effects
@@ -25846,16 +25567,6 @@
 			(justify left bottom)
 		)
 		(uuid "d506a872-c1e3-49c2-81c9-81a5bd947467")
-	)
-	(label "SWCLK"
-		(at 134.62 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d54f99ed-abb1-43a9-bb2c-1d261f57c5de")
 	)
 	(label "PREVGL"
 		(at 121.92 261.62 0)
@@ -27921,83 +27632,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 96.52 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2c3206ee-43bd-433a-876a-daf9c07bc6e3")
-		(property "Reference" "#PWR15"
-			(at 96.52 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 184.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d760dad-57c2-4753-beb3-9b6de3ec60ae")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "#PWR15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "+3V3_4")
 		(lib_id "power:+3V3")
 		(at 52.07 264.16 0)
@@ -29013,83 +28647,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 91.44 165.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "37a07548-ead4-486e-8882-3d32d2dd7229")
-		(property "Reference" "TP2"
-			(at 83.82 165.1 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWDIO"
-			(at 91.44 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 91.44 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 91.44 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "14287d80-f5bf-42df-bdc2-5ff420a282fa")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "R_Small_US_15")
 		(lib_id "Device:R_Small_US")
 		(at 378.46 80.01 0)
@@ -29920,120 +29477,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 127 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f98b768-d1d6-4364-8135-06cabe90d174")
-		(property "Reference" "C7"
-			(at 127.254 38.862 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 127.254 42.672 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 127 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 127 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 127 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 127 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1525"
-			(at 127 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e5a06fa4-cbc2-4cca-b9a1-ad1bab2268ca")
-		)
-		(pin "2"
-			(uuid "368d333a-4d34-4fe9-8b92-87d6d3f7203f")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
 		(at 185.42 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -30411,83 +29854,6 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "#PWR63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 91.44 157.48 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "424a48f9-50e2-478e-867a-1a08fa1c7523")
-		(property "Reference" "TP1"
-			(at 83.82 157.48 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWCLK"
-			(at 91.44 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 91.44 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 91.44 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "705aaa94-bd2e-48e7-ac47-b9819c543fff")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -32323,83 +31689,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 91.44 180.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5d3a635e-071c-42e9-8f12-149383cf7bf2")
-		(property "Reference" "TP4"
-			(at 83.82 180.34 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 91.44 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 91.44 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 91.44 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40996a6f-5742-4811-bb8a-82e4bcdee0dd")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 109.22 127 90)
 		(unit 1)
@@ -34075,7 +33364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm"
+		(property "Footprint" "koireader:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ViaWindows"
 			(at 165.1 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -39628,83 +38917,6 @@
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
 					(reference "#PWR70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 91.44 172.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9551474-7d1d-4184-a445-8fd3e99fb36f")
-		(property "Reference" "TP3"
-			(at 83.82 172.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RUN"
-			(at 91.44 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 91.44 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 91.44 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "736871a7-5f1e-4de5-a2fd-d00914745012")
-		)
-		(instances
-			(project "koireader"
-				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "TP3")
 					(unit 1)
 				)
 			)

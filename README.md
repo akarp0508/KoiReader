@@ -23,7 +23,7 @@ The behaviour below is the plan the firmware will follow.
 |---|---|---|
 | A, B, C | bottom edge, left to right | set in firmware, for example next page, previous page and menu |
 | Unlock | top edge, right | guards against presses in a pocket; how exactly is not decided |
-| USB-C | top edge, middle | charges the battery and loads books |
+| USB-C | right short edge | charges the battery and loads books |
 | RESET, BOOT | back, marked R and B | for installing firmware |
 
 - **Reading:** landscape. The e-ink holds the page while the reader is off, so
@@ -183,10 +183,10 @@ a 3D printer with black filament or a print service.
 
 ### Steps
 
-1. **Order the board.** Run `tools/export_fab.sh`, then upload the gerbers, BOM
+1. **Order the board.** Run `tools/build.sh` (or `tools/export_fab.sh` for the fab files alone), then upload the gerbers, BOM
    and placement file from `build/fab/` to a fab with assembly. Check the
    placement preview, above all the USB-C, which overhangs the edge.
-2. **Print the case**, as described under [Case](#case).
+2. **Print the case**, as described under [Case](#case). `build/stl/` has the STLs: both halves and the four button caps.
 3. **Solder the battery** to the `+` and `−` pads. Check the polarity first:
    nothing on the board protects against swapped wires.
 4. **Connect the display.** Fold its two cables round the end of the board into
@@ -228,8 +228,8 @@ from it:
 
 ## Tools
 
-Scripts that export the fab files and redraw the pictures are in
-[tools/](tools/README.md).
+Scripts that build everything (CAD models, STLs, fab files and the pictures) are in
+[tools/](tools/README.md): `tools/build.sh` runs them all.
 
 ## License
 

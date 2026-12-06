@@ -52,3 +52,8 @@
 	(condition "A.Type == 'Pad' && A.memberOfFootprint('J2')")
 	(constraint clearance (min 0.5mm))
 )
+
+(rule "No via holes in solder pads"
+	(condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD'")
+	(constraint physical_hole_clearance (min 0.15mm))
+)

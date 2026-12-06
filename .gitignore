@@ -23,3 +23,6 @@ mech/*.log
 
 # SolidCraft lock files: open-design state with machine and user names
 .~*.sc.lock
+
+# KiCad restore backups (made when a lost session is recovered)
+_restore_backup_*/

@@ -131,26 +131,31 @@ self-discharge together. "Light on low" assumes 30 s of reading per page.
 
 ## Case
 
-Two printed halves, about 91.6 × 51.6 × 10.6 mm, held together by four M2 × 6
-socket head screws that cut their own thread in the back half, so there are no
-nuts or inserts. The models are in `mech/` (SolidCraft).
+A one-piece front shell and a flat backplate, about 91.9 × 51.9 × 10.6 mm, held
+together by four M2 × 6 socket head screws that cut their own thread in posts on
+the backplate, so there are no nuts or inserts. The sides are all one part, so no
+seam runs round them. The models are in `mech/` (SolidCraft).
 
-![Screws, front half, display, board, button caps, battery and back half](docs/reader-exploded.png)
+![Screws, front shell, display, board, button caps, battery and backplate](docs/reader-exploded.png)
 
-- **Front half:** the display window, with the screen glued behind it.
-- **Back half:** room for the battery, which is glued in, and a lip that
-  locates the two halves.
-- **Buttons:** four separate caps for A, B, C and unlock. The unlock cap sits
-  below the surface so it is hard to press by accident.
-- **RESET and BOOT:** flexible tongues cut into the back plate, so there are no
+- **Front shell:** the display window and all four side walls, with the openings
+  for USB-C and the buttons. The board goes in from behind.
+- **Backplate:** closes the back. It carries the screw posts and a stiffening
+  rim, and leaves room for the battery behind the board.
+- **Buttons:** four separate caps for A, B, C and unlock, each sliding in a
+  guide on a thickened part of the wall. A, B and C stand slightly proud; unlock
+  is flush so it is harder to press by accident.
+- **RESET and BOOT:** flexible tongues cut into the backplate, so there are no
   extra parts.
-- **Printing:** 0.2 mm layers. Print each half with its outer face down and
-  the button caps lying flat on their bottom face. No supports should be
-  needed; the screw counterbores have bridging layers built in.
+- **Printing:** 0.2 mm layers. Print the front shell and the backplate with their
+  outer faces down and the button caps lying flat on their bottom face. No
+  supports should be needed: the openings in the walls and the screw
+  counterbores print as bridges. Small ridges inside the long button guide give
+  the slicer a place for the seam.
 
 | File | What it is |
 |---|---|
-| `koireader_case.sc` | both halves and the button caps, driven by named parameters |
+| `koireader_case.sc` | front shell, backplate and button caps, driven by named parameters |
 | `koireader_assembly.sc` | case, board, screen, battery and screws together |
 | `hardware/` | the board (exported from KiCad), screen, battery and screw models |
 
@@ -174,7 +179,7 @@ nuts or inserts. The models are in `mech/` (SolidCraft).
 | Good Display GDEY029T94-FL03 | 1 | the version with the frontlight |
 | LiPo cell with protection and bare wires | 1 | about 600 mAh and no bigger than 40 × 30 × 5 mm |
 | M2 × 6 socket head cap screws, black | 4 | standard machine screws, 1.5 mm hex |
-| Printed case | 1 | front half, back half and four button caps |
+| Printed case | 1 | front shell, backplate and four button caps |
 | Adhesive for the display and battery | | thin double-sided tape or glue |
 | USB-C cable | 1 | one that carries data |
 
@@ -186,7 +191,7 @@ a 3D printer with black filament or a print service.
 1. **Order the board.** Run `tools/build.sh` (or `tools/export_fab.sh` for the fab files alone), then upload the gerbers, BOM
    and placement file from `build/fab/` to a fab with assembly. Check the
    placement preview, above all the USB-C, which overhangs the edge.
-2. **Print the case**, as described under [Case](#case). `build/stl/` has the STLs: both halves and the four button caps.
+2. **Print the case**, as described under [Case](#case). `build/stl/` has the STLs: the front shell, the backplate and the four button caps.
 3. **Solder the battery** to the `+` and `−` pads. Check the polarity first:
    nothing on the board protects against swapped wires.
 4. **Connect the display.** Fold its two cables round the end of the board into
@@ -195,9 +200,9 @@ a 3D printer with black filament or a print service.
    inside its outline on the parts side.
 6. **Install the firmware**, once there is some: connect USB, hold BOOT, tap
    RESET, and copy the file to the drive that appears.
-7. **Close the case.** Put the button caps in the back half, add the board,
-   fit the front half and drive the screws in gently by hand: they thread into
-   the plastic, which strips if overtightened.
+7. **Close the case.** Put the button caps into the front shell from inside,
+   slide the board in, USB-C first, add the backplate and drive the screws in
+   gently by hand: they thread into the plastic, which strips if overtightened.
 
 ## Firmware
 

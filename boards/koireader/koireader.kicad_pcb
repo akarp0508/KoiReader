@@ -202,6 +202,12 @@
 		(path "/ee7d3f61-65b1-4f42-809f-8ac99ba981c9")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -399,6 +405,12 @@
 		(path "/273bffe6-6016-4dc8-9cc6-4048cf9d011b")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "4" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -840,6 +852,12 @@
 		(path "/7587fc25-3b12-4db8-b35c-8a668c4c6423")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1037,6 +1055,12 @@
 		(path "/9f8ce2da-5467-476e-a24d-92016d115ba5")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1234,6 +1258,12 @@
 		(path "/cf9fd549-ea50-400f-9a34-d1632324f970")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1382,6 +1412,12 @@
 		(path "/31338f50-95b5-4ee5-aaab-2f479842fbe4")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -1532,6 +1568,12 @@
 		(path "/64f75c89-bc8e-4142-a5bd-925913415efa")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1859,6 +1901,12 @@
 		(path "/4632de70-44d8-4de0-b778-2818319f61d9")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2043,6 +2091,12 @@
 		(path "/56a3844e-8d36-46b1-aa2a-32f7bf30b618")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2139,7 +2193,7 @@
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R15"
+		(property "Reference" "R19"
 			(at -30.4 20.2 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2240,6 +2294,12 @@
 		(path "/34bf5674-85a1-4891-84c2-9c60613661d1")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2300,7 +2360,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D1-A)")
+			(net "Net-(D3-A)")
 			(pintype "passive")
 			(uuid "a6f9fb8f-6638-4f0a-bfb7-722bed4cdb1c")
 		)
@@ -2309,7 +2369,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_A")
+			(net "/BTN_C")
 			(pintype "passive")
 			(uuid "136e2704-338d-4a71-8783-0401a0827930")
 		)
@@ -2437,6 +2497,12 @@
 		(path "/30d88eb3-1f23-4a98-850b-437fed0c9efa")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2634,6 +2700,12 @@
 		(path "/408ecd9c-ec51-48d0-b231-ebc1e27fe395")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2831,6 +2903,12 @@
 		(path "/84c92123-55fc-4317-8e2f-6abde98b2ba0")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3020,6 +3098,12 @@
 		(path "/3cebc659-81a5-4916-9fa3-7943ed5c3e53")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3347,6 +3431,12 @@
 		(path "/e23d8c8a-54da-4d71-a6e3-4f4e9089ac18")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3544,6 +3634,12 @@
 		(path "/a19077c3-6e9d-48f3-8216-4dd3fc888505")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3741,6 +3837,12 @@
 		(path "/4420b570-1913-4058-9a58-7e17a36e4e81")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3938,6 +4040,12 @@
 		(path "/3e06b659-8507-4fa0-afff-234eeb075402")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4135,6 +4243,12 @@
 		(path "/df0549a1-1b71-4619-b64c-22602be26048")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4332,6 +4446,12 @@
 		(path "/4746219d-ef4e-478f-b308-90b301dd25c0")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4529,6 +4649,12 @@
 		(path "/d435c8a9-7db3-40bb-969a-ceb354bcc938")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4726,6 +4852,12 @@
 		(path "/501a934d-3bdd-4cf2-af7e-3256b8eef24f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4923,6 +5055,12 @@
 		(path "/66495f2d-4a71-47fc-9516-0cb79c64b3dd")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "5" "4" "2" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5354,6 +5492,12 @@
 		(path "/6bf4fdf5-d295-4b60-9eb5-6c5502117359")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5894,6 +6038,12 @@
 		(path "/9c7dc4e8-6dad-4beb-baf8-9d60cb2da24d")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5990,7 +6140,7 @@
 		)
 		(descr "SOD-323")
 		(tags "SOD-323")
-		(property "Reference" "D3"
+		(property "Reference" "D1"
 			(at -118 19.5 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -6083,6 +6233,12 @@
 		(path "/57cdac26-acac-485a-9267-c76f5cf38607")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6281,7 +6437,7 @@
 			(size 0.6 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-A)")
+			(net "Net-(D1-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "493fca68-c040-4e7d-8040-58958250010e")
@@ -6410,6 +6566,12 @@
 		(path "/f5f8967c-dcd2-4b8d-b0ae-a593b523288a")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6607,6 +6769,12 @@
 		(path "/bd6fad05-88f4-4354-b170-96538a6a4c57")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7028,6 +7196,12 @@
 		(path "/45adfed9-aea2-450b-9afc-542a6dde3bea")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7225,6 +7399,12 @@
 		(path "/f4df6f89-baa9-458a-978c-70508634e343")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7422,6 +7602,12 @@
 		(path "/3c72cc15-4779-4ee4-ad6d-003d0405aa8c")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7611,6 +7797,12 @@
 		(path "/e0557c80-bcf3-4777-a806-d6511e31a6f0")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7948,6 +8140,12 @@
 		(path "/8dc79cbb-199c-4597-9f8a-1ad712f382c4")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8254,6 +8452,16 @@
 		(path "/74eb48b5-b953-4b16-9030-0e2291c11789")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "19" "26" "46" "47" "56" "52" "53" "55" "54" "51" "20" "21" "24"
+					"25" "48" "43" "22" "33" "42" "49" "10" "1" "57" "44" "45" "23" "50"
+					"2" "3" "4" "5" "6" "7" "8" "9" "11" "12" "13" "14" "15" "16" "17" "18"
+					"27" "28" "29" "30" "31" "32" "34" "35" "36" "37" "38" "39" "40" "41"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8605,6 +8813,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "IOVDD_1")
+			(pintype "power_in")
 			(uuid "4ca4e774-355b-48e7-bb34-c7b3558b9b1c")
 		)
 		(pad "2" smd roundrect
@@ -8613,6 +8823,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO0-Pad2)")
+			(pinfunction "GPIO0_2")
+			(pintype "bidirectional+no_connect")
 			(uuid "1acd519d-525e-408c-9e98-6ceed6412c60")
 		)
 		(pad "3" smd roundrect
@@ -8621,6 +8833,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO1-Pad3)")
+			(pinfunction "GPIO1_3")
+			(pintype "bidirectional+no_connect")
 			(uuid "fbb3cad4-2910-416e-846f-e0d64eb2ef6b")
 		)
 		(pad "4" smd roundrect
@@ -8629,6 +8843,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO2-Pad4)")
+			(pinfunction "GPIO2_4")
+			(pintype "bidirectional+no_connect")
 			(uuid "3b968d56-e2cb-441b-b52d-e9775885b18f")
 		)
 		(pad "5" smd roundrect
@@ -8637,6 +8853,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/EPD_MOSI")
+			(pinfunction "GPIO3_5")
+			(pintype "bidirectional")
 			(uuid "32fe8066-2cdf-47ef-a600-ff8fa9fa2bac")
 		)
 		(pad "6" smd roundrect
@@ -8645,6 +8863,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO4-Pad6)")
+			(pinfunction "GPIO4_6")
+			(pintype "bidirectional+no_connect")
 			(uuid "9a8ea717-be47-4816-807a-cda883ff7136")
 		)
 		(pad "7" smd roundrect
@@ -8653,6 +8873,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO5-Pad7)")
+			(pinfunction "GPIO5_7")
+			(pintype "bidirectional+no_connect")
 			(uuid "05c4e6f0-f81c-4611-a602-febfa5cdd833")
 		)
 		(pad "8" smd roundrect
@@ -8661,6 +8883,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/EPD_SCK")
+			(pinfunction "GPIO6_8")
+			(pintype "bidirectional")
 			(uuid "da8f6a09-4f0a-410d-bc9a-6e9ba6b3fcc2")
 		)
 		(pad "9" smd roundrect
@@ -8669,6 +8893,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/EPD_CS")
+			(pinfunction "GPIO7_9")
+			(pintype "bidirectional")
 			(uuid "eaaccb9b-1f57-43c3-a176-7a5524fbf44c")
 		)
 		(pad "10" smd roundrect
@@ -8677,6 +8903,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "IOVDD_10")
+			(pintype "passive")
 			(uuid "29a2d11d-2e81-41ef-975a-ebae0763f73b")
 		)
 		(pad "11" smd roundrect
@@ -8685,6 +8913,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/EPD_DC")
+			(pinfunction "GPIO8_11")
+			(pintype "bidirectional")
 			(uuid "834c0779-fd40-47ba-bca3-038313d9079f")
 		)
 		(pad "12" smd roundrect
@@ -8693,6 +8923,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/EPD_RST")
+			(pinfunction "GPIO9_12")
+			(pintype "bidirectional")
 			(uuid "2155c5a4-c493-4fa8-b6ef-c753a63d34b4")
 		)
 		(pad "13" smd roundrect
@@ -8701,6 +8933,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/EPD_BUSY")
+			(pinfunction "GPIO10_13")
+			(pintype "bidirectional")
 			(uuid "4bd269e7-561c-4bba-820c-2f67028b7a83")
 		)
 		(pad "14" smd roundrect
@@ -8709,6 +8943,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO11-Pad14)")
+			(pinfunction "GPIO11_14")
+			(pintype "bidirectional+no_connect")
 			(uuid "5ec940d9-2490-4898-866e-17fc76459f4c")
 		)
 		(pad "15" smd roundrect
@@ -8716,7 +8952,9 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_A")
+			(net "/BTN_C")
+			(pinfunction "GPIO12_15")
+			(pintype "bidirectional")
 			(uuid "9ed3be8c-e6b9-4ac9-ae56-7c3c265ce005")
 		)
 		(pad "16" smd roundrect
@@ -8725,6 +8963,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/BTN_B")
+			(pinfunction "GPIO13_16")
+			(pintype "bidirectional")
 			(uuid "66e7b64d-45be-4445-8020-097e39073d3e")
 		)
 		(pad "17" smd roundrect
@@ -8732,7 +8972,9 @@
 			(size 0.2 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_C")
+			(net "/BTN_A")
+			(pinfunction "GPIO14_17")
+			(pintype "bidirectional")
 			(uuid "5dad2c8c-b05d-4ab7-891d-957d94e5c85d")
 		)
 		(pad "18" smd roundrect
@@ -8741,6 +8983,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/PWR_HOLD")
+			(pinfunction "GPIO15_18")
+			(pintype "bidirectional")
 			(uuid "fee2a0bf-15a2-4a6e-ba38-8a71d409e3d5")
 		)
 		(pad "19" smd roundrect
@@ -8749,6 +8993,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "TESTEN_19")
+			(pintype "input")
 			(uuid "3093a5ed-4cb2-4930-b381-4fb6925a42a9")
 		)
 		(pad "20" smd roundrect
@@ -8757,6 +9003,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-XIN)")
+			(pinfunction "XIN_20")
+			(pintype "input")
 			(uuid "65a78ab9-afa9-40c2-8be3-392dd4aa273a")
 		)
 		(pad "21" smd roundrect
@@ -8765,6 +9013,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-XOUT)")
+			(pinfunction "XOUT_21")
+			(pintype "output")
 			(uuid "a54ab243-28f2-444d-9b84-e2343495646c")
 		)
 		(pad "22" smd roundrect
@@ -8773,6 +9023,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "IOVDD_22")
+			(pintype "passive")
 			(uuid "745a6e64-78e1-44be-b01c-704dd3bc26ea")
 		)
 		(pad "23" smd roundrect
@@ -8781,6 +9033,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+1V1")
+			(pinfunction "DVDD_23")
+			(pintype "power_in")
 			(uuid "55d7512a-59fe-48cb-b124-0e47885d6b1e")
 		)
 		(pad "24" smd roundrect
@@ -8789,6 +9043,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-SWCLK-Pad24)")
+			(pinfunction "SWCLK_24")
+			(pintype "input+no_connect")
 			(uuid "f7a474f9-4275-45af-8104-15a3cc44a733")
 		)
 		(pad "25" smd roundrect
@@ -8797,6 +9053,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-SWDIO-Pad25)")
+			(pinfunction "SWDIO_25")
+			(pintype "bidirectional+no_connect")
 			(uuid "4245e873-7a21-4b32-b0c4-324e3a46c6a3")
 		)
 		(pad "26" smd roundrect
@@ -8805,6 +9063,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/RUN")
+			(pinfunction "RUN_26")
+			(pintype "input")
 			(uuid "da6b058b-a7e4-4f51-9e22-4e57dcd4244d")
 		)
 		(pad "27" smd roundrect
@@ -8813,6 +9073,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO16-Pad27)")
+			(pinfunction "GPIO16_27")
+			(pintype "bidirectional+no_connect")
 			(uuid "0003da5f-a2bc-46f3-b739-daf32e0f9e84")
 		)
 		(pad "28" smd roundrect
@@ -8821,6 +9083,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO17-Pad28)")
+			(pinfunction "GPIO17_28")
+			(pintype "bidirectional+no_connect")
 			(uuid "91fbba35-4071-4b29-aa28-843f8327c195")
 		)
 		(pad "29" smd roundrect
@@ -8829,6 +9093,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO18-Pad29)")
+			(pinfunction "GPIO18_29")
+			(pintype "bidirectional+no_connect")
 			(uuid "16d1a888-a1c5-460c-9ea6-3f8357c3b6a7")
 		)
 		(pad "30" smd roundrect
@@ -8837,6 +9103,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO19-Pad30)")
+			(pinfunction "GPIO19_30")
+			(pintype "bidirectional+no_connect")
 			(uuid "eead905b-3aa7-4b61-b76a-054115a22a5a")
 		)
 		(pad "31" smd roundrect
@@ -8845,6 +9113,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO20-Pad31)")
+			(pinfunction "GPIO20_31")
+			(pintype "bidirectional+no_connect")
 			(uuid "fb2a7a3d-ad95-415e-a361-f5d502d476f9")
 		)
 		(pad "32" smd roundrect
@@ -8853,6 +9123,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO21-Pad32)")
+			(pinfunction "GPIO21_32")
+			(pintype "bidirectional+no_connect")
 			(uuid "011b7afe-95b2-47fe-8912-be816c810451")
 		)
 		(pad "33" smd roundrect
@@ -8861,6 +9133,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "IOVDD_33")
+			(pintype "passive")
 			(uuid "f404b7ea-d90c-45c7-9dc4-eb79f43d608d")
 		)
 		(pad "34" smd roundrect
@@ -8869,6 +9143,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/FL_PWM")
+			(pinfunction "GPIO22_34")
+			(pintype "bidirectional")
 			(uuid "9a6e6b78-9f40-4bef-9fea-9baed370eb08")
 		)
 		(pad "35" smd roundrect
@@ -8877,6 +9153,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CHG_STAT")
+			(pinfunction "GPIO23_35")
+			(pintype "bidirectional")
 			(uuid "f97d4f8a-aed2-40eb-a7d3-b77719577899")
 		)
 		(pad "36" smd roundrect
@@ -8885,6 +9163,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/VBUS_SENSE")
+			(pinfunction "GPIO24_36")
+			(pintype "bidirectional")
 			(uuid "07570a7f-ab0c-476d-92c4-e53fc61939a3")
 		)
 		(pad "37" smd roundrect
@@ -8893,6 +9173,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/BTN_UNLOCK")
+			(pinfunction "GPIO25_37")
+			(pintype "bidirectional")
 			(uuid "789ba82a-6f0a-4aa6-ba8e-4012c4c5529b")
 		)
 		(pad "38" smd roundrect
@@ -8901,6 +9183,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/BAT_SENSE")
+			(pinfunction "GPIO26/ADC0_38")
+			(pintype "bidirectional")
 			(uuid "0cd2f516-476e-4d26-9beb-7c8c6973c2a1")
 		)
 		(pad "39" smd roundrect
@@ -8909,6 +9193,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO27{slash}ADC1-Pad39)")
+			(pinfunction "GPIO27/ADC1_39")
+			(pintype "bidirectional+no_connect")
 			(uuid "19ffe167-3e8e-46be-b7bc-d2ab34ffe698")
 		)
 		(pad "40" smd roundrect
@@ -8917,6 +9203,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO28{slash}ADC2-Pad40)")
+			(pinfunction "GPIO28/ADC2_40")
+			(pintype "bidirectional+no_connect")
 			(uuid "42ebce56-451d-4ef1-9172-f31972213705")
 		)
 		(pad "41" smd roundrect
@@ -8925,6 +9213,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO29{slash}ADC3-Pad41)")
+			(pinfunction "GPIO29/ADC3_41")
+			(pintype "bidirectional+no_connect")
 			(uuid "ceb4187b-1b66-47ee-8ca9-3edd83a64580")
 		)
 		(pad "42" smd roundrect
@@ -8933,6 +9223,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "IOVDD_42")
+			(pintype "passive")
 			(uuid "07b37fe4-612b-478d-b5b4-b259b51f967c")
 		)
 		(pad "43" smd roundrect
@@ -8941,6 +9233,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "ADC_AVDD_43")
+			(pintype "power_in")
 			(uuid "79ac6376-7f39-45fa-8c1d-4ec6f9fdccdb")
 		)
 		(pad "44" smd roundrect
@@ -8949,6 +9243,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VREG_VIN_44")
+			(pintype "power_in")
 			(uuid "469db670-5974-4095-b0b6-0f7e5120782a")
 		)
 		(pad "45" smd roundrect
@@ -8957,6 +9253,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+1V1")
+			(pinfunction "VREG_VOUT_45")
+			(pintype "power_out")
 			(uuid "72ae6c7e-21a3-4819-be6d-701f21d0f3ff")
 		)
 		(pad "46" smd roundrect
@@ -8965,6 +9263,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-USB_DM)")
+			(pinfunction "USB_DM_46")
+			(pintype "bidirectional")
 			(uuid "6f913835-a7cc-40a4-83c1-c816e53da2e0")
 		)
 		(pad "47" smd roundrect
@@ -8973,6 +9273,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(U1-USB_DP)")
+			(pinfunction "USB_DP_47")
+			(pintype "bidirectional")
 			(uuid "9aa91c0f-0110-4c14-928c-384010ef0f51")
 		)
 		(pad "48" smd roundrect
@@ -8981,6 +9283,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "USB_VDD_48")
+			(pintype "power_in")
 			(uuid "a725271c-5870-4c26-94c5-e395932f9401")
 		)
 		(pad "49" smd roundrect
@@ -8989,6 +9293,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "IOVDD_49")
+			(pintype "passive")
 			(uuid "52dd5bbc-1b91-41e5-b5ff-9b318b148a7d")
 		)
 		(pad "50" smd roundrect
@@ -8997,6 +9303,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+1V1")
+			(pinfunction "DVDD_50")
+			(pintype "passive")
 			(uuid "ee1253b0-ce0c-4515-9be7-3e99dc196130")
 		)
 		(pad "51" smd roundrect
@@ -9005,6 +9313,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/QSPI_SD3")
+			(pinfunction "QSPI_SD3_51")
+			(pintype "bidirectional")
 			(uuid "bd306263-a182-45ad-ae2d-6176dc4bb695")
 		)
 		(pad "52" smd roundrect
@@ -9013,6 +9323,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/QSPI_SCLK")
+			(pinfunction "QSPI_SCLK_52")
+			(pintype "output")
 			(uuid "8e3b5031-28b0-428a-9745-5dfd2096915a")
 		)
 		(pad "53" smd roundrect
@@ -9021,6 +9333,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/QSPI_SD0")
+			(pinfunction "QSPI_SD0_53")
+			(pintype "bidirectional")
 			(uuid "f401a42a-5860-4330-a568-1dd4e732669e")
 		)
 		(pad "54" smd roundrect
@@ -9029,6 +9343,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/QSPI_SD2")
+			(pinfunction "QSPI_SD2_54")
+			(pintype "bidirectional")
 			(uuid "c5945cc0-7cc1-4039-b089-5f06a0eeab6f")
 		)
 		(pad "55" smd roundrect
@@ -9037,6 +9353,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/QSPI_SD1")
+			(pinfunction "QSPI_SD1_55")
+			(pintype "bidirectional")
 			(uuid "06f5d80f-5919-4724-975c-91d210aeea4a")
 		)
 		(pad "56" smd roundrect
@@ -9045,6 +9363,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/QSPI_SS")
+			(pinfunction "~{QSPI_SS}_56")
+			(pintype "output")
 			(uuid "b2a2f0b6-1a8d-4af4-acb2-aecbcc4c6629")
 		)
 		(pad "57" smd rect
@@ -9053,6 +9373,8 @@
 			(property pad_prop_heatsink)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
+			(pinfunction "GND_57")
+			(pintype "power_in")
 			(zone_connect 2)
 			(uuid "689b1d4e-712d-4315-83d6-37d4d938cad1")
 		)
@@ -9180,6 +9502,12 @@
 		(path "/b46e201d-e5d2-4d41-871c-a59911a50c12")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9338,6 +9666,12 @@
 		(path "/8d81056f-1cbb-4012-8978-3dda4ff521c8")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -9480,6 +9814,12 @@
 		(path "/687afd64-671d-4b64-9aa9-7344cc1266bf")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9677,6 +10017,12 @@
 		(path "/a5c8762f-b81e-421e-8f6d-5df873c50322")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9874,6 +10220,12 @@
 		(path "/9aa6eddc-7f79-48ff-b77f-1b8727c58771")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10295,6 +10647,12 @@
 		(path "/b6b81c88-8b80-4bd2-8568-d3e8939afd0b")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10492,6 +10850,12 @@
 		(path "/6269175d-d83a-4e2e-bf43-abececf1035f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10689,6 +11053,12 @@
 		(path "/af41e8c9-e579-4659-ac04-14178fa2168c")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10872,6 +11242,14 @@
 		(path "/3acd9134-0df3-4f19-8dd8-841fa3275714")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14" "15"
+					"16" "17" "18" "19" "20" "21" "22" "23" "24" "MP"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11174,7 +11552,7 @@
 		)
 		(descr "Side push button (https://www.alps.com/prod/info/E/PDF/Tact/SurfaceMount/SKRT/SKRT.pdf)")
 		(tags "push horizontal SPST 1P1T")
-		(property "Reference" "SW3"
+		(property "Reference" "SW1"
 			(at 0.0003 -2.6 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -11186,7 +11564,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "A"
 			(at 0 2.9 180)
 			(layer "F.Fab")
 			(uuid "e3313784-fe7f-454a-b2b0-3e990f4caeba")
@@ -11265,6 +11643,12 @@
 		(path "/e68bbcde-7e2e-428f-9f65-7c08bb25e106")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11557,7 +11941,7 @@
 			(size 0.6 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-A)")
+			(net "Net-(D1-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "e21f675b-e588-45e1-9863-01a024f51a92")
@@ -11700,6 +12084,12 @@
 		(path "/fd6e7a31-b8ba-48b9-ab2c-5c9a06098bc7")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12121,6 +12511,12 @@
 		(path "/c3185e1b-5d06-4a62-bd0b-3b30d61e9b56")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12318,6 +12714,12 @@
 		(path "/e7947c7f-42db-4d93-84d0-f3a598e99ea1")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12515,6 +12917,12 @@
 		(path "/aa6a8b5d-d5a1-4dc9-a810-633e80ad182f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12712,6 +13120,12 @@
 		(path "/90a61ded-2187-407e-8076-0bed65d690a4")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12909,6 +13323,12 @@
 		(path "/6398a11a-301a-48c6-ad2f-8a58af7cb8ba")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13057,6 +13477,12 @@
 		(path "/36d887ed-201d-40b0-af4e-d0da0ce0ae36")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13215,6 +13641,12 @@
 		(path "/59bd5d10-bba6-4e2c-b15c-253aef7bdc2a")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13402,6 +13834,12 @@
 		(path "/bae42acd-d986-4354-91c8-36bf4265d838")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13942,6 +14380,12 @@
 		(path "/d6e20e30-c1fa-4c28-8211-fe7725e714ba")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14129,6 +14573,12 @@
 		(path "/c763189d-e423-464c-81b9-24096015b9c3")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14564,6 +15014,12 @@
 		(path "/95fa6c68-9a55-4cdc-9514-ac11fe9d37f1")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14753,6 +15209,12 @@
 		(path "/ad930276-09df-4d71-8367-9773a9125acd")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15051,6 +15513,12 @@
 		(path "/95ed4e06-4ada-4601-9df1-e2b1ba9dce17")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -15206,6 +15674,12 @@
 		(path "/6be31992-c5bf-4305-867e-178ed9133faf")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15403,6 +15877,12 @@
 		(path "/95890ea6-0bbe-4115-81a7-3534082d2a4d")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15600,6 +16080,12 @@
 		(path "/dafe23f7-b879-4b6d-8496-a29c67d7b4ee")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15797,6 +16283,12 @@
 		(path "/9fd30186-ddee-4302-8a24-e765a8854913")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15955,6 +16447,12 @@
 		(path "/eda4c5d6-a066-4c20-9f79-2c97be42efaf")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -16110,6 +16608,12 @@
 		(path "/8ac275b8-5517-4f74-a10a-66bfab5af98b")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "6" "5" "2" "3" "7" "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16531,6 +17035,12 @@
 		(path "/879f02f5-9bd5-4997-838c-4b6c74f2ea4f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16728,6 +17238,12 @@
 		(path "/7bd5fcfa-96d2-499f-941a-a1b8e012ab5a")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16904,6 +17420,12 @@
 		(path "/dcd29fa3-0b62-4135-968c-886544595159")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17231,6 +17753,12 @@
 		(path "/e7212cf1-2fb2-438d-8fa4-eb75eee7dc6f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17652,6 +18180,12 @@
 		(path "/5034317c-d8d6-4665-9f4c-1183efdfc4dc")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17748,7 +18282,7 @@
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R16"
+		(property "Reference" "R20"
 			(at -34.4 23 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -17849,6 +18383,12 @@
 		(path "/083eff5c-ce19-4e6e-90b8-4eb0e737d441")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17909,7 +18449,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_A")
+			(net "/BTN_C")
 			(pintype "passive")
 			(uuid "480bfc70-05f5-4fc2-9a91-0f8e81e59d7e")
 		)
@@ -18032,6 +18572,12 @@
 		(path "/3352e746-bfd9-4685-a4ac-a004f9f95d9d")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "MP")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18172,7 +18718,7 @@
 		)
 		(descr "SOD-323")
 		(tags "SOD-323")
-		(property "Reference" "D1"
+		(property "Reference" "D3"
 			(at 19.2 -19.5 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -18265,6 +18811,12 @@
 		(path "/23f22026-4c03-4dbf-be40-d44cb7daf705")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18463,7 +19015,7 @@
 			(size 0.6 0.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D1-A)")
+			(net "Net-(D3-A)")
 			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "2b98d4ae-2578-45ef-93d0-fec90b70c72c")
@@ -18583,6 +19135,14 @@
 		(path "/ee436eaf-7c8f-466f-98b9-587540d10bf3")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "B1" "B12" "A1" "A12" "A9" "B4" "B9" "A4" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19072,6 +19632,12 @@
 		(path "/50597cae-76c4-4f25-8079-6a86a9bc4836")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19269,6 +19835,12 @@
 		(path "/305aa882-5686-4625-8734-74c2bab3fdc8")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19458,6 +20030,12 @@
 		(path "/a9b82f62-7515-4895-8969-c2c1f4493586")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19694,7 +20272,7 @@
 		)
 		(descr "Side push button (https://www.alps.com/prod/info/E/PDF/Tact/SurfaceMount/SKRT/SKRT.pdf)")
 		(tags "push horizontal SPST 1P1T")
-		(property "Reference" "SW1"
+		(property "Reference" "SW3"
 			(at 0.0003 -2.6 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -19706,7 +20284,7 @@
 				)
 			)
 		)
-		(property "Value" "A"
+		(property "Value" "C"
 			(at 0 2.9 180)
 			(layer "F.Fab")
 			(uuid "9c41880e-da89-43f7-8aac-57b1a7b9146b")
@@ -19785,6 +20363,12 @@
 		(path "/d76f94d2-bc26-46d3-8fa7-0494704db000")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20077,7 +20661,7 @@
 			(size 0.6 1.8)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D1-A)")
+			(net "Net-(D3-A)")
 			(pinfunction "2_2")
 			(pintype "passive")
 			(uuid "a8acf89d-ce06-416c-847d-226b7a62f971")
@@ -20119,7 +20703,7 @@
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R20"
+		(property "Reference" "R16"
 			(at -118.4 23 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20220,6 +20804,12 @@
 		(path "/38bc31ab-2bd9-4164-9259-a40fa0053c81")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20280,7 +20870,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_C")
+			(net "/BTN_A")
 			(pintype "passive")
 			(uuid "6545252d-fd77-4cee-b12f-c8eced5d868a")
 		)
@@ -20420,6 +21010,12 @@
 		(path "/e504eea8-f2c0-4cf3-9185-9a3b448981f6")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20855,6 +21451,12 @@
 		(path "/b1d08b58-df59-40da-9fb6-836b8b1529f6")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "2" "6" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21256,6 +21858,12 @@
 		(path "/4096c2e8-429d-4124-b766-cebe067e8669")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21453,6 +22061,12 @@
 		(path "/778c33dc-d2fb-4769-9b5e-7d4c0d919c68")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21650,6 +22264,12 @@
 		(path "/24d5498f-24b7-4878-aa31-f264dc29fd76")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21846,6 +22466,12 @@
 		(path "/ec08abbd-fc69-4a4e-9b96-5144412504a3")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22066,6 +22692,12 @@
 		(path "/3aa7e757-2109-4026-a197-b8063c478472")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22224,6 +22856,12 @@
 		(path "/0adc07c8-857c-4d94-8737-f52bfc1b866e")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -22379,6 +23017,12 @@
 		(path "/b96b6fc0-a900-44fd-8faa-f317845df7c7")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22568,6 +23212,12 @@
 		(path "/74912918-57ea-4875-bcb4-dc9cf8538855")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22887,6 +23537,12 @@
 		(path "/f9eacfa9-0262-4e8b-9f4f-e3cfa55d15d3")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23224,6 +23880,12 @@
 		(path "/7ed3cec4-c2d5-45c3-bc10-eae7183b0a23")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23421,6 +24083,12 @@
 		(path "/c9f424b2-0461-4a19-9f4c-99809e8de754")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23618,6 +24286,12 @@
 		(path "/a6397211-f1ff-47be-ab17-b1a87365de02")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23714,7 +24388,7 @@
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
-		(property "Reference" "R19"
+		(property "Reference" "R15"
 			(at -112.3997 20.26 180)
 			(layer "F.SilkS")
 			(hide yes)
@@ -23815,6 +24489,12 @@
 		(path "/2be0637b-c223-4fad-8de3-0377ac6c9778")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23875,7 +24555,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "Net-(D3-A)")
+			(net "Net-(D1-A)")
 			(pintype "passive")
 			(uuid "d5e3a5ba-36c4-4d8b-96b4-0c15b30954c8")
 		)
@@ -23884,7 +24564,7 @@
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_C")
+			(net "/BTN_A")
 			(pintype "passive")
 			(uuid "54bd6d50-37d2-4a8a-93f1-1a774efee5cd")
 		)
@@ -24012,6 +24692,12 @@
 		(path "/6c8b197a-6347-47f9-adee-a7a2d48ac037")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24802,7 +25488,7 @@
 			)
 		)
 	)
-	(gr_text "A"
+	(gr_text "C"
 		(at 123.25 64.5 0)
 		(layer "F.SilkS")
 		(uuid "e096d651-8970-4c2e-9e08-92c6f9f12910")
@@ -24824,7 +25510,7 @@
 			)
 		)
 	)
-	(gr_text "C"
+	(gr_text "A"
 		(at 172 64.5 0)
 		(layer "F.SilkS")
 		(uuid "22b9421f-6c53-4a13-9e6b-ca69f7917dfd")
@@ -29300,116 +29986,116 @@
 		(uuid "f8db6c39-015b-4d2d-9099-e6f210db409b")
 	)
 	(segment
-		(start 118.598683 67.193688)
-		(end 119.25 66.542372)
+		(start 167.348683 67.193688)
+		(end 168 66.542372)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-A)")
-		(uuid "17f34dd3-0d06-4d4c-a647-a0771d3e389c")
+		(uuid "09f47209-69b7-417b-8139-56a32900bea2")
 	)
 	(segment
-		(start 115.353688 67.193688)
-		(end 118.598683 67.193688)
+		(start 163.55 66.64)
+		(end 163.55 65.3)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-A)")
-		(uuid "1da32998-dd28-4ee5-a50a-7591fcaefff8")
+		(uuid "422cc512-d429-4ce7-978c-3e3f4f87e740")
 	)
 	(segment
-		(start 119.25 66.542372)
-		(end 119.25 66)
+		(start 168 66.542372)
+		(end 168 66)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-A)")
-		(uuid "54a50fc0-7377-49b0-8b5b-fe38dd3d9041")
+		(uuid "4bc61584-16b9-49d5-8e3b-46d094bfa774")
 	)
 	(segment
-		(start 115.354 67.194)
-		(end 114.8 66.64)
+		(start 164.103688 67.193688)
+		(end 167.348683 67.193688)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-A)")
-		(uuid "5af2bdfe-dd89-4f99-806b-eabee83775fd")
+		(uuid "57ac01c3-ac4c-4a53-8767-5164d983f9f0")
 	)
 	(segment
-		(start 114.8 66.64)
-		(end 114.8 65.3)
+		(start 164.104 67.194)
+		(end 163.55 66.64)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D1-A)")
-		(uuid "6a9274e2-85b1-4b38-bae3-22064732f6c0")
+		(uuid "bfeae29d-ca0d-426b-af5f-6bd884cba81e")
 	)
 	(segment
-		(start 135.7 79.1)
-		(end 135.7 80.1)
+		(start 161.8 67.3)
+		(end 161.43 67.67)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "a0efaf66-231c-472b-aef4-80934c1b0c16")
+		(uuid "2dede50e-ff6d-4785-bea8-e15a5b8e918d")
 	)
 	(segment
-		(start 113.4 67.3)
-		(end 114.1 67.3)
+		(start 162.2 67.3)
+		(end 162.8 67.3)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "a7c3a8b9-b939-4414-a4ca-bc6957038141")
+		(uuid "38f513ae-71d5-4eea-9cb5-518622d061ae")
 	)
 	(segment
-		(start 114.4 67.3)
-		(end 115 67.9)
+		(start 141.785424 81.56)
+		(end 140.11 81.56)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "b2677461-3141-4302-9367-a01a77d1884e")
-	)
-	(via
-		(at 135.7 80.1)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/BTN_A")
-		(uuid "152c4dd6-8218-40d8-b83d-8b877e27ff20")
-	)
-	(via
-		(at 115 67.9)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/BTN_A")
-		(uuid "d4d5c69f-8767-4544-b93b-ba1608e083ed")
+		(uuid "51b10004-b1d5-47e4-88de-7ca79d90e840")
 	)
 	(segment
-		(start 134.4 78.8)
-		(end 135.7 80.1)
+		(start 140.11 81.56)
+		(end 136.85 78.3)
 		(width 0.2)
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "4e728e14-db96-466c-9c95-07eb8d8e34af")
+		(uuid "5c6de765-f708-4b52-89d6-4a6d3d44568a")
 	)
 	(segment
-		(start 134.4 73.5)
-		(end 128.8 67.9)
+		(start 142.711091 72.288909)
+		(end 142.711091 80.634333)
 		(width 0.2)
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "8804a3df-1829-4a78-a35d-70efcc947d15")
+		(uuid "9db3b25b-cd57-41c6-8314-fa30a657d864")
 	)
 	(segment
-		(start 134.4 78.8)
-		(end 134.4 73.5)
+		(start 147.33 67.67)
+		(end 142.711091 72.288909)
 		(width 0.2)
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "c7220121-0336-4205-8037-2e406571d4ca")
+		(uuid "a8648a9c-8259-4d33-9d94-2cd2b99860b1")
 	)
 	(segment
-		(start 115 67.9)
-		(end 128.8 67.9)
+		(start 161.43 67.67)
+		(end 147.33 67.67)
 		(width 0.2)
-		(layer "B.Cu")
+		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "fff1dc18-cd39-4401-a7d6-019cd9ba81b9")
+		(uuid "a86d0502-bc2a-4beb-9477-88239b653c6d")
+	)
+	(segment
+		(start 142.711091 80.634333)
+		(end 141.785424 81.56)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_A")
+		(uuid "b3555a2e-55a1-4ff6-940b-60375bbdb7f7")
+	)
+	(segment
+		(start 136.85 78.3)
+		(end 136.3 78.3)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_A")
+		(uuid "e2a27dd1-41cb-4b67-9d78-5ba0598f8682")
 	)
 	(segment
 		(start 113.93 78.65)
@@ -30676,44 +31362,44 @@
 		(uuid "ff9621e8-7b85-40e8-98cf-a4328a0a5367")
 	)
 	(segment
-		(start 167.348683 67.193688)
-		(end 168 66.542372)
+		(start 118.598683 67.193688)
+		(end 119.25 66.542372)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D3-A)")
-		(uuid "09f47209-69b7-417b-8139-56a32900bea2")
+		(uuid "17f34dd3-0d06-4d4c-a647-a0771d3e389c")
 	)
 	(segment
-		(start 163.55 66.64)
-		(end 163.55 65.3)
+		(start 115.353688 67.193688)
+		(end 118.598683 67.193688)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D3-A)")
-		(uuid "422cc512-d429-4ce7-978c-3e3f4f87e740")
+		(uuid "1da32998-dd28-4ee5-a50a-7591fcaefff8")
 	)
 	(segment
-		(start 168 66.542372)
-		(end 168 66)
+		(start 119.25 66.542372)
+		(end 119.25 66)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D3-A)")
-		(uuid "4bc61584-16b9-49d5-8e3b-46d094bfa774")
+		(uuid "54a50fc0-7377-49b0-8b5b-fe38dd3d9041")
 	)
 	(segment
-		(start 164.103688 67.193688)
-		(end 167.348683 67.193688)
+		(start 115.354 67.194)
+		(end 114.8 66.64)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D3-A)")
-		(uuid "57ac01c3-ac4c-4a53-8767-5164d983f9f0")
+		(uuid "5af2bdfe-dd89-4f99-806b-eabee83775fd")
 	)
 	(segment
-		(start 164.104 67.194)
-		(end 163.55 66.64)
+		(start 114.8 66.64)
+		(end 114.8 65.3)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(D3-A)")
-		(uuid "bfeae29d-ca0d-426b-af5f-6bd884cba81e")
+		(uuid "6a9274e2-85b1-4b38-bae3-22064732f6c0")
 	)
 	(segment
 		(start 133.1 69.1)
@@ -31556,76 +32242,76 @@
 		(uuid "b4dec902-febc-4dd4-9299-edca40e1c796")
 	)
 	(segment
-		(start 161.8 67.3)
-		(end 161.43 67.67)
+		(start 135.7 79.1)
+		(end 135.7 80.1)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_C")
-		(uuid "2dede50e-ff6d-4785-bea8-e15a5b8e918d")
+		(uuid "a0efaf66-231c-472b-aef4-80934c1b0c16")
 	)
 	(segment
-		(start 162.2 67.3)
-		(end 162.8 67.3)
+		(start 113.4 67.3)
+		(end 114.1 67.3)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_C")
-		(uuid "38f513ae-71d5-4eea-9cb5-518622d061ae")
+		(uuid "a7c3a8b9-b939-4414-a4ca-bc6957038141")
 	)
 	(segment
-		(start 141.785424 81.56)
-		(end 140.11 81.56)
+		(start 114.4 67.3)
+		(end 115 67.9)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_C")
-		(uuid "51b10004-b1d5-47e4-88de-7ca79d90e840")
+		(uuid "b2677461-3141-4302-9367-a01a77d1884e")
+	)
+	(via
+		(at 135.7 80.1)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/BTN_C")
+		(uuid "152c4dd6-8218-40d8-b83d-8b877e27ff20")
+	)
+	(via
+		(at 115 67.9)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/BTN_C")
+		(uuid "d4d5c69f-8767-4544-b93b-ba1608e083ed")
 	)
 	(segment
-		(start 140.11 81.56)
-		(end 136.85 78.3)
+		(start 134.4 78.8)
+		(end 135.7 80.1)
 		(width 0.2)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "/BTN_C")
-		(uuid "5c6de765-f708-4b52-89d6-4a6d3d44568a")
+		(uuid "4e728e14-db96-466c-9c95-07eb8d8e34af")
 	)
 	(segment
-		(start 142.711091 72.288909)
-		(end 142.711091 80.634333)
+		(start 134.4 73.5)
+		(end 128.8 67.9)
 		(width 0.2)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "/BTN_C")
-		(uuid "9db3b25b-cd57-41c6-8314-fa30a657d864")
+		(uuid "8804a3df-1829-4a78-a35d-70efcc947d15")
 	)
 	(segment
-		(start 147.33 67.67)
-		(end 142.711091 72.288909)
+		(start 134.4 78.8)
+		(end 134.4 73.5)
 		(width 0.2)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "/BTN_C")
-		(uuid "a8648a9c-8259-4d33-9d94-2cd2b99860b1")
+		(uuid "c7220121-0336-4205-8037-2e406571d4ca")
 	)
 	(segment
-		(start 161.43 67.67)
-		(end 147.33 67.67)
+		(start 115 67.9)
+		(end 128.8 67.9)
 		(width 0.2)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "/BTN_C")
-		(uuid "a86d0502-bc2a-4beb-9477-88239b653c6d")
-	)
-	(segment
-		(start 142.711091 80.634333)
-		(end 141.785424 81.56)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_C")
-		(uuid "b3555a2e-55a1-4ff6-940b-60375bbdb7f7")
-	)
-	(segment
-		(start 136.85 78.3)
-		(end 136.3 78.3)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_C")
-		(uuid "e2a27dd1-41cb-4b67-9d78-5ba0598f8682")
+		(uuid "fff1dc18-cd39-4401-a7d6-019cd9ba81b9")
 	)
 	(segment
 		(start 138.2 78.2)

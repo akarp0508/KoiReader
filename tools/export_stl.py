@@ -26,10 +26,10 @@ OUT = ROOT / "build/stl"
 # body -> a point on the face it is printed on (mm, model coordinates)
 PRINT_FACES = {
     "case_front": [-41, 0, 1],
-    "button_a": [-22.2672, -24.1352, -5.8],
-    "button_b": [2.4828, -24.1352, -5.8],
-    "button_c": [26.4828, -24.1352, -5.8],
-    "unlock_button": [23, 23, -5.8],
+    "button_a": [-24.75, -24.1, -7.3],
+    "button_b": [0, -24.1, -7.3],
+    "button_c": [24, -24.1, -7.3],
+    "unlock_button": [23, 23, -7.3],
 }
 PARTS = ["case_front", "case_back", "button_a", "button_b", "button_c", "unlock_button"]
 

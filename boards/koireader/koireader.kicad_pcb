@@ -204,6 +204,12 @@
 		(path "/ee7d3f61-65b1-4f42-809f-8ac99ba981c9")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -401,6 +407,12 @@
 		(path "/273bffe6-6016-4dc8-9cc6-4048cf9d011b")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "4" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1248,6 +1260,12 @@
 		(path "/cf9fd549-ea50-400f-9a34-d1632324f970")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1552,6 +1570,12 @@
 		(path "/64f75c89-bc8e-4142-a5bd-925913415efa")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1879,6 +1903,12 @@
 		(path "/4632de70-44d8-4de0-b778-2818319f61d9")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2063,6 +2093,12 @@
 		(path "/56a3844e-8d36-46b1-aa2a-32f7bf30b618")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2260,6 +2296,12 @@
 		(path "/34bf5674-85a1-4891-84c2-9c60613661d1")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2660,6 +2702,12 @@
 		(path "/408ecd9c-ec51-48d0-b231-ebc1e27fe395")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2857,6 +2905,12 @@
 		(path "/84c92123-55fc-4317-8e2f-6abde98b2ba0")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3046,6 +3100,12 @@
 		(path "/3cebc659-81a5-4916-9fa3-7943ed5c3e53")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3373,6 +3433,12 @@
 		(path "/e23d8c8a-54da-4d71-a6e3-4f4e9089ac18")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3570,6 +3636,12 @@
 		(path "/a19077c3-6e9d-48f3-8216-4dd3fc888505")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3767,6 +3839,12 @@
 		(path "/4420b570-1913-4058-9a58-7e17a36e4e81")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3964,6 +4042,12 @@
 		(path "/3e06b659-8507-4fa0-afff-234eeb075402")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4973,6 +5057,12 @@
 		(path "/66495f2d-4a71-47fc-9516-0cb79c64b3dd")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "5" "4" "2" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5950,6 +6040,12 @@
 		(path "/9c7dc4e8-6dad-4beb-baf8-9d60cb2da24d")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6139,6 +6235,12 @@
 		(path "/57cdac26-acac-485a-9267-c76f5cf38607")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6466,6 +6568,12 @@
 		(path "/f5f8967c-dcd2-4b8d-b0ae-a593b523288a")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6663,6 +6771,12 @@
 		(path "/bd6fad05-88f4-4354-b170-96538a6a4c57")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7084,6 +7198,12 @@
 		(path "/45adfed9-aea2-450b-9afc-542a6dde3bea")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7281,6 +7401,12 @@
 		(path "/f4df6f89-baa9-458a-978c-70508634e343")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7478,6 +7604,12 @@
 		(path "/3c72cc15-4779-4ee4-ad6d-003d0405aa8c")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7667,6 +7799,12 @@
 		(path "/e0557c80-bcf3-4777-a806-d6511e31a6f0")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8004,6 +8142,12 @@
 		(path "/8dc79cbb-199c-4597-9f8a-1ad712f382c4")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8310,6 +8454,16 @@
 		(path "/74eb48b5-b953-4b16-9030-0e2291c11789")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "19" "26" "46" "47" "56" "52" "53" "55" "54" "51" "20" "21" "24"
+					"25" "48" "43" "22" "33" "42" "49" "10" "1" "57" "44" "45" "23" "50"
+					"2" "3" "4" "5" "6" "7" "8" "9" "11" "12" "13" "14" "15" "16" "17" "18"
+					"27" "28" "29" "30" "31" "32" "34" "35" "36" "37" "38" "39" "40" "41"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8832,7 +8986,7 @@
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-GPIO15-Pad18)")
 			(pinfunction "GPIO15_18")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "fee2a0bf-15a2-4a6e-ba38-8a71d409e3d5")
 		)
 		(pad "19" smd roundrect
@@ -8932,7 +9086,7 @@
 			(roundrect_rratio 0.25)
 			(net "/CHG_STAT")
 			(pinfunction "GPIO17_28")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "91fbba35-4071-4b29-aa28-843f8327c195")
 		)
 		(pad "29" smd roundrect
@@ -9000,7 +9154,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_C")
+			(net "/BTN_A")
 			(pinfunction "GPIO23_35")
 			(pintype "bidirectional")
 			(uuid "f97d4f8a-aed2-40eb-a7d3-b77719577899")
@@ -9010,7 +9164,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_A")
+			(net "/BTN_B")
 			(pinfunction "GPIO24_36")
 			(pintype "bidirectional")
 			(uuid "07570a7f-ab0c-476d-92c4-e53fc61939a3")
@@ -9020,7 +9174,7 @@
 			(size 0.875 0.2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/BTN_B")
+			(net "/BTN_C")
 			(pinfunction "GPIO25_37")
 			(pintype "bidirectional")
 			(uuid "789ba82a-6f0a-4aa6-ba8e-4012c4c5529b")
@@ -9350,6 +9504,12 @@
 		(path "/b46e201d-e5d2-4d41-871c-a59911a50c12")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9656,6 +9816,12 @@
 		(path "/687afd64-671d-4b64-9aa9-7344cc1266bf")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9746,7 +9912,7 @@
 		(layer "F.Cu")
 		(uuid "5e316d08-373d-4543-9c38-bc6bbc9b5fec")
 		(transform
-			(translate 129 70.5)
+			(translate 128 70.5)
 			(rotate 180)
 			(scale 1 1)
 		)
@@ -9853,6 +10019,12 @@
 		(path "/a5c8762f-b81e-421e-8f6d-5df873c50322")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10050,6 +10222,12 @@
 		(path "/9aa6eddc-7f79-48ff-b77f-1b8727c58771")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10471,6 +10649,12 @@
 		(path "/b6b81c88-8b80-4bd2-8568-d3e8939afd0b")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10668,6 +10852,12 @@
 		(path "/6269175d-d83a-4e2e-bf43-abececf1035f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10865,6 +11055,12 @@
 		(path "/af41e8c9-e579-4659-ac04-14178fa2168c")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11890,6 +12086,12 @@
 		(path "/fd6e7a31-b8ba-48b9-ab2c-5c9a06098bc7")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12311,6 +12513,12 @@
 		(path "/c3185e1b-5d06-4a62-bd0b-3b30d61e9b56")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12711,6 +12919,12 @@
 		(path "/aa6a8b5d-d5a1-4dc9-a810-633e80ad182f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12908,6 +13122,12 @@
 		(path "/90a61ded-2187-407e-8076-0bed65d690a4")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13105,6 +13325,12 @@
 		(path "/6398a11a-301a-48c6-ad2f-8a58af7cb8ba")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13417,6 +13643,12 @@
 		(path "/59bd5d10-bba6-4e2c-b15c-253aef7bdc2a")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14150,6 +14382,12 @@
 		(path "/d6e20e30-c1fa-4c28-8211-fe7725e714ba")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14973,6 +15211,12 @@
 		(path "/ad930276-09df-4d71-8367-9773a9125acd")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15432,6 +15676,12 @@
 		(path "/6be31992-c5bf-4305-867e-178ed9133faf")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15832,6 +16082,12 @@
 		(path "/dafe23f7-b879-4b6d-8496-a29c67d7b4ee")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16029,6 +16285,12 @@
 		(path "/9fd30186-ddee-4302-8a24-e765a8854913")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16348,6 +16610,12 @@
 		(path "/8ac275b8-5517-4f74-a10a-66bfab5af98b")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "6" "5" "2" "3" "7" "8" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16769,6 +17037,12 @@
 		(path "/879f02f5-9bd5-4997-838c-4b6c74f2ea4f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16966,6 +17240,12 @@
 		(path "/7bd5fcfa-96d2-499f-941a-a1b8e012ab5a")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17142,6 +17422,12 @@
 		(path "/dcd29fa3-0b62-4135-968c-886544595159")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17469,6 +17755,12 @@
 		(path "/e7212cf1-2fb2-438d-8fa4-eb75eee7dc6f")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17890,6 +18182,12 @@
 		(path "/5034317c-d8d6-4665-9f4c-1183efdfc4dc")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18087,6 +18385,12 @@
 		(path "/083eff5c-ce19-4e6e-90b8-4eb0e737d441")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18509,6 +18813,12 @@
 		(path "/23f22026-4c03-4dbf-be40-d44cb7daf705")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19324,6 +19634,12 @@
 		(path "/50597cae-76c4-4f25-8079-6a86a9bc4836")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19521,6 +19837,12 @@
 		(path "/305aa882-5686-4625-8734-74c2bab3fdc8")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19710,6 +20032,12 @@
 		(path "/a9b82f62-7515-4895-8969-c2c1f4493586")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20478,6 +20806,12 @@
 		(path "/38bc31ab-2bd9-4164-9259-a40fa0053c81")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21526,6 +21860,12 @@
 		(path "/4096c2e8-429d-4124-b766-cebe067e8669")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21926,6 +22266,12 @@
 		(path "/24d5498f-24b7-4878-aa31-f264dc29fd76")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22122,6 +22468,12 @@
 		(path "/ec08abbd-fc69-4a4e-9b96-5144412504a3")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22342,6 +22694,12 @@
 		(path "/3aa7e757-2109-4026-a197-b8063c478472")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22661,6 +23019,12 @@
 		(path "/b96b6fc0-a900-44fd-8faa-f317845df7c7")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22850,6 +23214,12 @@
 		(path "/74912918-57ea-4875-bcb4-dc9cf8538855")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23169,6 +23539,12 @@
 		(path "/f9eacfa9-0262-4e8b-9f4f-e3cfa55d15d3")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23506,6 +23882,12 @@
 		(path "/7ed3cec4-c2d5-45c3-bc10-eae7183b0a23")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23703,6 +24085,12 @@
 		(path "/c9f424b2-0461-4a19-9f4c-99809e8de754")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23900,6 +24288,12 @@
 		(path "/a6397211-f1ff-47be-ab17-b1a87365de02")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24097,6 +24491,12 @@
 		(path "/2be0637b-c223-4fad-8de3-0377ac6c9778")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24294,6 +24694,12 @@
 		(path "/6c8b197a-6347-47f9-adee-a7a2d48ac037")
 		(sheetname "/")
 		(sheetfile "koireader.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25462,6 +25868,14 @@
 		(uuid "302eafd9-4a5d-4cd3-981b-3d5136664f34")
 	)
 	(segment
+		(start 127 69.5)
+		(end 127 70.01)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "31537e12-cfe5-46b3-a998-dc6c7cd68d8a")
+	)
+	(segment
 		(start 153.5 102)
 		(end 153.5 100.5)
 		(width 0.2)
@@ -25516,6 +25930,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "43070986-6d10-4a50-9c2a-b33ea015dd8e")
+	)
+	(segment
+		(start 127 70.01)
+		(end 127.49 70.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "4a652737-6001-4a94-ab20-63dae717fc45")
 	)
 	(segment
 		(start 142.549924 77.94)
@@ -26077,14 +26499,6 @@
 		(net "GND")
 		(uuid "f7ebcd73-ba04-4465-9602-c2ba6ecd95a2")
 	)
-	(segment
-		(start 128.49 70.5)
-		(end 127.5 70.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "fdc422b9-d9ed-47d2-a1f1-5921607906f4")
-	)
 	(via
 		(at 136.95 75.85)
 		(size 0.6)
@@ -26198,12 +26612,12 @@
 		(uuid "55f274c0-8a45-4c43-aa64-3acee3b79341")
 	)
 	(via
-		(at 127.5 70.5)
+		(at 127 69.5)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
-		(uuid "6e30f6e2-7c49-453c-bfcb-3732feb40df2")
+		(uuid "597767cf-d4fa-4bd9-9ba2-03ac249fc448")
 	)
 	(via
 		(at 153.5 103.5)
@@ -26907,7 +27321,7 @@
 		(width 0.35)
 		(layer "B.Cu")
 		(net "VSYS")
-		(uuid "07a8a284-2b8a-40ac-9494-10b6a48ce674")
+		(uuid "047ab66f-1fd6-4a49-a24d-39566e43e227")
 	)
 	(segment
 		(start 124.5 100.5)
@@ -26931,7 +27345,7 @@
 		(width 0.35)
 		(layer "B.Cu")
 		(net "VSYS")
-		(uuid "3a261a11-7d9b-4628-8e0e-877bb9975481")
+		(uuid "8ad91796-8908-4e5c-98e6-ee3c349ddfe2")
 	)
 	(segment
 		(start 141.5 66.5)
@@ -26942,20 +27356,12 @@
 		(uuid "8f6b3665-7141-48a9-b536-1e54fe08961e")
 	)
 	(segment
-		(start 128.5 72.5)
-		(end 122.5 66.5)
+		(start 122.5 66.5)
+		(end 122.5 77)
 		(width 0.35)
 		(layer "B.Cu")
 		(net "VSYS")
-		(uuid "906bc900-7e8f-476e-ae67-80c0ca219078")
-	)
-	(segment
-		(start 128.5 73)
-		(end 128.5 72.5)
-		(width 0.35)
-		(layer "B.Cu")
-		(net "VSYS")
-		(uuid "c37636f9-5ff8-4985-9768-cdf9d96e18b5")
+		(uuid "ac74a040-a74e-4f81-a56a-d5d921264b24")
 	)
 	(segment
 		(start 170.5 66.5)
@@ -26966,12 +27372,20 @@
 		(uuid "d9092c87-a3fa-422b-a9d2-4c7c28f26e66")
 	)
 	(segment
-		(start 122.25 77.25)
+		(start 122.5 77)
 		(end 126.5 73)
 		(width 0.35)
 		(layer "B.Cu")
 		(net "VSYS")
 		(uuid "d9664db7-7a2e-4254-9853-6da3ed84b4a8")
+	)
+	(segment
+		(start 122.25 77.25)
+		(end 122.5 77)
+		(width 0.35)
+		(layer "B.Cu")
+		(net "VSYS")
+		(uuid "dd58d810-4946-423e-a2c5-70ba4be81ade")
 	)
 	(segment
 		(start 118.5 101.5)
@@ -28646,28 +29060,28 @@
 		(uuid "04bf4d5d-a71f-420c-aec9-35c5fdb3adf9")
 	)
 	(segment
-		(start 144.2 83.2)
-		(end 143.5 83.2)
+		(start 143.554349 80.026504)
+		(end 143.554349 80.554349)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_C")
-		(uuid "68cbfb81-4dc6-4ee3-a512-02eafad74250")
+		(uuid "3832004e-e588-4b36-81f5-71c3aa196ada")
 	)
 	(segment
-		(start 140.9375 83.2)
-		(end 143.5 83.2)
+		(start 143.554349 80.554349)
+		(end 144.05 81.05)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_C")
-		(uuid "71c22d34-d512-42d8-a62b-b4c2b95016a1")
+		(uuid "4a6f0c2a-b5eb-4676-8d4a-1644ddf8eb52")
 	)
 	(segment
-		(start 144.5 83.5)
-		(end 144.2 83.2)
+		(start 144.05 81.727818)
+		(end 143.377818 82.4)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_C")
-		(uuid "8ea400c7-5da4-45ed-85a6-00d6fb45b5ad")
+		(uuid "605f2992-dd80-474f-977c-6109389a3283")
 	)
 	(segment
 		(start 116.01 66.5)
@@ -28685,6 +29099,30 @@
 		(net "/BTN_C")
 		(uuid "a82af733-f817-4d33-8ef8-8a7e9baa8afc")
 	)
+	(segment
+		(start 143.377818 82.4)
+		(end 140.9375 82.4)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_C")
+		(uuid "ac0e4ea9-7e11-42b7-b9d7-c2e9905a1220")
+	)
+	(segment
+		(start 144.05 81.05)
+		(end 144.05 81.727818)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_C")
+		(uuid "d86c0869-3e7b-4fc5-ba5f-79009fd3a8a6")
+	)
+	(via
+		(at 143.554349 80.026504)
+		(size 0.6)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(net "/BTN_C")
+		(uuid "155b3440-90c9-4082-b1a9-9a7d263b24fa")
+	)
 	(via
 		(at 125 75.5)
 		(size 0.6)
@@ -28693,45 +29131,37 @@
 		(net "/BTN_C")
 		(uuid "2b4ae51d-dddf-41e7-b6a0-91b8d8173268")
 	)
-	(via
-		(at 144.5 83.5)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "/BTN_C")
-		(uuid "56a48848-9feb-4c2d-9316-c96e46e0e951")
-	)
-	(segment
-		(start 125 75.5)
-		(end 128.25 78.75)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/BTN_C")
-		(uuid "6a80e259-887f-4aef-8886-3e58c1c29561")
-	)
-	(segment
-		(start 144.5 81.5)
-		(end 144.5 83.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/BTN_C")
-		(uuid "7ea2a1af-a7b8-4dec-b973-3342588920cc")
-	)
-	(segment
-		(start 141.75 78.75)
-		(end 144.5 81.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/BTN_C")
-		(uuid "9b61b0b0-46c9-4053-924b-8e31546c7d4f")
-	)
 	(segment
 		(start 128.25 78.75)
+		(end 125 75.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/BTN_C")
+		(uuid "27ff522b-3dee-4b1e-b2e5-811b70e50f2d")
+	)
+	(segment
+		(start 143.554349 80.026504)
+		(end 143.026504 80.026504)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/BTN_C")
+		(uuid "76f2886b-e450-4b2c-885f-971454a7cf75")
+	)
+	(segment
+		(start 143.026504 80.026504)
 		(end 141.75 78.75)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "/BTN_C")
-		(uuid "f43b6367-c342-4647-aed0-42d30d518bf9")
+		(uuid "b8b2900c-54f1-4964-be01-6674f39cb70c")
+	)
+	(segment
+		(start 141.75 78.75)
+		(end 128.25 78.75)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/BTN_C")
+		(uuid "c381b61a-4090-4ec2-9a58-a60f0403898c")
 	)
 	(segment
 		(start 112.15 78.6)
@@ -28950,12 +29380,20 @@
 		(uuid "97253f4b-f565-4fce-bf9a-41d629adc3b9")
 	)
 	(segment
-		(start 140.9375 82.4)
-		(end 143.5 82.4)
+		(start 140.9375 82.8)
+		(end 143.7 82.8)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_B")
-		(uuid "4fdc1dc5-c876-496e-96c4-8d6123583775")
+		(uuid "310231fd-8ff6-4e68-90c2-0c73d670d11e")
+	)
+	(segment
+		(start 143.7 82.8)
+		(end 144.5 82)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_B")
+		(uuid "3828d372-8b91-467b-8ab8-ec5d57e65414")
 	)
 	(segment
 		(start 140.02 66.5)
@@ -28964,22 +29402,6 @@
 		(layer "F.Cu")
 		(net "/BTN_B")
 		(uuid "51f5db79-68da-4a28-8787-6ace57e6aea0")
-	)
-	(segment
-		(start 144.5 78.5)
-		(end 144.5 82)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_B")
-		(uuid "62203aae-d130-40a1-92da-cc878e17fa6b")
-	)
-	(segment
-		(start 144.1 82.4)
-		(end 143.5 82.4)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_B")
-		(uuid "75e64aae-adfa-4ff7-8d4b-d289945c9a86")
 	)
 	(segment
 		(start 140 66.5)
@@ -28999,11 +29421,11 @@
 	)
 	(segment
 		(start 144.5 82)
-		(end 144.1 82.4)
+		(end 144.5 78.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_B")
-		(uuid "fe4fd2bd-d753-49f2-9c80-fc8d16304cac")
+		(uuid "bcfbe296-908f-40ef-aa4c-2e53f63e3ff7")
 	)
 	(via
 		(at 144.5 78.5)
@@ -29750,36 +30172,36 @@
 		(uuid "a8ce3937-cfee-4a96-aac2-c6263aabc0d9")
 	)
 	(segment
-		(start 144.25 85)
-		(end 144.25 84.35)
+		(start 144.427818 83.6)
+		(end 140.9375 83.6)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/FL_PWM")
-		(uuid "08795247-5042-41d9-b947-bed48b2af43c")
+		(uuid "05830649-3684-4ee5-8c67-fa28d3fbd1cd")
 	)
 	(segment
-		(start 128.5 69.5)
-		(end 128 69.5)
+		(start 144.950001 83.077817)
+		(end 144.427818 83.6)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/FL_PWM")
-		(uuid "2b5af3dc-db46-4c46-af06-4b8cbd922708")
+		(uuid "0a6057de-792b-4add-a0d1-a9565ede31e3")
 	)
 	(segment
-		(start 144.5 85)
-		(end 144.25 85)
+		(start 132.5 78)
+		(end 134 79.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/FL_PWM")
-		(uuid "8f07b37d-b06a-4178-b4c1-30204fb3d820")
+		(uuid "314afa38-0d16-4c60-9d1e-690de2c4ec94")
 	)
 	(segment
-		(start 144.25 84.35)
-		(end 143.5 83.6)
+		(start 128.51 70.5)
+		(end 129.45 70.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/FL_PWM")
-		(uuid "a877a339-97f6-42c0-aa67-372f9631842d")
+		(uuid "64bfd20e-3d41-4d81-8dc6-58fadce84a7f")
 	)
 	(segment
 		(start 129.45 68.95)
@@ -29788,30 +30210,6 @@
 		(layer "F.Cu")
 		(net "/FL_PWM")
 		(uuid "b5062a06-a3bf-4d77-8a43-35bfd07d8c0d")
-	)
-	(segment
-		(start 129.5 70.5)
-		(end 128.5 69.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/FL_PWM")
-		(uuid "cb7c684f-bdd0-457e-ad15-478993836c57")
-	)
-	(segment
-		(start 140.9375 83.6)
-		(end 143.5 83.6)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/FL_PWM")
-		(uuid "dfc2489d-30cf-4c02-8c5c-d92dfc7fddc6")
-	)
-	(segment
-		(start 131 76.5)
-		(end 134 79.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/FL_PWM")
-		(uuid "e6ec33c5-6aff-4ba8-81a9-8a69f3c544d1")
 	)
 	(via
 		(at 134 79.5)
@@ -29822,7 +30220,7 @@
 		(uuid "1f865a91-8851-4489-b62a-27570460aec7")
 	)
 	(via
-		(at 144.5 85)
+		(at 144.950001 83.077817)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -29830,15 +30228,15 @@
 		(uuid "3cc63d16-567f-4515-aa67-d5ab4d95c550")
 	)
 	(via
-		(at 128 69.5)
+		(at 129.45 70.5)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
 		(net "/FL_PWM")
-		(uuid "b64b5b79-f9d8-40a3-ba14-daa25cdaa349")
+		(uuid "d8bc8bcf-06a7-4e9e-89b9-d24b4c066b51")
 	)
 	(via
-		(at 131 76.5)
+		(at 132.5 78)
 		(size 0.6)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
@@ -29846,68 +30244,60 @@
 		(uuid "e5d52e6e-c65a-465e-b294-9d1512386760")
 	)
 	(segment
+		(start 143.727818 80.95)
+		(end 141.7 80.95)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/FL_PWM")
+		(uuid "0347ef1a-589c-4042-b7fa-e8d9fecf54fa")
+	)
+	(segment
+		(start 144.950001 83.077817)
+		(end 144.950001 82.172183)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/FL_PWM")
+		(uuid "7d67f092-e0df-485e-b1c7-6c51f77c96f2")
+	)
+	(segment
 		(start 140.25 79.5)
-		(end 142.75 82)
+		(end 134 79.5)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "/FL_PWM")
-		(uuid "160ccf0b-1e63-42fb-a196-45b73b37c954")
+		(uuid "8be9488a-2b01-4afb-b61b-731a42cff3be")
 	)
 	(segment
-		(start 142.75 84.75)
-		(end 143.25 85.25)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/FL_PWM")
-		(uuid "212e7f9c-24b8-46f7-9f1c-fe025a42f451")
-	)
-	(segment
-		(start 144.25 85.25)
-		(end 144.5 85)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/FL_PWM")
-		(uuid "2fe0657e-de17-4148-aed1-8f08c133e85a")
-	)
-	(segment
-		(start 128 69.5)
-		(end 131 72.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/FL_PWM")
-		(uuid "907c4fd5-1ffa-4c46-83c4-37e77295eb19")
-	)
-	(segment
-		(start 142.75 82)
-		(end 142.75 84.75)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "/FL_PWM")
-		(uuid "e414bec9-9245-4777-817f-343ff8c72a5c")
-	)
-	(segment
-		(start 134 79.5)
+		(start 141.7 80.95)
 		(end 140.25 79.5)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "/FL_PWM")
-		(uuid "e9bc03c0-da88-4a79-97d8-82c77394cf34")
+		(uuid "97c66e89-ad83-4a99-91bc-72b7f21cd196")
 	)
 	(segment
-		(start 143.25 85.25)
-		(end 144.25 85.25)
+		(start 144.950001 82.172183)
+		(end 143.727818 80.95)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "/FL_PWM")
-		(uuid "eba394e4-86d2-4525-8bd6-8444caa6dc04")
+		(uuid "b1baaff0-ce13-41b4-936a-ffb08ea20f1d")
 	)
 	(segment
-		(start 131 72.5)
-		(end 131 76.5)
+		(start 132.5 78)
+		(end 129.45 74.95)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "/FL_PWM")
-		(uuid "efbbc009-6834-43d5-b948-38542d8afc9f")
+		(uuid "bd2844fd-4e5d-4fa2-9e3c-20e8d5e41e07")
+	)
+	(segment
+		(start 129.45 74.95)
+		(end 129.45 70.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "/FL_PWM")
+		(uuid "e72fbd5f-89e3-47e6-a928-a24384ce1dbb")
 	)
 	(segment
 		(start 126.15 68.15)
@@ -30470,6 +30860,14 @@
 		(uuid "22e55a1c-04ba-450f-8d11-fecca5d4f499")
 	)
 	(segment
+		(start 145.5 81.75)
+		(end 145.5 74.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_A")
+		(uuid "346370e8-2387-4726-a72c-f4b2d93456d6")
+	)
+	(segment
 		(start 163.25 67.5)
 		(end 164.01 66.74)
 		(width 0.2)
@@ -30486,14 +30884,6 @@
 		(uuid "57432380-01a3-4c7e-a750-a3628cbcd659")
 	)
 	(segment
-		(start 145.5 81.75)
-		(end 145.5 74.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_A")
-		(uuid "5a63de8f-242b-4cf9-b822-3d9f2b5ec226")
-	)
-	(segment
 		(start 152.5 67.5)
 		(end 163.25 67.5)
 		(width 0.2)
@@ -30502,28 +30892,20 @@
 		(uuid "75072339-b3cb-42c6-90b7-781dfc56ee4f")
 	)
 	(segment
-		(start 144.45 82.8)
+		(start 140.9375 83.2)
+		(end 144.05 83.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/BTN_A")
+		(uuid "838ee124-e2af-4ab6-b3e8-57a9af815ddb")
+	)
+	(segment
+		(start 144.05 83.2)
 		(end 145.5 81.75)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "/BTN_A")
-		(uuid "9fca56ee-6327-45db-be37-55c04e25124b")
-	)
-	(segment
-		(start 140.9375 82.8)
-		(end 143.5 82.8)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_A")
-		(uuid "b0c048bc-1e64-4724-9a61-8f1377f97cf7")
-	)
-	(segment
-		(start 143.5 82.8)
-		(end 144.45 82.8)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "/BTN_A")
-		(uuid "e40cd3bd-eb9a-4044-a46e-4168e74317ca")
+		(uuid "b7904d44-b7b9-4343-af9c-bdded93f5e88")
 	)
 	(via
 		(at 145.5 74.5)
@@ -34882,64 +35264,361 @@
 			)
 		)
 	)
-	(group "Regulator"
-		(uuid "814a2feb-1c24-404a-940b-a519030e4db6")
-		(members "03c067f6-2455-4516-b12b-011d348e80ee" "0fd78df8-8e7d-40b4-b4d8-10be16080bda" "1cdeba15-8bc2-4b5c-aab7-3aa47e76dcfb" "68699bb4-3909-4bb5-b2c9-f646aedb35dd" "f6f529cb-960b-4787-8a1b-fcdccb75da48" "00645fa3-5482-43a3-bd42-653667499818" "0bd09f21-093a-4011-9912-a7d9710d7fc6" "16de31c9-b5b1-48dd-a6fa-5ea38bca0075" "28e8c94f-daac-4b46-a261-22e7eddaf0ce" "5b021d7a-a394-4695-aa61-e99860f74990" "bc891476-c2c0-49bf-88ed-a7cfa665928c" "c59c8838-b2ec-41c2-8482-3b8b0c36a0a7" "de829bad-fe37-417b-bc9b-bd97db0a9f8d" "00f799a9-cf5f-4ba9-9b4c-221b528fcc0c" "1d0a899f-ce34-41f7-a373-3714fdd36454" "45320eb2-bec8-49d9-af35-184c480d7f05" "8e0c5028-b209-4a1f-9300-0381d3fa675c" "c2bdf802-b682-4de6-bd10-cd09d3bf88da" "f2a89815-b310-45a5-bb2f-bb9c933c3793" "07a8a284-2b8a-40ac-9494-10b6a48ce674" "04e87116-2acb-4384-adab-8984d0ef42a8" "41dabec4-5891-4224-9feb-de06406a27a5" "8f29f3e9-1e53-4c3a-988f-4388e8d1878c" "97c67ced-4866-4122-babc-c6971a7a583f" "9b47e486-446f-4293-864b-79ba7ef147a9" "e10f6bd0-1bf4-4521-9f61-2c27df18d815" "e3ba14c4-3ff8-4893-9f4e-921626382980" "e8255895-d9f5-46c3-9de5-2e7bf3d8178e" "16c039c9-3182-4721-83ca-8da3cea42294" "19a84c11-5a4f-47e5-aa22-07d83ef93570" "28ae2160-499e-4bce-9de1-67b384294858" "3f530c01-410d-419c-b733-e37c88bbff1c" "57abbd4e-b73b-4b11-bf92-2bce5037af7e" "ca8832c3-a97c-441f-bcd6-1dbf3e8a130d" "cb2c79c0-3987-4c8f-8635-0f6871ed9491" "8e5401a8-af3c-4ac9-8209-9d670d8d54ba" "aaae7d16-b02f-4cc5-8204-cd6304c0c32f" "d8846cc9-8ac2-4b8f-b842-e4259ef00fb5" "f74f6c0c-a93d-469e-8704-de424347e38e" "055e3f3e-90a4-4e87-99f9-04970c1035b8" "68dc6b92-038c-4acf-91e7-b7e130fa4696"
-		)
-	)
-	(group "USB detect and power-on"
-		(uuid "f2e362ee-f3fb-41e2-aad8-684aeb52f0fb")
-		(members "199c77ff-7a2e-4285-9865-93917c5f800f" "7c30c4e9-7c9e-4bbe-9751-814f18595ad2" "c710a695-579d-4973-8b98-2a7791791e4f" "ee3206c0-e2d1-4620-9e5d-2316541ed05d" "ba9dd259-7a27-4462-8f86-c33f6e1455ee" "0656e6a9-a234-4485-ac4c-eb6d6998ceb9" "513da20c-1494-4d20-b122-7793114f1a65" "7f0eee37-cace-4271-a334-70e6abe44917" "8dc1e8ec-c242-4a4f-947d-9ad387fbeb01" "aeefe0a1-7777-418b-a38e-adcb6a3b3f61" "ca5ac029-f145-43a6-a2f5-845919bb9656" "dd8e9430-869e-42bd-9cb3-62507e302119" "338babbd-ed08-44b4-ae7f-d7a0980c077d" "39029cb8-25ed-4b14-8792-13265f369a01" "63f5b392-029a-425f-a8ca-e717f9648d77" "692f6307-3e99-444f-82da-c1b40500dc04" "76525a70-6d3f-4bca-81a8-11bc108124fe" "85304edf-135a-47d3-8945-d83f9b228bd3" "9ac18a96-6e58-4a4a-8770-2df914e7cc07" "b86cba3f-fb14-4ec4-9c3d-554080ee3815" "c3905876-5154-493f-a45a-898d5aa3560b" "c5dbbbec-47c7-4982-add8-3f92ccef55ca" "33cd7eb5-3ed1-4ed5-a965-e054ad136238" "62dd53c2-2150-4fe1-a137-de3690b0e990" "6d73f1d8-d190-4f6b-929b-6f3f019bab3d" "21e60e74-4b32-4cb6-acaf-78c3bc7cf501" "4becf4f9-7b14-4b71-b5e8-acb0b6f15cd3" "6a7bfc05-b352-48b6-8fc8-4722ffb3bb81" "6b8feb2c-deee-428b-b9a1-8dc7d84c266c" "857212d6-21fb-4a4a-a2b6-462d616af48c" "942e072c-b68f-462d-9e0c-7a895b5a553f" "b1110531-3551-4119-8e9b-a539ca23ca17" "bfd9cb78-a6ad-40e6-a132-492948408bb6" "453144db-8bea-40c2-9ed5-832548ce1de1" "8dbb0d59-c3b8-48dc-a4f7-2d14931e6f79" "f6ab91b1-d89b-415a-b92f-26f6f70f5797" "8782a248-ca1f-46d2-92a7-7d1c1e4c8380"
-		)
-	)
 	(group ""
 		(uuid "03301b45-a2a8-4d25-8d7f-890e026861bd")
-		(members "0c8aa98b-077e-4f44-a795-224c0faabfe5" "6e72a127-0c0b-48fe-852a-9e6b2b2ee14d" "752d9e01-2a4f-47ae-b9bb-de0fe33cb4ee" "78fc44dd-fa19-4807-a90b-b120ef995847" "7fa5e579-0466-4763-bfc0-eb5b76d00e4c" "972c058a-0bc8-44be-98f2-42db86eb85ea" "e17f6df6-e6a6-47e8-93dc-ed839428108f" "331ee703-428d-465c-8ced-159e02d87953" "460fbdf7-64ac-4376-b20a-c017a2faa736" "6b221ad5-88cf-4f54-bb5f-b2d5077810c0" "dc8165d3-b318-4f7e-95f4-46fc5b115cab" "635c7251-d1a0-49f9-b6d8-8fed8706781e" "70a5e3f1-5912-4cc6-9941-6ac119e7d653" "71fa116f-a8aa-43d4-8d2b-9d7635af04c7" "7e53ef9c-6ed8-49ab-aa9b-3fb4e75fddbc" "a21c70c4-3664-4c63-b74e-f1049f873973" "60a6cca0-73a2-4b80-b974-6640e9c51076" "6831a1b1-5e96-4341-b229-602334ba99e7" "d713ecd8-76be-4fee-a14a-5e485128d893" "ea2fe5ff-5e30-4240-a3bb-099af7072103"
+		(members "0c8aa98b-077e-4f44-a795-224c0faabfe5" "331ee703-428d-465c-8ced-159e02d87953"
+			"460fbdf7-64ac-4376-b20a-c017a2faa736" "60a6cca0-73a2-4b80-b974-6640e9c51076"
+			"635c7251-d1a0-49f9-b6d8-8fed8706781e" "6831a1b1-5e96-4341-b229-602334ba99e7"
+			"6b221ad5-88cf-4f54-bb5f-b2d5077810c0" "6e72a127-0c0b-48fe-852a-9e6b2b2ee14d"
+			"70a5e3f1-5912-4cc6-9941-6ac119e7d653" "71fa116f-a8aa-43d4-8d2b-9d7635af04c7"
+			"752d9e01-2a4f-47ae-b9bb-de0fe33cb4ee" "78fc44dd-fa19-4807-a90b-b120ef995847"
+			"7e53ef9c-6ed8-49ab-aa9b-3fb4e75fddbc" "7fa5e579-0466-4763-bfc0-eb5b76d00e4c"
+			"972c058a-0bc8-44be-98f2-42db86eb85ea" "a21c70c4-3664-4c63-b74e-f1049f873973"
+			"d713ecd8-76be-4fee-a14a-5e485128d893" "dc8165d3-b318-4f7e-95f4-46fc5b115cab"
+			"e17f6df6-e6a6-47e8-93dc-ed839428108f" "ea2fe5ff-5e30-4240-a3bb-099af7072103"
 		)
 	)
 	(group "Button B"
 		(uuid "156c7cba-251c-4630-86bf-a9724ffde20c")
-		(members "072e0a4f-c027-4321-acdc-d47f6b1bf0f7" "0d10dd4e-181f-4708-ab2a-a77ca402abdf" "0ea4b471-54a8-4f56-8537-12ad93619c3d" "1563527e-9639-447d-b73e-dcdd1afddf55" "17e8c7ca-0083-479b-9e4c-f4b9ad84896b" "2240a63a-6f27-4761-a314-08dc884efd47" "28294381-d6ab-4d7e-9d33-bbcb37b7fceb" "2ad9e30b-a741-4eff-a9aa-dbe4942bd6a5" "3ac50858-6110-4fe1-b8d2-9b45abf9e7b4" "3f312d7d-faf5-4dcc-909f-1cff15feee71" "43070986-6d10-4a50-9c2a-b33ea015dd8e" "468d7009-cedb-427d-bee8-7d7f7575bad5" "4fce6453-0f94-4998-92a2-ce7254afc977" "51f5db79-68da-4a28-8787-6ace57e6aea0" "52cc885a-f1ca-4702-b6b0-be54d71092c7" "dc2c3ee1-1d2b-4464-b4fc-5d999a3e4aa9" "e3254c6c-7cc6-4d61-8fe6-bf354aebf336" "1dd69131-07cd-4371-b209-323dbd96450c" "36380b05-c726-46d2-af99-39a08e843525" "3ad2838b-7a94-4646-a0b0-8e4f2b175737" "6124356c-ece6-4371-85bc-4cf4f93692cc" "63198f2d-88db-41d5-aa95-1dd1cc9ba8da" "749bc1dc-15c3-466a-be67-0d65626634ab" "9c0b7aed-1e30-4a03-bed3-2f97c4d7e316" "a28e0e97-7711-4065-b434-d4d0768a03bb" "860bf011-951a-46c9-bae4-a31cf2cbda47" "d608a6ee-06c2-4d94-8dab-3f2e26091369" "90e4318a-161c-415c-8235-5b9ac6220774" "9e6a05a3-57d1-464b-a051-23d2388974af" "5dba505d-0e08-431f-b9f3-e5ab397f4a83" "89445543-06eb-4825-b2e4-f50bf9ccd333" "f7fe3278-4bb2-4aca-9491-53b82b154d64" "42dc5820-77aa-47c8-a246-ae3d8b0c1166"
+		(members "072e0a4f-c027-4321-acdc-d47f6b1bf0f7" "0d10dd4e-181f-4708-ab2a-a77ca402abdf"
+			"0ea4b471-54a8-4f56-8537-12ad93619c3d" "1563527e-9639-447d-b73e-dcdd1afddf55"
+			"17e8c7ca-0083-479b-9e4c-f4b9ad84896b" "1dd69131-07cd-4371-b209-323dbd96450c"
+			"2240a63a-6f27-4761-a314-08dc884efd47" "28294381-d6ab-4d7e-9d33-bbcb37b7fceb"
+			"2ad9e30b-a741-4eff-a9aa-dbe4942bd6a5" "36380b05-c726-46d2-af99-39a08e843525"
+			"3ac50858-6110-4fe1-b8d2-9b45abf9e7b4" "3ad2838b-7a94-4646-a0b0-8e4f2b175737"
+			"3f312d7d-faf5-4dcc-909f-1cff15feee71" "42dc5820-77aa-47c8-a246-ae3d8b0c1166"
+			"43070986-6d10-4a50-9c2a-b33ea015dd8e" "468d7009-cedb-427d-bee8-7d7f7575bad5"
+			"4fce6453-0f94-4998-92a2-ce7254afc977" "51f5db79-68da-4a28-8787-6ace57e6aea0"
+			"52cc885a-f1ca-4702-b6b0-be54d71092c7" "5dba505d-0e08-431f-b9f3-e5ab397f4a83"
+			"6124356c-ece6-4371-85bc-4cf4f93692cc" "63198f2d-88db-41d5-aa95-1dd1cc9ba8da"
+			"749bc1dc-15c3-466a-be67-0d65626634ab" "860bf011-951a-46c9-bae4-a31cf2cbda47"
+			"89445543-06eb-4825-b2e4-f50bf9ccd333" "90e4318a-161c-415c-8235-5b9ac6220774"
+			"9c0b7aed-1e30-4a03-bed3-2f97c4d7e316" "9e6a05a3-57d1-464b-a051-23d2388974af"
+			"a28e0e97-7711-4065-b434-d4d0768a03bb" "d608a6ee-06c2-4d94-8dab-3f2e26091369"
+			"dc2c3ee1-1d2b-4464-b4fc-5d999a3e4aa9" "e3254c6c-7cc6-4d61-8fe6-bf354aebf336"
+			"f7fe3278-4bb2-4aca-9491-53b82b154d64"
 		)
 	)
 	(group "Button C"
 		(uuid "1f2752ee-eee1-480c-9a24-79512310f03c")
-		(members "12854826-8eea-4ac5-94af-4a77799e65c9" "18cb9351-bbf4-4c03-8c2a-58acbb6fea9b" "2141839f-d5bd-4348-9dc2-119f421fa998" "3828b1c2-76e2-45eb-b074-8ebefc976e06" "50faa7dc-2e4a-46cf-b558-ab98b82a1b76" "7c4743d5-0131-4d20-a41b-ff194232824a" "8d960348-2894-476a-a6fe-2b18858fbd80" "9034be9d-1ffe-4f9d-ad84-f8f518badef8" "92463f86-5bab-4910-84e1-3439081a8210" "a4126641-1041-4bc3-a1ec-bd2564b1c0b4" "a73f2b70-2231-44d0-9d16-ab50c7b4cd06" "bb1742c1-a4d9-4400-abc9-e5320b997d7c" "c14bcd0b-5917-4221-a375-145d74f4d68c" "caa7df34-0a8c-4188-b7b6-1b26d39d526e" "dfd11fb5-7ee9-453a-86c0-11526eb90232" "e55e5e17-a90c-4938-b86b-33ea36495072" "f025ba8e-2a48-4fc5-b92a-66a39c6655ec" "95cb9e57-dd5c-4bee-bd9c-abfa50f12b61" "b12be2fc-5087-4e74-b495-f4fd45d835c5" "6469f646-fd0f-49fa-9fb0-71250fdc72d5" "04bf4d5d-a71f-420c-aec9-35c5fdb3adf9" "a82af733-f817-4d33-8ef8-8a7e9baa8afc" "6a80e259-887f-4aef-8886-3e58c1c29561" "dbd3b984-f604-49fd-982e-38629faf7f6d" "2b4ae51d-dddf-41e7-b6a0-91b8d8173268"
+		(members "04bf4d5d-a71f-420c-aec9-35c5fdb3adf9" "12854826-8eea-4ac5-94af-4a77799e65c9"
+			"18cb9351-bbf4-4c03-8c2a-58acbb6fea9b" "2141839f-d5bd-4348-9dc2-119f421fa998"
+			"2b4ae51d-dddf-41e7-b6a0-91b8d8173268" "3828b1c2-76e2-45eb-b074-8ebefc976e06"
+			"50faa7dc-2e4a-46cf-b558-ab98b82a1b76" "6469f646-fd0f-49fa-9fb0-71250fdc72d5"
+			"7c4743d5-0131-4d20-a41b-ff194232824a" "8d960348-2894-476a-a6fe-2b18858fbd80"
+			"9034be9d-1ffe-4f9d-ad84-f8f518badef8" "92463f86-5bab-4910-84e1-3439081a8210"
+			"95cb9e57-dd5c-4bee-bd9c-abfa50f12b61" "a4126641-1041-4bc3-a1ec-bd2564b1c0b4"
+			"a73f2b70-2231-44d0-9d16-ab50c7b4cd06" "a82af733-f817-4d33-8ef8-8a7e9baa8afc"
+			"b12be2fc-5087-4e74-b495-f4fd45d835c5" "bb1742c1-a4d9-4400-abc9-e5320b997d7c"
+			"c14bcd0b-5917-4221-a375-145d74f4d68c" "caa7df34-0a8c-4188-b7b6-1b26d39d526e"
+			"dbd3b984-f604-49fd-982e-38629faf7f6d" "dfd11fb5-7ee9-453a-86c0-11526eb90232"
+			"e55e5e17-a90c-4938-b86b-33ea36495072" "f025ba8e-2a48-4fc5-b92a-66a39c6655ec"
 		)
 	)
 	(group "Flash"
 		(uuid "2c98bcbf-240c-4ce0-b9d8-8b2a76c53234")
-		(members "02954401-9872-4c87-b6bd-e6204536bd1e" "11362a47-6989-43ff-abd5-39751e18c24f" "1181f628-65e0-4b18-a374-f6af99f8aef2" "134aedf5-d540-4216-baf8-4be97f0e6b10" "1a8a9c65-f3b9-45f0-b799-113add3f4bd9" "1d22c08f-1cba-4a80-a8bb-61ec7241c7b6" "319548f1-ec8d-4569-aa29-b7b2adea40d6" "3acd8174-064a-4e58-82c6-a73c001d4eb7" "3b2b5d7b-ec91-42eb-be68-fa0c65f61704" "53d48488-afcb-4407-a3c5-85ac77385428" "6343dc5a-df33-4b1a-a5a6-dec274ed242e" "643a47a7-e914-4c84-8633-47d20ba421b9" "6d33693c-0abb-4297-903b-a0014609a4f1" "77dc1585-bb3e-4684-8d24-65980f721f72" "830393c0-a95e-49d9-90f0-82392d90e8c5" "866e3c5e-4a24-46f2-b4a2-2553d08bcaf5" "88e881f7-78ad-45f0-a3ce-c76f98dc4897" "95c59551-2531-4c2c-9466-133ca1cf711f" "97ec2370-61df-4991-a0ca-ce63fd6ddfd5" "980e67dd-1f04-4426-8a62-3e2e388bf6f7" "9d18c56f-6ed5-4d0b-a22c-610dddebf2bd" "a3d3654e-2a59-4cde-a35e-f97abdc1f83d" "a87da35f-9c3a-45d4-bd40-166fe56f3dfc" "b55eed80-54c1-4080-82d2-f8a2962fc6ec" "b9abad5c-ab55-4640-8c98-7345c4c80708" "bcd064e2-d4a0-4480-82ae-3029f1ef4b47" "c0778f38-0cb3-4723-9195-f5f70f6dcef2" "cf9a290f-9608-49e2-8e86-a4ab5ea49198" "d93f873e-40ca-42aa-9906-07ee754b39f0" "e22a4257-c7ed-4a5a-8e36-a209a5b29572" "e81e89b1-b511-4e91-8150-62d79dee69bc" "e8ace53f-39c3-4e4e-8346-1993dd797335" "efacdc36-d63a-40eb-b69d-26463f34c7d6" "597990ca-81a6-4073-94e5-66f870e8a873" "07124810-2b78-46c1-89c9-4e3a3baeacb0" "d172a1df-5e51-4069-ac8e-37147caa47d1" "3b4b20ec-f421-423e-8961-ce08664d1b1e" "0241a296-0d63-4af3-895c-42798ccc1434" "0e5a6d7f-9731-42c1-b236-0604171e2aaf" "3204d919-bada-42f2-a452-56eff180cb64" "8516d0d8-a89b-4bff-b809-00f0d9a6207c" "d52fe45f-ccec-4158-a246-494d13b05ace" "de574295-cf04-4f9f-89a1-6030f191f849" "ea3bd519-a2c7-4005-909d-65446a53ce9b" "ec98dc0b-0e38-40ee-9cd0-f989bae56dd7" "f07c7994-ec68-4681-abc9-6c7371720e21" "fdcf2289-b21e-41ed-ac7c-54c005050022"
+		(members "0241a296-0d63-4af3-895c-42798ccc1434" "02954401-9872-4c87-b6bd-e6204536bd1e"
+			"07124810-2b78-46c1-89c9-4e3a3baeacb0" "0e5a6d7f-9731-42c1-b236-0604171e2aaf"
+			"11362a47-6989-43ff-abd5-39751e18c24f" "1181f628-65e0-4b18-a374-f6af99f8aef2"
+			"134aedf5-d540-4216-baf8-4be97f0e6b10" "1a8a9c65-f3b9-45f0-b799-113add3f4bd9"
+			"1d22c08f-1cba-4a80-a8bb-61ec7241c7b6" "319548f1-ec8d-4569-aa29-b7b2adea40d6"
+			"3204d919-bada-42f2-a452-56eff180cb64" "3acd8174-064a-4e58-82c6-a73c001d4eb7"
+			"3b2b5d7b-ec91-42eb-be68-fa0c65f61704" "3b4b20ec-f421-423e-8961-ce08664d1b1e"
+			"53d48488-afcb-4407-a3c5-85ac77385428" "597990ca-81a6-4073-94e5-66f870e8a873"
+			"6343dc5a-df33-4b1a-a5a6-dec274ed242e" "643a47a7-e914-4c84-8633-47d20ba421b9"
+			"6d33693c-0abb-4297-903b-a0014609a4f1" "77dc1585-bb3e-4684-8d24-65980f721f72"
+			"830393c0-a95e-49d9-90f0-82392d90e8c5" "8516d0d8-a89b-4bff-b809-00f0d9a6207c"
+			"866e3c5e-4a24-46f2-b4a2-2553d08bcaf5" "88e881f7-78ad-45f0-a3ce-c76f98dc4897"
+			"95c59551-2531-4c2c-9466-133ca1cf711f" "97ec2370-61df-4991-a0ca-ce63fd6ddfd5"
+			"980e67dd-1f04-4426-8a62-3e2e388bf6f7" "9d18c56f-6ed5-4d0b-a22c-610dddebf2bd"
+			"a3d3654e-2a59-4cde-a35e-f97abdc1f83d" "a87da35f-9c3a-45d4-bd40-166fe56f3dfc"
+			"b55eed80-54c1-4080-82d2-f8a2962fc6ec" "b9abad5c-ab55-4640-8c98-7345c4c80708"
+			"bcd064e2-d4a0-4480-82ae-3029f1ef4b47" "c0778f38-0cb3-4723-9195-f5f70f6dcef2"
+			"cf9a290f-9608-49e2-8e86-a4ab5ea49198" "d172a1df-5e51-4069-ac8e-37147caa47d1"
+			"d52fe45f-ccec-4158-a246-494d13b05ace" "d93f873e-40ca-42aa-9906-07ee754b39f0"
+			"de574295-cf04-4f9f-89a1-6030f191f849" "e22a4257-c7ed-4a5a-8e36-a209a5b29572"
+			"e81e89b1-b511-4e91-8150-62d79dee69bc" "e8ace53f-39c3-4e4e-8346-1993dd797335"
+			"ea3bd519-a2c7-4005-909d-65446a53ce9b" "ec98dc0b-0e38-40ee-9cd0-f989bae56dd7"
+			"efacdc36-d63a-40eb-b69d-26463f34c7d6" "f07c7994-ec68-4681-abc9-6c7371720e21"
+			"fdcf2289-b21e-41ed-ac7c-54c005050022"
 		)
 	)
 	(group "Microcontroller"
 		(uuid "2d245a09-2f69-43d9-8dfa-202b34f3fd4c")
-		(members "00068703-657f-4e1c-b293-5d9fcd6acbd2" "02ba018a-b3b3-432d-aacb-badd46796b4b" "02c695ce-73ff-4d6c-b969-a91565191e2f" "03ae7401-bbe2-42ea-9e33-dde05ebdde6e" "04105ba0-d1b7-4530-89ad-ebf7d7230e59" "06a083aa-eb19-465b-98d0-9bae290cb465" "091a33d7-3a34-4584-ad90-41b5ecd63956" "09cb1d19-545e-4df2-826a-c8633e2baba5" "0a402e0f-12e9-4ffd-a090-c280aa955895" "0a502f5c-d920-465d-9b15-1b400f426545" "0a6a183f-9597-4777-b58d-d3359747688d" "0bef39b9-f332-4362-841e-02ad063644fe" "0d0deec2-abcf-4b14-9a3b-e2ff048d2a98" "0e015782-3803-4e9f-95b5-24fe12403f05" "0e148efe-bfa6-4079-8fe4-e4f5be164f92" "0e37e3df-9b10-4685-b076-33fe1ad7392e" "12b9c084-7ac1-400c-85e2-1ddc1113cbe1" "14bd3e61-37bd-4701-89e7-70dde311e43f" "153f449e-6403-49d6-a531-004eb601e6ee" "1681b8cc-e4f4-43b7-b227-d54d841b3101" "177cf547-337e-46da-85f7-039e37686fc7" "17e63a77-bb0a-48a6-9e61-9f037d949b87" "17f1907c-ea48-4f48-bc12-2ad827df8c2a" "197dae4b-76b6-48c5-a343-7aa74a48b328" "1a42465b-ce0c-45d2-ba6f-9028df96ebec" "1b165efb-723b-4830-b1e8-e9439edec19f" "1b3654c8-2798-4a51-aa37-be38150998ad" "1c534f87-66db-4058-8ba8-62895fb1f0b0" "1c93c0fa-2a29-4bdc-8ec8-8ee378472395" "1d4634fe-8f59-459c-96b5-f6f406d1473d" "201f1107-7e3f-4093-b239-2c3c6a8178e2" "207fa725-5c47-442f-bb0f-de7829edc341" "20da7a43-5ad4-496b-9b1d-360f9957e831" "21f6e196-94f3-488e-b3e2-55926303871b" "23d28cc4-5745-4f01-8b8b-ef130b80fff6" "24798a08-7bd0-48c9-8819-f01003390517" "253dbc61-8708-4fed-a3b7-905b4954e095" "298a5b6f-2e7f-41e5-b7b3-580cab89fdbf" "2996df97-9ef8-484d-b8bc-f20a4197a153" "2b3e2140-9271-46c4-b6bd-8771ad3c7335" "2c45e68d-fa9e-4d94-b901-20588c9deaac" "2e8cc14d-6840-48d1-9dfd-f9fa143a0d64" "331fb9b7-7a88-47a4-8af5-f0fbc80b0f3f" "332d6fd0-2209-41c5-a657-c3eea8e246a6" "33740431-1f24-4e0a-814d-b27984fba4ab" "33a6ccdf-0109-4a1b-a180-5498674a6c7b" "3512b653-a7e6-4303-ba28-8fa278c9182a" "367959fa-48ea-4595-800a-aba6f04bbc59" "3719bcc7-a827-462e-a579-b22b5b7d6021" "37bc4d7c-eed3-45d3-990d-bd1b621e2768" "38c09485-a93b-48d8-a101-455948d9737b" "393177b0-2a3f-4711-8029-f0c86aaaf885" "3c3d02ed-4ae8-4b06-bef5-f498c78b6c30" "3cf83a11-8639-4f47-acc9-3629c5089f6e" "3d42db76-c0bf-496c-8558-fad895287f16" "3dc91d66-3557-4185-aa72-b75c6dc3d798" "3e2012c3-08e0-45dd-bf3c-9afd07eefbdd" "3fc8f924-270a-4303-a1a5-f055231837e4" "3fcda601-775c-4d9a-ae39-3102f8f9160f" "4101b8c4-57b8-491a-a544-446094eabe1f" "41939857-6d16-4c11-acf4-5c237f57ad66" "419bf31e-f484-48c1-86bc-32814c8515b0" "4239fba2-396b-4c66-b678-cd40c44f3d22" "428698b0-4eff-4c9b-bb2a-2426261e6558" "42d89a27-f681-441b-9a13-8cb5fd3feecb" "433c971f-eca4-4091-af4c-9900b700c079" "4434acc6-f2ac-4159-aba2-560a4f4f4f94" "47e76a2b-9c9b-4b3e-a962-2a47d304a7d3" "48cc5c2e-dfe3-4738-b37b-abcbcabf773b" "4b277223-bd26-4f19-9269-6dcdd207a270" "4dd43ee8-e95f-4ce6-b563-3ec0fa7f8a8a" "51915978-c260-478b-9988-70d10e1203f0" "53ba2b52-2050-4bb7-9459-c4e871ef445e" "53d17c26-b67a-47f2-8ea2-dcdec843ed8b" "567ee873-172a-413b-ac26-dc83b5f73f6e" "5693b775-6b7c-445f-b64e-c11d19af309b" "56fbc97e-d972-41e9-aa2f-5d59d35a96c3" "59265410-f92b-4e98-b59d-ee4abedb9a2f" "5979ec0d-de4e-4929-9c51-3b74caeb2ebb" "5ff79df2-8388-4be8-8499-47703db74843" "6151fac1-c3b1-414e-b6c0-3125fcb99b4d" "62fd99fc-095e-4073-b8be-44346a27637a" "63a0ffe2-ea03-4d3a-920d-dc7f8108ed32" "63d5767c-f037-4c4e-a299-7af025813f18" "64170391-6aea-406e-a934-2930aa330d74" "65ad4306-3026-4c7d-a7e1-9882530eea29" "668c81ee-1367-4b16-8eb0-1eb431d9fc85" "66ecc5be-de11-4b97-994f-78dd70750682" "67b319f4-1e20-4cca-8b6b-9ea1fcb0c5fa" "67d1d5fa-55d7-4b9d-98d8-fb7b882426f0" "68dd06f3-ac56-4f50-bed6-849445088399" "68e3f218-8f28-4087-9442-9782641d6518" "6a391067-ef6c-4d27-87f9-ca1616355a89" "6a44e2a6-68a0-420e-bece-5140cc82e2c9" "6d13d408-ecd4-4a4e-aa06-79569f0a6e86" "71c3d3a7-4832-4573-95d5-8d5d600c3504" "75cb7496-a2bf-4211-ab23-92f2b47f1f0e" "762467f4-aa24-442b-8ca7-59b07f7bd5c3" "7918e4e9-1159-4b71-b34c-435525cc8c31" "7bf56e1b-7507-44fa-88d8-10f9a8fdadd5" "7ced27fe-e057-465d-ad6f-e1eb2392eb87" "7d5a0423-6f13-459e-b072-c204473282a0" "7e1a824f-d6cc-4314-9879-b77406a37d51" "7ffe9169-c3ec-42bc-bafd-ff14026bb45d" "8135cd19-bd3d-4668-9bde-72fdef4bd0eb" "8140d815-fea1-4c48-80cc-f969d59be1f4" "823a1726-55be-4b9f-96f9-2aa4fca6bd3d" "82e269f1-2f58-4846-b9af-6775b4211261" "83800f37-d8dc-4b87-be0c-83385ff09a8b" "83d16f06-c1b9-42ef-9fde-fa2fd8304331" "85c698de-0636-43d6-86ae-a5698a2daa66" "879135c1-9847-46be-8e30-feff492ccaa8" "884d0415-746b-4cd4-9810-3679562c1a67" "88770348-e1bb-4e87-90e0-44a1961b74b7" "88af58ec-ae1a-4698-85d8-2b1ca418c93e" "8942dfc7-ab9d-4d43-a026-e8dfe7882b9a" "89c4bc44-0319-44a7-a861-3b60e91c0835" "89cf4c0c-f268-420f-8631-3eaa6cfd489c" "8a134352-e4ad-45b0-bddd-6b151959530c" "8a3cc730-7f8c-457d-a98c-9ef2a2514e85" "8c016392-61d5-448b-8c11-ae47408c1cb3" "8e78cd6b-bd45-45d6-a038-c2afe0e7e7c2" "8ff7932a-c4b2-4b1b-8efc-f8d173e64341" "907b27b7-296b-46cf-b433-02eead1773bb" "90b37869-8cd1-4811-b1ca-f636b61f919f" "92e44d7f-dac1-464f-b063-7ce81fe6a04a" "93633345-0893-45ed-a127-f9cbf7a56437" "93b4a2cd-01e7-4689-8faf-3bac3a4f0309" "943182d2-282d-4b15-84a1-5fc293c0d58a" "947e5d1c-d259-45fb-a7ff-f3a93902f30a" "948bff77-87e9-488f-8c6c-4fb538436a7e" "94915a6a-da5b-4b91-918d-856aa7b8a34c" "954edcd6-a0e3-41ef-bed5-edc44440d9d2" "9568656c-1da2-4de8-adf1-a0d5da9a3698" "9703ed8b-e1b8-450c-a965-fce5ef839b19" "97253f4b-f565-4fce-bf9a-41d629adc3b9" "973768b5-8395-4c44-87f2-15a84249a4f9" "99c85874-f772-4aa4-aba2-886e830516c8" "99c86f7c-8f9c-45e0-ba22-ebff5b244e85" "99ec57b0-e14d-4c07-949c-70aeeb6876ea" "9aa17dca-f9a8-4520-ab52-66f850c1799a" "9ad4f511-3090-4ff7-88c9-8a22c3acc3be" "9f813878-0b3f-4ad5-9c4b-93f541375691" "a0c0e711-fb7f-4e0e-8b7d-4ddcd9c8ca96" "a181a77a-d4e2-4d3a-b9ba-57a8092d589f" "a2605fda-7272-4818-a3f1-09cd8c588c7e" "a28ee8e8-f81e-430a-8363-a4c363124616" "a3d15dcc-c1f4-435b-81aa-7ebcc2c39112" "a4dbd8af-51b1-4f51-8380-211e757d048c" "a4e1442a-21c3-43ae-946d-11f54a852553" "a5d348ec-efbd-48bd-a3ce-533211c65301" "a72240b2-96a0-4504-ac3b-bd32046429e2" "ada045a8-9a1d-498e-81e2-429062d67b8b" "af58dd72-a27a-4fe4-a90e-783a52aa10db" "afc253a7-1431-43be-9ecd-061a0f9c6abf" "b1edb98b-0780-4dc6-acf2-5103f2070fa1" "b2f4188e-e051-4c60-a0b5-c2ff67883976" "b4c7d981-7dd6-4c6b-bb26-075024773acd" "b4f48773-5fc3-43ce-bd94-a305d6becc3f" "b50e957e-3c83-478b-afd5-4bddc1fccd93" "b6ca0645-a4f5-426c-a4a8-c164e7e81889" "b7765783-1e94-4d88-8559-55f1c72207de" "b79002d9-680a-41bd-9da5-d4379362400d" "b83e4546-b154-4fb2-83b6-27e7f6c3069c" "c00289d3-76f7-43d7-888f-96080a8439ca" "c00293bb-a8bd-4dab-aea7-21746814baef" "c1ff8378-7050-46a2-8f9e-c74efbcb23f6" "c21fbf64-3c4b-4888-9037-e53a4e60258f" "c2dde671-1bd3-46c9-b050-661b1716a460" "c4c3868b-2428-4162-97b2-8b99fad3494b" "c63be2ee-0a50-4b01-a46c-c4aff169865f" "c675fdd3-86cb-4b45-8518-7aeab8612fec" "c6b692a3-7bf3-47b8-819c-f2d687636505" "c7f4d7af-9451-45bb-8f58-940ad84780ae" "c883d705-b0b1-4911-ae19-737e89db29a6" "cd81e4e9-10c5-430d-8bbf-bbbd940e9f79" "ce427dd6-290a-4a28-90a5-5e72998892c1" "ceccc6f2-da2b-4b95-bfcd-e9cec88af0f9" "ceee56fb-52c3-4e49-9382-ee72dd80025e" "d065819d-2ab5-4a70-ba9f-6be657232b20" "d0cba690-8d48-41da-af4e-921805af42bf" "d12acc25-cd8d-4285-a0cf-932bfcbe9cc9" "d3236f6b-d990-4647-b944-3bc9041f10f4" "d8dc6fcb-e69c-466c-a576-9389cadbabea" "dc6194da-01f1-4990-9714-e6c6059980a1" "df746009-13f9-4b13-bd16-103e9a8af215" "e0e43a3e-8af8-483a-b078-11f2d9c2890e" "e0f89eb6-b124-4313-bc92-e1c6849f0dbe" "e301b3fd-1753-4281-8afe-4db1184a8a0a" "e308bf39-095b-412c-9304-c1f65eff605c" "e4824380-1a21-464e-bdc0-61610c69ab2f" "e4a2b2f0-4bbe-49ac-ab63-f9e671fc6035" "e5824b64-2e61-4111-88af-5b7fcf1fbcd5" "e5b189be-2c58-44f3-b619-5b57a8a3adab" "e613f5e9-bad0-4c7d-a0c3-18b6badad048" "e61e9f3e-470a-4a0a-8c45-58ab4295401f" "e6242119-0923-47f5-a86f-e06d012c214b" "e68f98a4-ddf4-446b-878f-4a066570f36d" "e87489de-cb8b-4a89-9bbc-731526e117f3" "e8a46955-ca56-4889-96a7-bf8880cfbbaf" "e9d6ef80-8fd4-48d3-8055-924605b7c6e7" "ebe7b1a7-4097-47f9-b501-1f653e449516" "ec9db06a-5352-460c-b531-8292a3557021" "ecefbc8b-c2bc-435f-a3c9-8eb47d855230" "edd6b2f9-5728-4efc-beb3-7c13e7e89405" "ef004e10-e58f-4684-808d-94bbaffc0714" "efe4749e-7d69-43a4-85a6-e058df6706ac" "f513cc33-9acf-46e6-865c-e26c424bff1f" "f5c920e0-7790-4b79-9d29-82241be5f098" "f6b5d10a-29d0-45f0-a8d2-a4c4a1b2f57b" "f6ff1170-ebb1-4d19-a4b1-a469f4543fa7" "f76f5161-2ccd-4fc2-abba-291a25cdbe74" "f86e6512-175d-4a4b-a4ec-03c38af2ea21" "f997c614-6a09-4a8d-ae40-f70074b2ca34" "fa6c018c-9128-4df5-bcd3-0fe5217e8f8b" "fcb3f498-e89b-4094-b8e2-ac7f2b8e6426" "fda9ea35-1924-410b-80d0-195966e6f628" "fdc6d924-87c1-411e-be5f-9933d5b13c13" "fdd8c301-efab-4e4a-8fc2-da7249eebb68" "ff690f09-0faa-45b3-8f94-91c8d4ad259d" "2c4bfed0-94c2-4e7f-8762-f344456f9607" "477304e3-c989-4cb9-90c8-0ea9607849e3" "68145453-a832-4cb4-973a-bd469c1e8525" "21561b24-d8df-43e7-b3e3-1dcbce8232d5" "48a6428b-a599-4b4d-abd9-e81872e9896a" "0a3519b6-8ca6-4f13-933d-ba3efe798c55" "3222eae7-9406-4fa3-9db1-150134ec11c1" "7883eae5-5b18-4406-b222-a46c95e16775" "a2a614fa-2619-4605-ba55-40480b62ac86" "c519c873-de93-49c4-9e0d-a4636845b2d4" "68cbfb81-4dc6-4ee3-a512-02eafad74250" "71c22d34-d512-42d8-a62b-b4c2b95016a1" "8ea400c7-5da4-45ed-85a6-00d6fb45b5ad" "7ea2a1af-a7b8-4dec-b973-3342588920cc" "9b61b0b0-46c9-4053-924b-8e31546c7d4f" "f43b6367-c342-4647-aed0-42d30d518bf9" "4fdc1dc5-c876-496e-96c4-8d6123583775" "62203aae-d130-40a1-92da-cc878e17fa6b" "75e64aae-adfa-4ff7-8d4b-d289945c9a86" "fe4fd2bd-d753-49f2-9c80-fc8d16304cac" "55d0cb0b-e3dc-4fa7-abb6-aa3c3f12362e" "8a0f70f9-1e00-4794-8dfe-52ca5f0b244d" "a00ab02d-8d2e-432b-8f1f-7e76301ef22c" "ab80cd06-09f7-415b-a116-fb731335a821" "bbf310c7-2c63-4df2-b699-44ad556ea977" "c92261ff-1833-43cc-bc0e-e858f9430bbe" "f6d5e5ea-1f30-455a-a662-2310ddc5a5e6" "32f61f83-4d0f-4453-8fd6-dbf2bddacfe9" "e0ea7fcf-f93d-4ced-8713-cbde422504db" "ef70ac59-8583-48a2-9969-644ca91b9449" "9c5f6df0-7f89-4666-9d14-52f25277732f" "f2d70a4f-d363-4bdb-9884-d7002389d001" "29098576-c9b9-4a14-9601-730d2abc3169" "365a3707-e073-4e92-bd08-b845e40d2d31" "63f5851f-0c83-4a30-bfe6-86ad7e918d96" "7d831f94-2831-4ad5-9d7b-0b2a6aab9dc5" "929c29b6-169b-443f-afda-859e7996d1e2" "95d85bfb-14ba-460e-b190-305519ef3a01" "99a5f13f-5add-4a98-b121-1b1fab3b2c45" "cd10c964-e64a-4579-bb4e-f11f6beb4d5e" "08795247-5042-41d9-b947-bed48b2af43c" "8f07b37d-b06a-4178-b4c1-30204fb3d820" "a877a339-97f6-42c0-aa67-372f9631842d" "dfc2489d-30cf-4c02-8c5c-d92dfc7fddc6" "160ccf0b-1e63-42fb-a196-45b73b37c954" "212e7f9c-24b8-46f7-9f1c-fe025a42f451" "2fe0657e-de17-4148-aed1-8f08c133e85a" "e414bec9-9245-4777-817f-343ff8c72a5c" "e9bc03c0-da88-4a79-97d8-82c77394cf34" "eba394e4-86d2-4525-8bd6-8444caa6dc04" "336e4961-9574-4f84-b4ce-fbe4aad3be73" "bcd77db0-bbfe-415f-93f2-0579fe20bd7e" "42397fe8-c4e1-4796-8bc1-7e251010121a" "5a63de8f-242b-4cf9-b822-3d9f2b5ec226" "9fca56ee-6327-45db-be37-55c04e25124b" "b0c048bc-1e64-4724-9a61-8f1377f97cf7" "e40cd3bd-eb9a-4044-a46e-4168e74317ca" "6209804e-dece-4e14-8f1c-6f880a1c18cf" "b0d93db4-dc03-4016-b2e2-558078666dda" "56a48848-9feb-4c2d-9316-c96e46e0e951" "2e0062e7-feb6-47de-80b1-6aaa8dad7d66" "18528af5-fcad-4859-bfdc-1017e2237131" "d1c19c57-d9eb-4273-b76d-c0fc00c17ac5" "e0fa9358-95c3-4aac-bc18-bd661f4ba134" "3cc63d16-567f-4515-aa67-d5ab4d95c550" "43d43570-392e-4648-88f6-30df5758abc0" "a0c63025-dbe0-4644-9f8b-ad699d8b0e41"
+		(members "00068703-657f-4e1c-b293-5d9fcd6acbd2" "02ba018a-b3b3-432d-aacb-badd46796b4b"
+			"02c695ce-73ff-4d6c-b969-a91565191e2f" "0347ef1a-589c-4042-b7fa-e8d9fecf54fa"
+			"03ae7401-bbe2-42ea-9e33-dde05ebdde6e" "04105ba0-d1b7-4530-89ad-ebf7d7230e59"
+			"05830649-3684-4ee5-8c67-fa28d3fbd1cd" "06a083aa-eb19-465b-98d0-9bae290cb465"
+			"091a33d7-3a34-4584-ad90-41b5ecd63956" "09cb1d19-545e-4df2-826a-c8633e2baba5"
+			"0a3519b6-8ca6-4f13-933d-ba3efe798c55" "0a402e0f-12e9-4ffd-a090-c280aa955895"
+			"0a502f5c-d920-465d-9b15-1b400f426545" "0a6057de-792b-4add-a0d1-a9565ede31e3"
+			"0a6a183f-9597-4777-b58d-d3359747688d" "0bef39b9-f332-4362-841e-02ad063644fe"
+			"0d0deec2-abcf-4b14-9a3b-e2ff048d2a98" "0e015782-3803-4e9f-95b5-24fe12403f05"
+			"0e148efe-bfa6-4079-8fe4-e4f5be164f92" "0e37e3df-9b10-4685-b076-33fe1ad7392e"
+			"12b9c084-7ac1-400c-85e2-1ddc1113cbe1" "14bd3e61-37bd-4701-89e7-70dde311e43f"
+			"153f449e-6403-49d6-a531-004eb601e6ee" "155b3440-90c9-4082-b1a9-9a7d263b24fa"
+			"1681b8cc-e4f4-43b7-b227-d54d841b3101" "177cf547-337e-46da-85f7-039e37686fc7"
+			"17e63a77-bb0a-48a6-9e61-9f037d949b87" "17f1907c-ea48-4f48-bc12-2ad827df8c2a"
+			"18528af5-fcad-4859-bfdc-1017e2237131" "197dae4b-76b6-48c5-a343-7aa74a48b328"
+			"1a42465b-ce0c-45d2-ba6f-9028df96ebec" "1b165efb-723b-4830-b1e8-e9439edec19f"
+			"1b3654c8-2798-4a51-aa37-be38150998ad" "1c534f87-66db-4058-8ba8-62895fb1f0b0"
+			"1c93c0fa-2a29-4bdc-8ec8-8ee378472395" "1d4634fe-8f59-459c-96b5-f6f406d1473d"
+			"201f1107-7e3f-4093-b239-2c3c6a8178e2" "207fa725-5c47-442f-bb0f-de7829edc341"
+			"20da7a43-5ad4-496b-9b1d-360f9957e831" "21561b24-d8df-43e7-b3e3-1dcbce8232d5"
+			"21f6e196-94f3-488e-b3e2-55926303871b" "23d28cc4-5745-4f01-8b8b-ef130b80fff6"
+			"24798a08-7bd0-48c9-8819-f01003390517" "253dbc61-8708-4fed-a3b7-905b4954e095"
+			"27ff522b-3dee-4b1e-b2e5-811b70e50f2d" "29098576-c9b9-4a14-9601-730d2abc3169"
+			"298a5b6f-2e7f-41e5-b7b3-580cab89fdbf" "2996df97-9ef8-484d-b8bc-f20a4197a153"
+			"2b3e2140-9271-46c4-b6bd-8771ad3c7335" "2c45e68d-fa9e-4d94-b901-20588c9deaac"
+			"2c4bfed0-94c2-4e7f-8762-f344456f9607" "2e0062e7-feb6-47de-80b1-6aaa8dad7d66"
+			"2e8cc14d-6840-48d1-9dfd-f9fa143a0d64" "310231fd-8ff6-4e68-90c2-0c73d670d11e"
+			"3222eae7-9406-4fa3-9db1-150134ec11c1" "32f61f83-4d0f-4453-8fd6-dbf2bddacfe9"
+			"331fb9b7-7a88-47a4-8af5-f0fbc80b0f3f" "332d6fd0-2209-41c5-a657-c3eea8e246a6"
+			"336e4961-9574-4f84-b4ce-fbe4aad3be73" "33740431-1f24-4e0a-814d-b27984fba4ab"
+			"33a6ccdf-0109-4a1b-a180-5498674a6c7b" "346370e8-2387-4726-a72c-f4b2d93456d6"
+			"3512b653-a7e6-4303-ba28-8fa278c9182a" "365a3707-e073-4e92-bd08-b845e40d2d31"
+			"367959fa-48ea-4595-800a-aba6f04bbc59" "3719bcc7-a827-462e-a579-b22b5b7d6021"
+			"37bc4d7c-eed3-45d3-990d-bd1b621e2768" "3828d372-8b91-467b-8ab8-ec5d57e65414"
+			"3832004e-e588-4b36-81f5-71c3aa196ada" "38c09485-a93b-48d8-a101-455948d9737b"
+			"393177b0-2a3f-4711-8029-f0c86aaaf885" "3c3d02ed-4ae8-4b06-bef5-f498c78b6c30"
+			"3cc63d16-567f-4515-aa67-d5ab4d95c550" "3cf83a11-8639-4f47-acc9-3629c5089f6e"
+			"3d42db76-c0bf-496c-8558-fad895287f16" "3dc91d66-3557-4185-aa72-b75c6dc3d798"
+			"3e2012c3-08e0-45dd-bf3c-9afd07eefbdd" "3fc8f924-270a-4303-a1a5-f055231837e4"
+			"3fcda601-775c-4d9a-ae39-3102f8f9160f" "4101b8c4-57b8-491a-a544-446094eabe1f"
+			"41939857-6d16-4c11-acf4-5c237f57ad66" "419bf31e-f484-48c1-86bc-32814c8515b0"
+			"42397fe8-c4e1-4796-8bc1-7e251010121a" "4239fba2-396b-4c66-b678-cd40c44f3d22"
+			"428698b0-4eff-4c9b-bb2a-2426261e6558" "42d89a27-f681-441b-9a13-8cb5fd3feecb"
+			"433c971f-eca4-4091-af4c-9900b700c079" "43d43570-392e-4648-88f6-30df5758abc0"
+			"4434acc6-f2ac-4159-aba2-560a4f4f4f94" "477304e3-c989-4cb9-90c8-0ea9607849e3"
+			"47e76a2b-9c9b-4b3e-a962-2a47d304a7d3" "48a6428b-a599-4b4d-abd9-e81872e9896a"
+			"48cc5c2e-dfe3-4738-b37b-abcbcabf773b" "4a6f0c2a-b5eb-4676-8d4a-1644ddf8eb52"
+			"4b277223-bd26-4f19-9269-6dcdd207a270" "4dd43ee8-e95f-4ce6-b563-3ec0fa7f8a8a"
+			"51915978-c260-478b-9988-70d10e1203f0" "53ba2b52-2050-4bb7-9459-c4e871ef445e"
+			"53d17c26-b67a-47f2-8ea2-dcdec843ed8b" "55d0cb0b-e3dc-4fa7-abb6-aa3c3f12362e"
+			"567ee873-172a-413b-ac26-dc83b5f73f6e" "5693b775-6b7c-445f-b64e-c11d19af309b"
+			"56fbc97e-d972-41e9-aa2f-5d59d35a96c3" "59265410-f92b-4e98-b59d-ee4abedb9a2f"
+			"5979ec0d-de4e-4929-9c51-3b74caeb2ebb" "5ff79df2-8388-4be8-8499-47703db74843"
+			"605f2992-dd80-474f-977c-6109389a3283" "6151fac1-c3b1-414e-b6c0-3125fcb99b4d"
+			"6209804e-dece-4e14-8f1c-6f880a1c18cf" "62fd99fc-095e-4073-b8be-44346a27637a"
+			"63a0ffe2-ea03-4d3a-920d-dc7f8108ed32" "63d5767c-f037-4c4e-a299-7af025813f18"
+			"63f5851f-0c83-4a30-bfe6-86ad7e918d96" "64170391-6aea-406e-a934-2930aa330d74"
+			"65ad4306-3026-4c7d-a7e1-9882530eea29" "668c81ee-1367-4b16-8eb0-1eb431d9fc85"
+			"66ecc5be-de11-4b97-994f-78dd70750682" "67b319f4-1e20-4cca-8b6b-9ea1fcb0c5fa"
+			"67d1d5fa-55d7-4b9d-98d8-fb7b882426f0" "68145453-a832-4cb4-973a-bd469c1e8525"
+			"68dd06f3-ac56-4f50-bed6-849445088399" "68e3f218-8f28-4087-9442-9782641d6518"
+			"6a391067-ef6c-4d27-87f9-ca1616355a89" "6a44e2a6-68a0-420e-bece-5140cc82e2c9"
+			"6d13d408-ecd4-4a4e-aa06-79569f0a6e86" "71c3d3a7-4832-4573-95d5-8d5d600c3504"
+			"75cb7496-a2bf-4211-ab23-92f2b47f1f0e" "762467f4-aa24-442b-8ca7-59b07f7bd5c3"
+			"76f2886b-e450-4b2c-885f-971454a7cf75" "7883eae5-5b18-4406-b222-a46c95e16775"
+			"7918e4e9-1159-4b71-b34c-435525cc8c31" "7bf56e1b-7507-44fa-88d8-10f9a8fdadd5"
+			"7ced27fe-e057-465d-ad6f-e1eb2392eb87" "7d5a0423-6f13-459e-b072-c204473282a0"
+			"7d67f092-e0df-485e-b1c7-6c51f77c96f2" "7d831f94-2831-4ad5-9d7b-0b2a6aab9dc5"
+			"7e1a824f-d6cc-4314-9879-b77406a37d51" "7ffe9169-c3ec-42bc-bafd-ff14026bb45d"
+			"8135cd19-bd3d-4668-9bde-72fdef4bd0eb" "8140d815-fea1-4c48-80cc-f969d59be1f4"
+			"823a1726-55be-4b9f-96f9-2aa4fca6bd3d" "82e269f1-2f58-4846-b9af-6775b4211261"
+			"83800f37-d8dc-4b87-be0c-83385ff09a8b" "838ee124-e2af-4ab6-b3e8-57a9af815ddb"
+			"83d16f06-c1b9-42ef-9fde-fa2fd8304331" "85c698de-0636-43d6-86ae-a5698a2daa66"
+			"879135c1-9847-46be-8e30-feff492ccaa8" "884d0415-746b-4cd4-9810-3679562c1a67"
+			"88770348-e1bb-4e87-90e0-44a1961b74b7" "88af58ec-ae1a-4698-85d8-2b1ca418c93e"
+			"8942dfc7-ab9d-4d43-a026-e8dfe7882b9a" "89c4bc44-0319-44a7-a861-3b60e91c0835"
+			"89cf4c0c-f268-420f-8631-3eaa6cfd489c" "8a0f70f9-1e00-4794-8dfe-52ca5f0b244d"
+			"8a134352-e4ad-45b0-bddd-6b151959530c" "8a3cc730-7f8c-457d-a98c-9ef2a2514e85"
+			"8be9488a-2b01-4afb-b61b-731a42cff3be" "8c016392-61d5-448b-8c11-ae47408c1cb3"
+			"8e78cd6b-bd45-45d6-a038-c2afe0e7e7c2" "8ff7932a-c4b2-4b1b-8efc-f8d173e64341"
+			"907b27b7-296b-46cf-b433-02eead1773bb" "90b37869-8cd1-4811-b1ca-f636b61f919f"
+			"929c29b6-169b-443f-afda-859e7996d1e2" "92e44d7f-dac1-464f-b063-7ce81fe6a04a"
+			"93633345-0893-45ed-a127-f9cbf7a56437" "93b4a2cd-01e7-4689-8faf-3bac3a4f0309"
+			"943182d2-282d-4b15-84a1-5fc293c0d58a" "947e5d1c-d259-45fb-a7ff-f3a93902f30a"
+			"948bff77-87e9-488f-8c6c-4fb538436a7e" "94915a6a-da5b-4b91-918d-856aa7b8a34c"
+			"954edcd6-a0e3-41ef-bed5-edc44440d9d2" "9568656c-1da2-4de8-adf1-a0d5da9a3698"
+			"95d85bfb-14ba-460e-b190-305519ef3a01" "9703ed8b-e1b8-450c-a965-fce5ef839b19"
+			"97253f4b-f565-4fce-bf9a-41d629adc3b9" "973768b5-8395-4c44-87f2-15a84249a4f9"
+			"97c66e89-ad83-4a99-91bc-72b7f21cd196" "99a5f13f-5add-4a98-b121-1b1fab3b2c45"
+			"99c85874-f772-4aa4-aba2-886e830516c8" "99c86f7c-8f9c-45e0-ba22-ebff5b244e85"
+			"99ec57b0-e14d-4c07-949c-70aeeb6876ea" "9aa17dca-f9a8-4520-ab52-66f850c1799a"
+			"9ad4f511-3090-4ff7-88c9-8a22c3acc3be" "9c5f6df0-7f89-4666-9d14-52f25277732f"
+			"9f813878-0b3f-4ad5-9c4b-93f541375691" "a00ab02d-8d2e-432b-8f1f-7e76301ef22c"
+			"a0c0e711-fb7f-4e0e-8b7d-4ddcd9c8ca96" "a0c63025-dbe0-4644-9f8b-ad699d8b0e41"
+			"a181a77a-d4e2-4d3a-b9ba-57a8092d589f" "a2605fda-7272-4818-a3f1-09cd8c588c7e"
+			"a28ee8e8-f81e-430a-8363-a4c363124616" "a2a614fa-2619-4605-ba55-40480b62ac86"
+			"a3d15dcc-c1f4-435b-81aa-7ebcc2c39112" "a4dbd8af-51b1-4f51-8380-211e757d048c"
+			"a4e1442a-21c3-43ae-946d-11f54a852553" "a5d348ec-efbd-48bd-a3ce-533211c65301"
+			"a72240b2-96a0-4504-ac3b-bd32046429e2" "ab80cd06-09f7-415b-a116-fb731335a821"
+			"ac0e4ea9-7e11-42b7-b9d7-c2e9905a1220" "ada045a8-9a1d-498e-81e2-429062d67b8b"
+			"af58dd72-a27a-4fe4-a90e-783a52aa10db" "afc253a7-1431-43be-9ecd-061a0f9c6abf"
+			"b0d93db4-dc03-4016-b2e2-558078666dda" "b1baaff0-ce13-41b4-936a-ffb08ea20f1d"
+			"b1edb98b-0780-4dc6-acf2-5103f2070fa1" "b2f4188e-e051-4c60-a0b5-c2ff67883976"
+			"b4c7d981-7dd6-4c6b-bb26-075024773acd" "b4f48773-5fc3-43ce-bd94-a305d6becc3f"
+			"b50e957e-3c83-478b-afd5-4bddc1fccd93" "b6ca0645-a4f5-426c-a4a8-c164e7e81889"
+			"b7765783-1e94-4d88-8559-55f1c72207de" "b79002d9-680a-41bd-9da5-d4379362400d"
+			"b7904d44-b7b9-4343-af9c-bdded93f5e88" "b83e4546-b154-4fb2-83b6-27e7f6c3069c"
+			"b8b2900c-54f1-4964-be01-6674f39cb70c" "bbf310c7-2c63-4df2-b699-44ad556ea977"
+			"bcd77db0-bbfe-415f-93f2-0579fe20bd7e" "bcfbe296-908f-40ef-aa4c-2e53f63e3ff7"
+			"c00289d3-76f7-43d7-888f-96080a8439ca" "c00293bb-a8bd-4dab-aea7-21746814baef"
+			"c1ff8378-7050-46a2-8f9e-c74efbcb23f6" "c21fbf64-3c4b-4888-9037-e53a4e60258f"
+			"c2dde671-1bd3-46c9-b050-661b1716a460" "c381b61a-4090-4ec2-9a58-a60f0403898c"
+			"c4c3868b-2428-4162-97b2-8b99fad3494b" "c519c873-de93-49c4-9e0d-a4636845b2d4"
+			"c63be2ee-0a50-4b01-a46c-c4aff169865f" "c675fdd3-86cb-4b45-8518-7aeab8612fec"
+			"c6b692a3-7bf3-47b8-819c-f2d687636505" "c7f4d7af-9451-45bb-8f58-940ad84780ae"
+			"c883d705-b0b1-4911-ae19-737e89db29a6" "c92261ff-1833-43cc-bc0e-e858f9430bbe"
+			"cd10c964-e64a-4579-bb4e-f11f6beb4d5e" "cd81e4e9-10c5-430d-8bbf-bbbd940e9f79"
+			"ce427dd6-290a-4a28-90a5-5e72998892c1" "ceccc6f2-da2b-4b95-bfcd-e9cec88af0f9"
+			"ceee56fb-52c3-4e49-9382-ee72dd80025e" "d065819d-2ab5-4a70-ba9f-6be657232b20"
+			"d0cba690-8d48-41da-af4e-921805af42bf" "d12acc25-cd8d-4285-a0cf-932bfcbe9cc9"
+			"d1c19c57-d9eb-4273-b76d-c0fc00c17ac5" "d3236f6b-d990-4647-b944-3bc9041f10f4"
+			"d86c0869-3e7b-4fc5-ba5f-79009fd3a8a6" "d8dc6fcb-e69c-466c-a576-9389cadbabea"
+			"dc6194da-01f1-4990-9714-e6c6059980a1" "df746009-13f9-4b13-bd16-103e9a8af215"
+			"e0e43a3e-8af8-483a-b078-11f2d9c2890e" "e0ea7fcf-f93d-4ced-8713-cbde422504db"
+			"e0f89eb6-b124-4313-bc92-e1c6849f0dbe" "e0fa9358-95c3-4aac-bc18-bd661f4ba134"
+			"e301b3fd-1753-4281-8afe-4db1184a8a0a" "e308bf39-095b-412c-9304-c1f65eff605c"
+			"e4824380-1a21-464e-bdc0-61610c69ab2f" "e4a2b2f0-4bbe-49ac-ab63-f9e671fc6035"
+			"e5824b64-2e61-4111-88af-5b7fcf1fbcd5" "e5b189be-2c58-44f3-b619-5b57a8a3adab"
+			"e613f5e9-bad0-4c7d-a0c3-18b6badad048" "e61e9f3e-470a-4a0a-8c45-58ab4295401f"
+			"e6242119-0923-47f5-a86f-e06d012c214b" "e68f98a4-ddf4-446b-878f-4a066570f36d"
+			"e87489de-cb8b-4a89-9bbc-731526e117f3" "e8a46955-ca56-4889-96a7-bf8880cfbbaf"
+			"e9d6ef80-8fd4-48d3-8055-924605b7c6e7" "ebe7b1a7-4097-47f9-b501-1f653e449516"
+			"ec9db06a-5352-460c-b531-8292a3557021" "ecefbc8b-c2bc-435f-a3c9-8eb47d855230"
+			"edd6b2f9-5728-4efc-beb3-7c13e7e89405" "ef004e10-e58f-4684-808d-94bbaffc0714"
+			"ef70ac59-8583-48a2-9969-644ca91b9449" "efe4749e-7d69-43a4-85a6-e058df6706ac"
+			"f2d70a4f-d363-4bdb-9884-d7002389d001" "f513cc33-9acf-46e6-865c-e26c424bff1f"
+			"f5c920e0-7790-4b79-9d29-82241be5f098" "f6b5d10a-29d0-45f0-a8d2-a4c4a1b2f57b"
+			"f6d5e5ea-1f30-455a-a662-2310ddc5a5e6" "f6ff1170-ebb1-4d19-a4b1-a469f4543fa7"
+			"f76f5161-2ccd-4fc2-abba-291a25cdbe74" "f86e6512-175d-4a4b-a4ec-03c38af2ea21"
+			"f997c614-6a09-4a8d-ae40-f70074b2ca34" "fa6c018c-9128-4df5-bcd3-0fe5217e8f8b"
+			"fcb3f498-e89b-4094-b8e2-ac7f2b8e6426" "fda9ea35-1924-410b-80d0-195966e6f628"
+			"fdc6d924-87c1-411e-be5f-9933d5b13c13" "fdd8c301-efab-4e4a-8fc2-da7249eebb68"
+			"ff690f09-0faa-45b3-8f94-91c8d4ad259d"
 		)
 	)
 	(group "Battery measure"
 		(uuid "4c2d8491-21ca-49e7-a7ca-8a059dc0512c")
-		(members "01a1632a-4494-425f-8bfa-a22590ab1bfe" "085c882f-1bb4-459d-9e1c-9250b48794e3" "0adf879c-eb8b-4c46-81f3-66c6669b075a" "1174ea63-3371-405c-9f83-7dd70283e64e" "3f61a930-cb54-42bd-8b53-48d12871af7d" "43314168-9079-41fe-8bd7-dce66d7759e2" "51b8e777-dd06-4ead-a455-c9b7de8d0276" "62807a24-3356-486c-ba7c-6c9b0e8f622c" "6bb62f8c-7b52-46f8-be97-1ecb883931b8" "71b75022-83c3-49cb-a007-e61a1c72b47a" "72e5b850-c661-45f7-b2eb-a2b0d9d62b5a" "826ee8be-fc77-4f54-9c5e-fac2083f9f5e" "8c44f7e0-565e-40d6-bf9c-b0a27429b722" "8f119b7e-c6ec-4215-88d3-1da4e7433c30" "8fe07f7c-d939-4e26-93d0-428196af077a" "9282cd76-8311-4006-9749-3bb967505169" "a2d546d7-dff4-4aa5-98c1-f3cb8fc0550c" "a5a7058a-d24b-4740-b553-558d39f4a8d1" "ae1dd615-7793-4880-a8a0-3db09557d7b2" "b680c3bb-db43-4d21-afb8-9375e7462bdb" "bc49cd6c-4213-470f-93af-ca94d23df8d9" "c6c3c4ca-860b-4f54-ac49-74e788f0e9e7" "d1903057-e4b6-440a-959e-3594d07cabac" "ed5c58b7-acb6-4e6b-87ef-ec63cac7ffc5" "118e6b78-b3d9-4e7c-ac74-5741b21384d8" "f6efc0ad-7c72-467f-9429-91976a4d146c"
+		(members "01a1632a-4494-425f-8bfa-a22590ab1bfe" "085c882f-1bb4-459d-9e1c-9250b48794e3"
+			"0adf879c-eb8b-4c46-81f3-66c6669b075a" "1174ea63-3371-405c-9f83-7dd70283e64e"
+			"118e6b78-b3d9-4e7c-ac74-5741b21384d8" "3f61a930-cb54-42bd-8b53-48d12871af7d"
+			"43314168-9079-41fe-8bd7-dce66d7759e2" "51b8e777-dd06-4ead-a455-c9b7de8d0276"
+			"62807a24-3356-486c-ba7c-6c9b0e8f622c" "6bb62f8c-7b52-46f8-be97-1ecb883931b8"
+			"71b75022-83c3-49cb-a007-e61a1c72b47a" "72e5b850-c661-45f7-b2eb-a2b0d9d62b5a"
+			"826ee8be-fc77-4f54-9c5e-fac2083f9f5e" "8c44f7e0-565e-40d6-bf9c-b0a27429b722"
+			"8f119b7e-c6ec-4215-88d3-1da4e7433c30" "8fe07f7c-d939-4e26-93d0-428196af077a"
+			"9282cd76-8311-4006-9749-3bb967505169" "a2d546d7-dff4-4aa5-98c1-f3cb8fc0550c"
+			"a5a7058a-d24b-4740-b553-558d39f4a8d1" "ae1dd615-7793-4880-a8a0-3db09557d7b2"
+			"b680c3bb-db43-4d21-afb8-9375e7462bdb" "bc49cd6c-4213-470f-93af-ca94d23df8d9"
+			"c6c3c4ca-860b-4f54-ac49-74e788f0e9e7" "d1903057-e4b6-440a-959e-3594d07cabac"
+			"ed5c58b7-acb6-4e6b-87ef-ec63cac7ffc5" "f6efc0ad-7c72-467f-9429-91976a4d146c"
 		)
 	)
 	(group "Charger"
 		(uuid "5a02a3f6-df9f-42d0-b88c-4049139b32c1")
-		(members "01566e25-a994-4aad-887e-549ba7f7a2f1" "02d88812-5e69-4513-b420-deeec61ab7c3" "09ffbd63-e28b-42be-ad02-d30e0d536b61" "30d7d406-b1d4-4fea-a718-cf3729ace9a6" "37a6cc51-57c2-4e92-8df1-76d387257100" "4191c4fc-ba74-4743-93ce-67ec60f4446c" "552f25ad-d721-4dc5-8ddf-6b1668c9d1ec" "55f274c0-8a45-4c43-aa64-3acee3b79341" "5d8904a6-8892-438a-a3b1-05a131e7c00b" "70e7eaaf-4a10-4007-8d1b-4b52fb9117d1" "75cef13a-3c87-4b32-bba6-e9d09529400c" "7e702278-0dfb-4855-a7ac-6073945a241b" "85f3dc34-4f87-41bd-a9c0-85d9445a2c75" "8666ff5a-a1b8-4cdb-a2f7-a4994403d8bb" "931c2726-afd1-4f9f-a289-ea35f86985d4" "95e6e483-8c38-4a02-953e-6fd7e2b1294b" "98426c96-e700-4ab8-a4fb-797cb66064a3" "b658c5a5-f6c9-4965-bcc8-7341523d3043" "befdeed3-39f6-4d70-9915-57c823a6d787" "c135d8b1-7857-472b-b59f-13d8285e1624" "c2349045-4762-454c-b18c-e7c0c96a2032" "c5f7e4eb-811d-4dfb-966e-bf25be70e250" "d59d4fe0-0670-4be8-a267-b256f172aaf8" "dfc03cab-77a6-44ba-921b-60aa9f0f9ec9" "e32e334c-12d5-492f-9480-b36f607c6698" "ece82d2d-cbc6-4e46-8f95-68d0b3e9c7b9" "fd21bfcc-f8fd-4910-8d17-d7765ae81c40" "0a1a4164-d736-4c43-979f-a876a19545a2" "1357bdfd-398b-4377-8021-98c10983b53b" "643acb65-c93e-4e96-9229-81d751523347" "711b6f50-d1b4-4afc-9363-8b1a10109407" "a7bc2c42-956c-4ec4-8a5f-26a6d8466b45" "46230042-3d86-4173-ad5f-a795279b784f" "8724b63e-0cde-4397-95bc-660e943f6529" "875829da-530c-4e0c-a4d9-c60eb8f3d19f" "9652e90b-b769-494d-8b0b-897e87d60d3c" "d3a9a8ef-f936-48c4-931e-48156b71c012" "db4566e8-d445-4d32-9d61-fc3b6d83a6f9" "7e0d22eb-98b5-4f45-a7d9-11ccff378e9c" "9c72fa83-8285-4413-80c6-f1d05b678ea1"
+		(members "01566e25-a994-4aad-887e-549ba7f7a2f1" "02d88812-5e69-4513-b420-deeec61ab7c3"
+			"09ffbd63-e28b-42be-ad02-d30e0d536b61" "0a1a4164-d736-4c43-979f-a876a19545a2"
+			"1357bdfd-398b-4377-8021-98c10983b53b" "30d7d406-b1d4-4fea-a718-cf3729ace9a6"
+			"37a6cc51-57c2-4e92-8df1-76d387257100" "4191c4fc-ba74-4743-93ce-67ec60f4446c"
+			"46230042-3d86-4173-ad5f-a795279b784f" "552f25ad-d721-4dc5-8ddf-6b1668c9d1ec"
+			"55f274c0-8a45-4c43-aa64-3acee3b79341" "5d8904a6-8892-438a-a3b1-05a131e7c00b"
+			"643acb65-c93e-4e96-9229-81d751523347" "70e7eaaf-4a10-4007-8d1b-4b52fb9117d1"
+			"711b6f50-d1b4-4afc-9363-8b1a10109407" "75cef13a-3c87-4b32-bba6-e9d09529400c"
+			"7e0d22eb-98b5-4f45-a7d9-11ccff378e9c" "7e702278-0dfb-4855-a7ac-6073945a241b"
+			"85f3dc34-4f87-41bd-a9c0-85d9445a2c75" "8666ff5a-a1b8-4cdb-a2f7-a4994403d8bb"
+			"8724b63e-0cde-4397-95bc-660e943f6529" "875829da-530c-4e0c-a4d9-c60eb8f3d19f"
+			"931c2726-afd1-4f9f-a289-ea35f86985d4" "95e6e483-8c38-4a02-953e-6fd7e2b1294b"
+			"9652e90b-b769-494d-8b0b-897e87d60d3c" "98426c96-e700-4ab8-a4fb-797cb66064a3"
+			"9c72fa83-8285-4413-80c6-f1d05b678ea1" "a7bc2c42-956c-4ec4-8a5f-26a6d8466b45"
+			"b658c5a5-f6c9-4965-bcc8-7341523d3043" "befdeed3-39f6-4d70-9915-57c823a6d787"
+			"c135d8b1-7857-472b-b59f-13d8285e1624" "c2349045-4762-454c-b18c-e7c0c96a2032"
+			"c5f7e4eb-811d-4dfb-966e-bf25be70e250" "d3a9a8ef-f936-48c4-931e-48156b71c012"
+			"d59d4fe0-0670-4be8-a267-b256f172aaf8" "db4566e8-d445-4d32-9d61-fc3b6d83a6f9"
+			"dfc03cab-77a6-44ba-921b-60aa9f0f9ec9" "e32e334c-12d5-492f-9480-b36f607c6698"
+			"ece82d2d-cbc6-4e46-8f95-68d0b3e9c7b9" "fd21bfcc-f8fd-4910-8d17-d7765ae81c40"
 		)
 	)
 	(group "Unlock"
 		(uuid "6786bdb6-ccb6-4d72-9be0-7ad37bd8c658")
-		(members "0eb94a6a-0d98-4075-a3be-3ae5a7b863e9" "1158c219-0a76-43e7-8b27-e59d9154c1de" "1c03bd0d-60f9-44f7-96c8-e50deccaf157" "3a5fc903-09df-4043-ad3b-3b9bc86f05bd" "407d1441-41f6-4489-9fd1-252cee243ce7" "472d0200-f28a-4476-be3e-26d280b46511" "4d47f1c5-7397-4efb-a96f-ecb3e3a7148d" "56f95108-19d7-49c3-9187-71089fda0d43" "7257f89b-8d40-466f-82b7-25e018e3af34" "7761c235-e46a-4147-a81a-fb4f08f5cd48" "94f5269b-9571-442b-ad14-5f178f80ede2" "b04acc78-7ae6-4a62-a2bb-3325bc8f551d" "c8d8504d-8daf-4ee7-a967-a8fbdddc912b" "d59f46e4-c4b9-4ab0-a69c-d9c383733dbf" "da42191b-7f2b-4ca1-ab9e-cf4e38f262c8" "f59cde2b-6eef-4504-8d83-0240e990922f" "f6cee5cc-9f66-4e1b-b236-ec0e723ce1da" "3ebe4f87-b7e2-427d-a295-96e8e1699ef6" "c80e2fab-2b4b-4e3f-99cd-cae0c26c2c69" "d7b7e442-6a06-4de3-bfda-4d4728e52c8f" "fd3d5d0d-fd1b-4497-adba-8b14d32ab171" "141e4793-568d-4c43-8ecd-e7cd7f51e494" "38fb3bda-7adb-4fcb-972a-c72c3f96d3be" "68710346-f7bd-4163-8b11-9b0f4092fc7f" "7feafa58-ce6a-4069-9909-b0b0d559ddf2" "cb2cf4ad-0ead-469a-b096-79340c56e4e7" "9f9730bb-48ca-4dec-a6fa-dd9576887a33" "5b1a56a5-502a-429b-9c08-32aa2272a017" "2f07eeb7-be17-40d9-94aa-3f33fd91f87d" "936b879b-48b3-4cc8-b798-755a2739d8df"
+		(members "0eb94a6a-0d98-4075-a3be-3ae5a7b863e9" "1158c219-0a76-43e7-8b27-e59d9154c1de"
+			"141e4793-568d-4c43-8ecd-e7cd7f51e494" "1c03bd0d-60f9-44f7-96c8-e50deccaf157"
+			"2f07eeb7-be17-40d9-94aa-3f33fd91f87d" "38fb3bda-7adb-4fcb-972a-c72c3f96d3be"
+			"3a5fc903-09df-4043-ad3b-3b9bc86f05bd" "3ebe4f87-b7e2-427d-a295-96e8e1699ef6"
+			"407d1441-41f6-4489-9fd1-252cee243ce7" "472d0200-f28a-4476-be3e-26d280b46511"
+			"4d47f1c5-7397-4efb-a96f-ecb3e3a7148d" "56f95108-19d7-49c3-9187-71089fda0d43"
+			"5b1a56a5-502a-429b-9c08-32aa2272a017" "68710346-f7bd-4163-8b11-9b0f4092fc7f"
+			"7257f89b-8d40-466f-82b7-25e018e3af34" "7761c235-e46a-4147-a81a-fb4f08f5cd48"
+			"7feafa58-ce6a-4069-9909-b0b0d559ddf2" "936b879b-48b3-4cc8-b798-755a2739d8df"
+			"94f5269b-9571-442b-ad14-5f178f80ede2" "9f9730bb-48ca-4dec-a6fa-dd9576887a33"
+			"b04acc78-7ae6-4a62-a2bb-3325bc8f551d" "c80e2fab-2b4b-4e3f-99cd-cae0c26c2c69"
+			"c8d8504d-8daf-4ee7-a967-a8fbdddc912b" "cb2cf4ad-0ead-469a-b096-79340c56e4e7"
+			"d59f46e4-c4b9-4ab0-a69c-d9c383733dbf" "d7b7e442-6a06-4de3-bfda-4d4728e52c8f"
+			"da42191b-7f2b-4ca1-ab9e-cf4e38f262c8" "f59cde2b-6eef-4504-8d83-0240e990922f"
+			"f6cee5cc-9f66-4e1b-b236-ec0e723ce1da" "fd3d5d0d-fd1b-4497-adba-8b14d32ab171"
 		)
 	)
 	(group "USB or battery switch"
 		(uuid "76fb7cdb-1613-4f52-8c79-29e600aa502a")
-		(members "02ef9681-2310-4921-9b14-b35a78b9b75f" "05847048-1ab4-476f-8394-11c6a5d19032" "05a254c2-5678-4c29-86f0-089d36999943" "0ba6db2d-3c41-436b-8a5d-aa11a2e45da9" "0c2c429a-3050-4b30-a29c-7f9964b9a1b0" "0c41b3f6-5c46-4df4-b68a-130b39f2c252" "112622a5-5bfd-447e-8cd7-ccaaa62e8a83" "12f3a3ca-2980-4fed-b96b-c490f34b65ee" "13838492-b5b5-4575-a626-faacd9febe63" "1841a26a-975b-4931-8756-3e33855f5356" "186e653f-7138-437a-8c75-e5162ebf6b56" "26a2f457-f33b-4534-a18d-5bd7ac294a0c" "27b0f0b9-4dcd-4b50-8a7d-60c45c3b0b23" "35d1f97b-1d67-4ce3-8be4-7f6daa368292" "42e790d8-8325-4931-8f45-e0b9f2d2d284" "49f1d961-8c94-4237-8caa-dd3dd2c1bf44" "53f17cb0-08ae-4d62-a837-ced71fcf8da8" "62544d8d-6a93-49d9-b95b-2d198a9feef9" "63a6c7ea-fd09-4873-a9f1-d41fa3e2e098" "65ad788e-41d2-4727-87e9-280239207f2b" "6cd4fe1d-2f79-4e0b-909d-cd673e503bec" "6e289a14-302c-4860-ba1a-7bb700f1109e" "704aacf7-c340-4318-8441-ea4d558858d8" "72262733-9bf8-44be-b8e4-0c530b85be69" "7310c915-e0dc-460d-a29f-5d7a53175b64" "7330c884-df08-420b-acf5-293e8a1a5e89" "7af7c760-9dfc-44e1-937b-3d003792900d" "7cda7457-3160-4619-b6f5-1950fa60ca2a" "7dd25721-f76f-4a40-8a36-c3446310492e" "7df9e5f6-bd51-4183-b4bd-4512eafc86c8" "822a9c92-63b5-4f3a-9bd2-548ec5e40698" "88b5e89b-808f-451d-90b4-369b67d5695b" "905b950d-6a6a-4f82-9f03-c1d6449522f1" "9122928f-a69b-4865-8f4c-c6871b8428b2" "95c6190c-9df8-4626-80cb-6e206a4c8b7f" "97213b7c-a209-4ea3-a2e8-4e004a7190df" "9af46e75-4108-4d40-a2b0-fae7cf123653" "a34c3519-21b5-4b20-9229-ccf07689f757" "a6f1a1ee-325f-4735-8ab6-37d4f135f0b3" "a9a53056-3b9d-40d2-89ed-bc79a7391c51" "ab605f96-9665-4058-9cf5-e03db7a9d9b1" "b65d674d-0025-4587-b87c-cd067dc474b9" "cf6d7a43-b851-4ca2-af77-691d89d2b7cf" "f2be8482-f7c3-4ad0-b54d-36e53ab70cec" "f7a9a863-1b3a-4edb-9b84-5f4b75151056" "facb8be4-9d67-4f5b-95a0-7fb1c02d2c04" "32b18e23-ad6a-4e2d-89d5-8ad08f10a0be" "e10ad878-4aef-4cc0-8c58-2e7b15dabc81" "4d455a22-7f1a-4fae-87cf-1921f48af1a9" "e3f091cd-e067-4aa1-b261-8c48f11d6d2d"
+		(members "02ef9681-2310-4921-9b14-b35a78b9b75f" "05847048-1ab4-476f-8394-11c6a5d19032"
+			"05a254c2-5678-4c29-86f0-089d36999943" "0ba6db2d-3c41-436b-8a5d-aa11a2e45da9"
+			"0c2c429a-3050-4b30-a29c-7f9964b9a1b0" "0c41b3f6-5c46-4df4-b68a-130b39f2c252"
+			"112622a5-5bfd-447e-8cd7-ccaaa62e8a83" "12f3a3ca-2980-4fed-b96b-c490f34b65ee"
+			"13838492-b5b5-4575-a626-faacd9febe63" "1841a26a-975b-4931-8756-3e33855f5356"
+			"186e653f-7138-437a-8c75-e5162ebf6b56" "26a2f457-f33b-4534-a18d-5bd7ac294a0c"
+			"27b0f0b9-4dcd-4b50-8a7d-60c45c3b0b23" "32b18e23-ad6a-4e2d-89d5-8ad08f10a0be"
+			"35d1f97b-1d67-4ce3-8be4-7f6daa368292" "42e790d8-8325-4931-8f45-e0b9f2d2d284"
+			"49f1d961-8c94-4237-8caa-dd3dd2c1bf44" "4d455a22-7f1a-4fae-87cf-1921f48af1a9"
+			"53f17cb0-08ae-4d62-a837-ced71fcf8da8" "62544d8d-6a93-49d9-b95b-2d198a9feef9"
+			"63a6c7ea-fd09-4873-a9f1-d41fa3e2e098" "65ad788e-41d2-4727-87e9-280239207f2b"
+			"6cd4fe1d-2f79-4e0b-909d-cd673e503bec" "6e289a14-302c-4860-ba1a-7bb700f1109e"
+			"704aacf7-c340-4318-8441-ea4d558858d8" "72262733-9bf8-44be-b8e4-0c530b85be69"
+			"7310c915-e0dc-460d-a29f-5d7a53175b64" "7330c884-df08-420b-acf5-293e8a1a5e89"
+			"7af7c760-9dfc-44e1-937b-3d003792900d" "7cda7457-3160-4619-b6f5-1950fa60ca2a"
+			"7dd25721-f76f-4a40-8a36-c3446310492e" "7df9e5f6-bd51-4183-b4bd-4512eafc86c8"
+			"822a9c92-63b5-4f3a-9bd2-548ec5e40698" "88b5e89b-808f-451d-90b4-369b67d5695b"
+			"905b950d-6a6a-4f82-9f03-c1d6449522f1" "9122928f-a69b-4865-8f4c-c6871b8428b2"
+			"95c6190c-9df8-4626-80cb-6e206a4c8b7f" "97213b7c-a209-4ea3-a2e8-4e004a7190df"
+			"9af46e75-4108-4d40-a2b0-fae7cf123653" "a34c3519-21b5-4b20-9229-ccf07689f757"
+			"a6f1a1ee-325f-4735-8ab6-37d4f135f0b3" "a9a53056-3b9d-40d2-89ed-bc79a7391c51"
+			"ab605f96-9665-4058-9cf5-e03db7a9d9b1" "b65d674d-0025-4587-b87c-cd067dc474b9"
+			"cf6d7a43-b851-4ca2-af77-691d89d2b7cf" "e10ad878-4aef-4cc0-8c58-2e7b15dabc81"
+			"e3f091cd-e067-4aa1-b261-8c48f11d6d2d" "f2be8482-f7c3-4ad0-b54d-36e53ab70cec"
+			"f7a9a863-1b3a-4edb-9b84-5f4b75151056" "facb8be4-9d67-4f5b-95a0-7fb1c02d2c04"
+		)
+	)
+	(group "Regulator"
+		(uuid "814a2feb-1c24-404a-940b-a519030e4db6")
+		(members "00645fa3-5482-43a3-bd42-653667499818" "00f799a9-cf5f-4ba9-9b4c-221b528fcc0c"
+			"03c067f6-2455-4516-b12b-011d348e80ee" "04e87116-2acb-4384-adab-8984d0ef42a8"
+			"055e3f3e-90a4-4e87-99f9-04970c1035b8" "0bd09f21-093a-4011-9912-a7d9710d7fc6"
+			"0fd78df8-8e7d-40b4-b4d8-10be16080bda" "16c039c9-3182-4721-83ca-8da3cea42294"
+			"16de31c9-b5b1-48dd-a6fa-5ea38bca0075" "19a84c11-5a4f-47e5-aa22-07d83ef93570"
+			"1cdeba15-8bc2-4b5c-aab7-3aa47e76dcfb" "1d0a899f-ce34-41f7-a373-3714fdd36454"
+			"28ae2160-499e-4bce-9de1-67b384294858" "28e8c94f-daac-4b46-a261-22e7eddaf0ce"
+			"3f530c01-410d-419c-b733-e37c88bbff1c" "41dabec4-5891-4224-9feb-de06406a27a5"
+			"45320eb2-bec8-49d9-af35-184c480d7f05" "57abbd4e-b73b-4b11-bf92-2bce5037af7e"
+			"5b021d7a-a394-4695-aa61-e99860f74990" "68699bb4-3909-4bb5-b2c9-f646aedb35dd"
+			"68dc6b92-038c-4acf-91e7-b7e130fa4696" "8e0c5028-b209-4a1f-9300-0381d3fa675c"
+			"8e5401a8-af3c-4ac9-8209-9d670d8d54ba" "8f29f3e9-1e53-4c3a-988f-4388e8d1878c"
+			"97c67ced-4866-4122-babc-c6971a7a583f" "9b47e486-446f-4293-864b-79ba7ef147a9"
+			"aaae7d16-b02f-4cc5-8204-cd6304c0c32f" "bc891476-c2c0-49bf-88ed-a7cfa665928c"
+			"c2bdf802-b682-4de6-bd10-cd09d3bf88da" "c59c8838-b2ec-41c2-8482-3b8b0c36a0a7"
+			"ca8832c3-a97c-441f-bcd6-1dbf3e8a130d" "cb2c79c0-3987-4c8f-8635-0f6871ed9491"
+			"d8846cc9-8ac2-4b8f-b842-e4259ef00fb5" "de829bad-fe37-417b-bc9b-bd97db0a9f8d"
+			"e10f6bd0-1bf4-4521-9f61-2c27df18d815" "e3ba14c4-3ff8-4893-9f4e-921626382980"
+			"e8255895-d9f5-46c3-9de5-2e7bf3d8178e" "f2a89815-b310-45a5-bb2f-bb9c933c3793"
+			"f6f529cb-960b-4787-8a1b-fcdccb75da48" "f74f6c0c-a93d-469e-8704-de424347e38e"
 		)
 	)
 	(group "Button A"
 		(uuid "98ec6ff2-e442-4324-8300-05b56ad5ff32")
-		(members "0b811566-3109-418c-8a70-805fdd377841" "28a6ce1f-c14b-4c0b-aa5c-af5dedae14bf" "30949ec1-3b14-4d61-8e7f-6a809d60c97f" "3eef9a82-be34-4913-b8cd-5d33fd684c07" "3f11b2c3-999f-4af2-8683-36cafe94ca64" "57432380-01a3-4c7e-a750-a3628cbcd659" "5c4c1390-c8ea-4735-abea-bc43e6c161e0" "5d5d167f-2444-4550-b2d5-62583aa7c4c5" "87c4f702-ff39-46fd-b744-298ddab187a8" "8c58419b-4ca0-47f8-a459-7b43086346c1" "9297eb4b-f8ce-4760-beb0-873b528ac0a4" "92cf3558-19b5-4db2-928a-fee5e071fe18" "a30a8e1d-b22d-47fe-934d-785196f0f5b7" "a8ce3937-cfee-4a96-aac2-c6263aabc0d9" "aeedf81d-bc3b-43a7-9654-1a0777f837a1" "ccea2f0b-8e8e-4d3b-9973-e44e83cd4123" "d7d0b8fc-854e-41d3-8e19-5d122b92d323" "fae4215a-c606-408c-86dd-586f97813b5c" "25de73a6-e8cd-4ff8-9a3d-aaee80c3bbd2" "283ee09a-71d2-4be2-bf1b-d754cbad71ee" "f9afb965-b17d-4d25-9cbf-f41124b098d3" "22e55a1c-04ba-450f-8d11-fecca5d4f499" "4b01df87-acfa-426e-900e-a3168bd21acd" "75072339-b3cb-42c6-90b7-781dfc56ee4f" "d1479952-a4a6-46f1-9746-1bb658623b29" "1f2e6495-42a5-44a2-ab3e-6509bbb1cfd8" "dde97188-f8d2-4ed0-9c5c-48151b5df95a"
+		(members "0b811566-3109-418c-8a70-805fdd377841" "1f2e6495-42a5-44a2-ab3e-6509bbb1cfd8"
+			"22e55a1c-04ba-450f-8d11-fecca5d4f499" "25de73a6-e8cd-4ff8-9a3d-aaee80c3bbd2"
+			"283ee09a-71d2-4be2-bf1b-d754cbad71ee" "28a6ce1f-c14b-4c0b-aa5c-af5dedae14bf"
+			"30949ec1-3b14-4d61-8e7f-6a809d60c97f" "3eef9a82-be34-4913-b8cd-5d33fd684c07"
+			"3f11b2c3-999f-4af2-8683-36cafe94ca64" "4b01df87-acfa-426e-900e-a3168bd21acd"
+			"57432380-01a3-4c7e-a750-a3628cbcd659" "5c4c1390-c8ea-4735-abea-bc43e6c161e0"
+			"5d5d167f-2444-4550-b2d5-62583aa7c4c5" "75072339-b3cb-42c6-90b7-781dfc56ee4f"
+			"87c4f702-ff39-46fd-b744-298ddab187a8" "8c58419b-4ca0-47f8-a459-7b43086346c1"
+			"9297eb4b-f8ce-4760-beb0-873b528ac0a4" "92cf3558-19b5-4db2-928a-fee5e071fe18"
+			"a30a8e1d-b22d-47fe-934d-785196f0f5b7" "a8ce3937-cfee-4a96-aac2-c6263aabc0d9"
+			"aeedf81d-bc3b-43a7-9654-1a0777f837a1" "ccea2f0b-8e8e-4d3b-9973-e44e83cd4123"
+			"d1479952-a4a6-46f1-9746-1bb658623b29" "d7d0b8fc-854e-41d3-8e19-5d122b92d323"
+			"dde97188-f8d2-4ed0-9c5c-48151b5df95a" "f9afb965-b17d-4d25-9cbf-f41124b098d3"
+			"fae4215a-c606-408c-86dd-586f97813b5c"
 		)
 	)
 	(group "Screen boost"
@@ -34976,7 +35655,52 @@
 	)
 	(group "Frontlight"
 		(uuid "d2d03bbc-5d9a-45fe-93b2-e36fd9a8cdb4")
-		(members "411cf202-ef42-45ed-940a-15ed8aeddb8d" "54293915-bf99-4944-b0f9-5b5b0c202e9d" "5e316d08-373d-4543-9c38-bc6bbc9b5fec" "6e30f6e2-7c49-453c-bfcb-3732feb40df2" "fdc422b9-d9ed-47d2-a1f1-5921607906f4" "6f9ab6d1-50c4-48fd-86e9-f2fcb2b81625" "ab8cf8d7-0d21-440a-b0b2-a72775d9804a" "0cb07464-cc64-4a44-a7a8-84c2bc9aeff8" "2ab0be28-3ea9-4d7e-852d-08919863fe56" "5370fab7-169f-4f0b-a473-a5a6ca4666a6" "672b86a2-b44d-4f7b-a5cf-204a3254d3ea" "88db3c82-a51f-47de-81f3-5e0f06f4504a" "98a5173d-d190-4e6a-a0e9-fac7c4f5eb99" "e6dd1e79-964a-4978-8c4a-db0c830cc7f6" "f635f764-2edf-42c3-a7d0-2d0f81b3ead3" "feec5607-9718-4b4e-90f4-384f78c4f24c" "034ce39e-b88d-422c-a5b9-d1a90cab1168" "3834f2f3-29e8-433e-bdfd-4c2e13b0fe20" "3a261a11-7d9b-4628-8e0e-877bb9975481" "906bc900-7e8f-476e-ae67-80c0ca219078" "c37636f9-5ff8-4985-9768-cdf9d96e18b5" "d9664db7-7a2e-4254-9853-6da3ed84b4a8" "2b5af3dc-db46-4c46-af06-4b8cbd922708" "b5062a06-a3bf-4d77-8a43-35bfd07d8c0d" "cb7c684f-bdd0-457e-ad15-478993836c57" "e6ec33c5-6aff-4ba8-81a9-8a69f3c544d1" "907c4fd5-1ffa-4c46-83c4-37e77295eb19" "efbbc009-6834-43d5-b948-38542d8afc9f" "40cf72d9-30d2-4d31-9868-cc3d44b9b866" "6d6e377d-5ebb-408d-9957-8f9293f314b9" "7134c350-186f-4629-8629-a4261f771e06" "9842818e-6b0a-485a-9f15-4dda3ca86dd6" "f7030a18-9680-4fc9-954c-14154f8d4bd4" "76f17bed-7b5d-410d-9d59-794512277569" "8861635e-0140-4246-bcbb-1f4c9910eacc" "ae2eef80-264a-4329-ac36-79ff753176ca" "c9d8958f-f95f-453b-af5e-9ce5e2e39521" "d3835ac3-8309-4bf2-bf5c-17d3ba969e28" "d7d7539a-58ff-4770-8666-571c7157ce41" "07829aea-b26f-4998-92c0-62415009bc37" "aaea223b-8e20-4d99-8fbf-3ee1331c9f46" "c2287875-72a6-4f88-ace1-8bc285cf1708" "1f865a91-8851-4489-b62a-27570460aec7" "b64b5b79-f9d8-40a3-ba14-daa25cdaa349" "e5d52e6e-c65a-465e-b294-9d1512386760"
+		(members "034ce39e-b88d-422c-a5b9-d1a90cab1168" "047ab66f-1fd6-4a49-a24d-39566e43e227"
+			"07829aea-b26f-4998-92c0-62415009bc37" "0cb07464-cc64-4a44-a7a8-84c2bc9aeff8"
+			"1f865a91-8851-4489-b62a-27570460aec7" "2ab0be28-3ea9-4d7e-852d-08919863fe56"
+			"314afa38-0d16-4c60-9d1e-690de2c4ec94" "31537e12-cfe5-46b3-a998-dc6c7cd68d8a"
+			"3834f2f3-29e8-433e-bdfd-4c2e13b0fe20" "40cf72d9-30d2-4d31-9868-cc3d44b9b866"
+			"411cf202-ef42-45ed-940a-15ed8aeddb8d" "4a652737-6001-4a94-ab20-63dae717fc45"
+			"5370fab7-169f-4f0b-a473-a5a6ca4666a6" "54293915-bf99-4944-b0f9-5b5b0c202e9d"
+			"597767cf-d4fa-4bd9-9ba2-03ac249fc448" "5e316d08-373d-4543-9c38-bc6bbc9b5fec"
+			"64bfd20e-3d41-4d81-8dc6-58fadce84a7f" "672b86a2-b44d-4f7b-a5cf-204a3254d3ea"
+			"6d6e377d-5ebb-408d-9957-8f9293f314b9" "6f9ab6d1-50c4-48fd-86e9-f2fcb2b81625"
+			"7134c350-186f-4629-8629-a4261f771e06" "76f17bed-7b5d-410d-9d59-794512277569"
+			"8861635e-0140-4246-bcbb-1f4c9910eacc" "88db3c82-a51f-47de-81f3-5e0f06f4504a"
+			"8ad91796-8908-4e5c-98e6-ee3c349ddfe2" "9842818e-6b0a-485a-9f15-4dda3ca86dd6"
+			"98a5173d-d190-4e6a-a0e9-fac7c4f5eb99" "aaea223b-8e20-4d99-8fbf-3ee1331c9f46"
+			"ab8cf8d7-0d21-440a-b0b2-a72775d9804a" "ac74a040-a74e-4f81-a56a-d5d921264b24"
+			"ae2eef80-264a-4329-ac36-79ff753176ca" "b5062a06-a3bf-4d77-8a43-35bfd07d8c0d"
+			"bd2844fd-4e5d-4fa2-9e3c-20e8d5e41e07" "c2287875-72a6-4f88-ace1-8bc285cf1708"
+			"c9d8958f-f95f-453b-af5e-9ce5e2e39521" "d3835ac3-8309-4bf2-bf5c-17d3ba969e28"
+			"d7d7539a-58ff-4770-8666-571c7157ce41" "d8bc8bcf-06a7-4e9e-89b9-d24b4c066b51"
+			"d9664db7-7a2e-4254-9853-6da3ed84b4a8" "dd58d810-4946-423e-a2c5-70ba4be81ade"
+			"e5d52e6e-c65a-465e-b294-9d1512386760" "e6dd1e79-964a-4978-8c4a-db0c830cc7f6"
+			"e72fbd5f-89e3-47e6-a928-a24384ce1dbb" "f635f764-2edf-42c3-a7d0-2d0f81b3ead3"
+			"f7030a18-9680-4fc9-954c-14154f8d4bd4" "feec5607-9718-4b4e-90f4-384f78c4f24c"
+		)
+	)
+	(group "USB detect and power-on"
+		(uuid "f2e362ee-f3fb-41e2-aad8-684aeb52f0fb")
+		(members "0656e6a9-a234-4485-ac4c-eb6d6998ceb9" "199c77ff-7a2e-4285-9865-93917c5f800f"
+			"21e60e74-4b32-4cb6-acaf-78c3bc7cf501" "338babbd-ed08-44b4-ae7f-d7a0980c077d"
+			"33cd7eb5-3ed1-4ed5-a965-e054ad136238" "39029cb8-25ed-4b14-8792-13265f369a01"
+			"453144db-8bea-40c2-9ed5-832548ce1de1" "4becf4f9-7b14-4b71-b5e8-acb0b6f15cd3"
+			"513da20c-1494-4d20-b122-7793114f1a65" "62dd53c2-2150-4fe1-a137-de3690b0e990"
+			"63f5b392-029a-425f-a8ca-e717f9648d77" "692f6307-3e99-444f-82da-c1b40500dc04"
+			"6a7bfc05-b352-48b6-8fc8-4722ffb3bb81" "6b8feb2c-deee-428b-b9a1-8dc7d84c266c"
+			"6d73f1d8-d190-4f6b-929b-6f3f019bab3d" "76525a70-6d3f-4bca-81a8-11bc108124fe"
+			"7c30c4e9-7c9e-4bbe-9751-814f18595ad2" "7f0eee37-cace-4271-a334-70e6abe44917"
+			"85304edf-135a-47d3-8945-d83f9b228bd3" "857212d6-21fb-4a4a-a2b6-462d616af48c"
+			"8782a248-ca1f-46d2-92a7-7d1c1e4c8380" "8dbb0d59-c3b8-48dc-a4f7-2d14931e6f79"
+			"8dc1e8ec-c242-4a4f-947d-9ad387fbeb01" "942e072c-b68f-462d-9e0c-7a895b5a553f"
+			"9ac18a96-6e58-4a4a-8770-2df914e7cc07" "aeefe0a1-7777-418b-a38e-adcb6a3b3f61"
+			"b1110531-3551-4119-8e9b-a539ca23ca17" "b86cba3f-fb14-4ec4-9c3d-554080ee3815"
+			"ba9dd259-7a27-4462-8f86-c33f6e1455ee" "bfd9cb78-a6ad-40e6-a132-492948408bb6"
+			"c3905876-5154-493f-a45a-898d5aa3560b" "c5dbbbec-47c7-4982-add8-3f92ccef55ca"
+			"c710a695-579d-4973-8b98-2a7791791e4f" "ca5ac029-f145-43a6-a2f5-845919bb9656"
+			"dd8e9430-869e-42bd-9cb3-62507e302119" "ee3206c0-e2d1-4620-9e5d-2316541ed05d"
+			"f6ab91b1-d89b-415a-b92f-26f6f70f5797"
 		)
 	)
 	(group ""

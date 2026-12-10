@@ -22337,6 +22337,10 @@
 		(uuid "81bd3e52-eb2d-4f87-a80f-024f406dbcf2")
 	)
 	(no_connect
+		(at 190.5 111.76)
+		(uuid "868560f1-15e9-40d4-a071-c0f5dda070d9")
+	)
+	(no_connect
 		(at 190.5 119.38)
 		(uuid "883057e2-1c51-4f6d-b8a6-54a8e967d408")
 	)
@@ -22397,16 +22401,12 @@
 		(uuid "ffffe84d-a4d5-4328-a5fc-2ffd8531d0f7")
 	)
 	(no_connect
-		(at 190.5 111.76)
-		(uuid "868560f1-15e9-40d4-a071-c0f5dda070d9")
+		(at 190.5 76.2)
+		(uuid "883eb1f5-a9a9-41cc-a358-33354f8c452e")
 	)
 	(no_connect
-		(at 190.5 129.54)
-		(uuid "239f9d22-4d19-4ceb-971c-b8f1d320befa")
-	)
-	(no_connect
-		(at 190.5 132.08)
-		(uuid "2fba3561-d58e-4de2-8b81-5543b8995a39")
+		(at 190.5 78.74)
+		(uuid "5be918c6-d380-4f8f-9e5a-6335107d852d")
 	)
 	(wire
 		(pts
@@ -22550,6 +22550,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 132.08) (xy 193.04 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c9c9923-71bd-438e-ad07-5c864853b1ac")
+	)
+	(wire
+		(pts
 			(xy 76.2 218.44) (xy 76.2 220.98)
 		)
 		(stroke
@@ -22587,16 +22597,6 @@
 			(type default)
 		)
 		(uuid "13fc4981-4c2a-476a-bc85-e8225949b525")
-	)
-	(wire
-		(pts
-			(xy 190.5 76.2) (xy 193.04 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "146c6049-6eba-424b-99f9-0062cfcf0920")
 	)
 	(wire
 		(pts
@@ -23160,6 +23160,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 129.54) (xy 193.04 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5153b4fb-1774-4d1f-a492-fbec0b46d95b")
+	)
+	(wire
+		(pts
 			(xy 353.06 74.93) (xy 365.76 74.93)
 		)
 		(stroke
@@ -23277,16 +23287,6 @@
 			(type default)
 		)
 		(uuid "60639f13-da0f-4704-a57b-67381b6a6689")
-	)
-	(wire
-		(pts
-			(xy 190.5 78.74) (xy 193.04 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "616a0bc8-f0f5-4431-840b-a6f795399641")
 	)
 	(wire
 		(pts
@@ -25088,16 +25088,6 @@
 		)
 		(uuid "198b18d5-a6b2-4511-a004-6fa2b9427ccb")
 	)
-	(label "BTN_C"
-		(at 193.04 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "19ff381f-c208-44bc-b76e-92e37a8ac38e")
-	)
 	(label "USB_C_D-"
 		(at 254 63.5 0)
 		(effects
@@ -25117,16 +25107,6 @@
 			(justify left bottom)
 		)
 		(uuid "2157f7f3-7129-49c7-a812-ad4782215781")
-	)
-	(label "FL_PWM"
-		(at 193.04 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "23659d64-455f-4732-8d05-dad6fd5eec65")
 	)
 	(label "EPD_RST"
 		(at 203.2 96.52 180)
@@ -25598,6 +25578,16 @@
 		)
 		(uuid "d112d9f9-8e0f-4f8f-85f5-f0c3d0a8475c")
 	)
+	(label "BTN_C"
+		(at 193.04 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1ade8b5-5a60-4624-b9ba-a11d275c2b32")
+	)
 	(label "QSPI_SS"
 		(at 104.14 106.68 0)
 		(effects
@@ -25677,6 +25667,16 @@
 			(justify left bottom)
 		)
 		(uuid "ebac3265-1c89-44a9-a9ae-bd0e8ac33665")
+	)
+	(label "FL_PWM"
+		(at 193.04 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f3c347cd-c83c-406d-b49f-e3b6c31b4efe")
 	)
 	(label "PREVGL"
 		(at 172.72 264.16 180)

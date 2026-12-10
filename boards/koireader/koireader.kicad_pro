@@ -668,6 +668,10 @@
     "netclass_assignments": {},
     "netclass_patterns": [
       {
+        "netclass": "Core",
+        "pattern": "+1V1"
+      },
+      {
         "netclass": "Power",
         "pattern": "VBUS"
       },
@@ -685,23 +689,11 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/PREVGH"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "/PREVGL"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "Net-(D9-A)"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "Net-(D7-K)"
-      },
-      {
-        "netclass": "Power",
         "pattern": "/EPD_RESE"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(D10-A)"
       },
       {
         "netclass": "Power",
@@ -712,8 +704,20 @@
         "pattern": "Net-(J5-Pin_5)"
       },
       {
-        "netclass": "Core",
-        "pattern": "+1V1"
+        "netclass": "Default",
+        "pattern": "/PREVGH"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/PREVGL"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D9-A)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D7-K)"
       }
     ]
   },

@@ -672,6 +672,22 @@
         "pattern": "+1V1"
       },
       {
+        "netclass": "Default",
+        "pattern": "/PREVGH"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "/PREVGL"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D9-A)"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "Net-(D7-K)"
+      },
+      {
         "netclass": "Power",
         "pattern": "VBUS"
       },
@@ -682,10 +698,6 @@
       {
         "netclass": "Power",
         "pattern": "+BATT"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "+3V3"
       },
       {
         "netclass": "Power",
@@ -705,19 +717,7 @@
       },
       {
         "netclass": "Default",
-        "pattern": "/PREVGH"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/PREVGL"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D9-A)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D7-K)"
+        "pattern": "+3V3"
       }
     ]
   },

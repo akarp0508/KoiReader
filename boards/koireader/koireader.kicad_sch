@@ -37756,7 +37756,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "33R"
 			(at 250.2 254.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37799,7 +37799,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F470JT5E"
+		(property "MPN" "0805W8F330JT5E"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -37821,7 +37821,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17714"
+		(property "LCSC" "C17634"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)

@@ -25,7 +25,7 @@ BOARD = ROOT / "boards/koireader/koireader.kicad_pcb"
 HARDWARE = ROOT / "mech/hardware"
 ASSEMBLY = ROOT / "mech/koireader_assembly.sc"
 # KiCad's page origin of the board's lower left corner (x, y in mm); the unit must be given
-ORIGIN = "100x107mm"
+ORIGIN = "100x108mm"
 
 
 def kicad_cli():

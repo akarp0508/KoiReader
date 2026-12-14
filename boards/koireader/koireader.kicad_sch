@@ -22309,10 +22309,6 @@
 		(uuid "0748c567-6243-4cf6-be3f-452d70a98b41")
 	)
 	(no_connect
-		(at 190.5 78.74)
-		(uuid "46eb1de0-666e-480e-8374-482be2109856")
-	)
-	(no_connect
 		(at 264.16 261.62)
 		(uuid "481e5b06-6a3b-4cb1-81c8-9cc96a117cbb")
 	)
@@ -22323,6 +22319,10 @@
 	(no_connect
 		(at 139.7 147.32)
 		(uuid "56830746-989a-4724-9f0d-df471de9d90e")
+	)
+	(no_connect
+		(at 190.5 78.74)
+		(uuid "5be918c6-d380-4f8f-9e5a-6335107d852d")
 	)
 	(no_connect
 		(at 190.5 73.66)
@@ -22341,8 +22341,16 @@
 		(uuid "81bd3e52-eb2d-4f87-a80f-024f406dbcf2")
 	)
 	(no_connect
+		(at 190.5 111.76)
+		(uuid "868560f1-15e9-40d4-a071-c0f5dda070d9")
+	)
+	(no_connect
 		(at 190.5 119.38)
 		(uuid "883057e2-1c51-4f6d-b8a6-54a8e967d408")
+	)
+	(no_connect
+		(at 190.5 76.2)
+		(uuid "883eb1f5-a9a9-41cc-a358-33354f8c452e")
 	)
 	(no_connect
 		(at 175.26 208.28)
@@ -22359,10 +22367,6 @@
 	(no_connect
 		(at 139.7 144.78)
 		(uuid "95953063-9868-44c7-91a8-9368a25ca0d9")
-	)
-	(no_connect
-		(at 190.5 116.84)
-		(uuid "96d76bca-8874-4213-b2f6-314c6dce7cab")
 	)
 	(no_connect
 		(at 190.5 124.46)
@@ -22387,10 +22391,6 @@
 	(no_connect
 		(at 190.5 127)
 		(uuid "cf27e804-289f-4148-b2ea-8a6c8b2fcc7d")
-	)
-	(no_connect
-		(at 190.5 76.2)
-		(uuid "ded53894-e67c-4139-90b3-22b48e2d86cb")
 	)
 	(no_connect
 		(at 190.5 114.3)
@@ -22667,6 +22667,16 @@
 			(type default)
 		)
 		(uuid "19ac03f3-5b1b-4774-8963-60467b127219")
+	)
+	(wire
+		(pts
+			(xy 190.5 137.16) (xy 203.2 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19b6b8ad-3956-4b35-8c40-30eb54264cac")
 	)
 	(wire
 		(pts
@@ -23070,7 +23080,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 104.14) (xy 193.04 104.14)
+			(xy 190.5 104.14) (xy 203.2 104.14)
 		)
 		(stroke
 			(width 0)
@@ -23147,6 +23157,16 @@
 			(type default)
 		)
 		(uuid "51069ada-cb99-4fd6-8351-f1d227c81bcf")
+	)
+	(wire
+		(pts
+			(xy 190.5 129.54) (xy 203.2 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5153b4fb-1774-4d1f-a492-fbec0b46d95b")
 	)
 	(wire
 		(pts
@@ -23290,16 +23310,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 132.08) (xy 193.04 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "640e2a10-a3ad-48f4-bae8-8ec88aa6e077")
-	)
-	(wire
-		(pts
 			(xy 45.72 139.7) (xy 45.72 142.24)
 		)
 		(stroke
@@ -23390,7 +23400,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 106.68) (xy 193.04 106.68)
+			(xy 190.5 106.68) (xy 203.2 106.68)
 		)
 		(stroke
 			(width 0)
@@ -23487,16 +23497,6 @@
 			(type default)
 		)
 		(uuid "73f844d0-0026-496e-8bbb-a0a0f4a3245a")
-	)
-	(wire
-		(pts
-			(xy 190.5 134.62) (xy 193.04 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7409191f-aa36-4563-8592-e4494ca058eb")
 	)
 	(wire
 		(pts
@@ -23650,6 +23650,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 134.62) (xy 203.2 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "878a3930-b3e1-4d3f-ad19-e54ebb224b3f")
+	)
+	(wire
+		(pts
 			(xy 175.26 213.36) (xy 172.72 213.36)
 		)
 		(stroke
@@ -23697,6 +23707,16 @@
 			(type default)
 		)
 		(uuid "8c9cb9e1-d402-4227-b8b5-8cf1fab2dbbb")
+	)
+	(wire
+		(pts
+			(xy 190.5 132.08) (xy 203.2 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d260f17-8cb3-40ff-8032-9229168722d3")
 	)
 	(wire
 		(pts
@@ -23827,16 +23847,6 @@
 			(type default)
 		)
 		(uuid "979b95ec-c095-43d7-992b-14b0aae298e3")
-	)
-	(wire
-		(pts
-			(xy 190.5 129.54) (xy 193.04 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9808d4cd-3fc9-4dc3-9d0e-539e1bc4b10d")
 	)
 	(wire
 		(pts
@@ -24340,16 +24350,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 111.76) (xy 193.04 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3acd3df-0e51-4145-986c-2621c5cd9f3f")
-	)
-	(wire
-		(pts
 			(xy 243.84 66.04) (xy 246.38 66.04)
 		)
 		(stroke
@@ -24550,6 +24550,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 116.84) (xy 203.2 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0d3f003-7385-4115-8a90-9b3a088b1c99")
+	)
+	(wire
+		(pts
 			(xy 175.26 266.7) (xy 172.72 266.7)
 		)
 		(stroke
@@ -24557,16 +24567,6 @@
 			(type default)
 		)
 		(uuid "e1accacc-966e-4bd0-b34a-1d712599ba21")
-	)
-	(wire
-		(pts
-			(xy 190.5 137.16) (xy 203.2 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1f62a5b-6601-4941-86e6-e7af4ebf1905")
 	)
 	(wire
 		(pts
@@ -24890,7 +24890,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 109.22) (xy 193.04 109.22)
+			(xy 190.5 109.22) (xy 203.2 109.22)
 		)
 		(stroke
 			(width 0)
@@ -25028,6 +25028,16 @@
 		)
 		(uuid "ffde34d8-15a8-4a12-b7ea-6672e2a40377")
 	)
+	(label "CHG_STAT"
+		(at 203.2 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ad21215-30e6-4f84-b2ac-b78fa63914a2")
+	)
 	(label "USB_C_D+"
 		(at 254 66.04 0)
 		(effects
@@ -25067,6 +25077,16 @@
 			(justify left bottom)
 		)
 		(uuid "17b0ef51-3b49-43ad-a76a-5cdba02fd1fe")
+	)
+	(label "BTN_A"
+		(at 203.2 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "198b18d5-a6b2-4511-a004-6fa2b9427ccb")
 	)
 	(label "USB_C_D-"
 		(at 254 63.5 0)
@@ -25108,16 +25128,6 @@
 		)
 		(uuid "2a11c82e-185c-400b-8b94-86736c6ad1f7")
 	)
-	(label "BTN_A"
-		(at 193.04 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3086fd8d-5236-42e2-85ae-5d323e63d8f7")
-	)
 	(label "QSPI_SCLK"
 		(at 104.14 109.22 0)
 		(effects
@@ -25137,16 +25147,6 @@
 			(justify left bottom)
 		)
 		(uuid "408df9d4-6941-4257-a279-8fc73f520795")
-	)
-	(label "VBUS_SENSE"
-		(at 193.04 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "42b31de1-c22d-4b3d-b873-e678a60a5ffa")
 	)
 	(label "EPD_DC"
 		(at 172.72 233.68 180)
@@ -25258,6 +25258,16 @@
 		)
 		(uuid "70dc0e86-1752-417b-971c-cc1f582c9f56")
 	)
+	(label "BTN_UNLOCK"
+		(at 203.2 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "70f37623-578f-4cf3-be0a-00faff72dc29")
+	)
 	(label "QSPI_SD0"
 		(at 104.14 111.76 0)
 		(effects
@@ -25287,6 +25297,16 @@
 			(justify left bottom)
 		)
 		(uuid "7a9e2b13-5fb8-4e64-a19d-32322e1a8277")
+	)
+	(label "PWR_HOLD"
+		(at 203.2 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7bd504bc-9a3a-4eb8-91a0-3b9c9e9d62f7")
 	)
 	(label "PWR_EN"
 		(at 358.14 50.8 0)
@@ -25328,6 +25348,16 @@
 		)
 		(uuid "870ea54f-aa32-4cea-ad03-440c908361f6")
 	)
+	(label "BTN_B"
+		(at 203.2 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "878ced28-e4ca-49b0-9c0c-48636993df11")
+	)
 	(label "EPD_SCK"
 		(at 172.72 238.76 180)
 		(effects
@@ -25337,16 +25367,6 @@
 			(justify right bottom)
 		)
 		(uuid "879cd602-cd3d-4e88-ac1a-03c8b96695f0")
-	)
-	(label "BTN_UNLOCK"
-		(at 203.2 137.16 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8e44ce70-feb3-4300-94ca-f2e858148b7b")
 	)
 	(label "EPD_VSH1"
 		(at 172.72 256.54 180)
@@ -25408,16 +25428,6 @@
 		)
 		(uuid "9f6b353b-9606-40d4-8791-c758b950847f")
 	)
-	(label "PWR_HOLD"
-		(at 193.04 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a7b15d7c-7132-4300-9b59-f14cb55be0ae")
-	)
 	(label "EPD_CS"
 		(at 203.2 91.44 180)
 		(effects
@@ -25437,6 +25447,16 @@
 			(justify right bottom)
 		)
 		(uuid "af8a256c-d95d-4e00-8c45-c982478b892c")
+	)
+	(label "VBUS_SENSE"
+		(at 203.2 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b054a80d-7bef-47b4-80eb-c5e3958fa4da")
 	)
 	(label "EPD_SCK"
 		(at 203.2 88.9 180)
@@ -25558,6 +25578,16 @@
 		)
 		(uuid "d112d9f9-8e0f-4f8f-85f5-f0c3d0a8475c")
 	)
+	(label "BTN_C"
+		(at 203.2 137.16 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1ade8b5-5a60-4624-b9ba-a11d275c2b32")
+	)
 	(label "QSPI_SS"
 		(at 104.14 106.68 0)
 		(effects
@@ -25608,26 +25638,6 @@
 		)
 		(uuid "dedaf795-4526-4f92-8f1e-49af39d8ba49")
 	)
-	(label "BTN_B"
-		(at 193.04 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "df566d1d-4306-422e-97f5-261fa329cd14")
-	)
-	(label "CHG_STAT"
-		(at 193.04 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e57acad0-4043-4760-8065-8d0d2370707d")
-	)
 	(label "PWR_HOLD"
 		(at 223.52 198.12 180)
 		(effects
@@ -25658,15 +25668,15 @@
 		)
 		(uuid "ebac3265-1c89-44a9-a9ae-bd0e8ac33665")
 	)
-	(label "BTN_C"
-		(at 193.04 109.22 0)
+	(label "FL_PWM"
+		(at 203.2 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "f598113e-447b-471b-8c5a-b9ad98bb2276")
+		(uuid "f3c347cd-c83c-406d-b49f-e3b6c31b4efe")
 	)
 	(label "PREVGL"
 		(at 172.72 264.16 180)
@@ -25707,16 +25717,6 @@
 			(justify left bottom)
 		)
 		(uuid "fd9e7b92-1163-480f-a436-44ca0e27fdbd")
-	)
-	(label "FL_PWM"
-		(at 193.04 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fec4ba67-f535-4cc5-9f6e-0efd07dfc35b")
 	)
 	(label "EPD_BUSY"
 		(at 172.72 228.6 180)
@@ -25818,7 +25818,7 @@
 	(symbol
 		(lib_name "R_Small_US_11")
 		(lib_id "Device:R_Small_US")
-		(at 378.46 45.72 0)
+		(at 378.46 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25827,8 +25827,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "083eff5c-ce19-4e6e-90b8-4eb0e737d441")
-		(property "Reference" "R16"
-			(at 379.96 44.62 0)
+		(property "Reference" "R20"
+			(at 379.96 78.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25839,7 +25839,7 @@
 			)
 		)
 		(property "Value" "22kR"
-			(at 379.96 47.12 0)
+			(at 379.96 81.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25850,7 +25850,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 378.46 45.72 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -25861,7 +25861,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 378.46 45.72 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25872,7 +25872,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 378.46 45.72 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25883,7 +25883,7 @@
 			)
 		)
 		(property "MPN" "0402WGF2202TCE"
-			(at 378.46 45.72 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -25894,7 +25894,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 378.46 45.72 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -25905,7 +25905,7 @@
 			)
 		)
 		(property "LCSC" "C25768"
-			(at 378.46 45.72 0)
+			(at 378.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -25924,7 +25924,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "R16")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -26939,7 +26939,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Small")
-		(at 353.06 35.56 270)
+		(at 353.06 69.85 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26948,8 +26948,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23f22026-4c03-4dbf-be40-d44cb7daf705")
-		(property "Reference" "D1"
-			(at 345.5 32.24 90)
+		(property "Reference" "D3"
+			(at 345.5 66.53 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26959,7 +26959,7 @@
 			)
 		)
 		(property "Value" "1N4148WS"
-			(at 345.5 34.74 90)
+			(at 345.5 69.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26969,7 +26969,7 @@
 			)
 		)
 		(property "Footprint" "koireader:D_SOD-323"
-			(at 353.06 35.56 0)
+			(at 353.06 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -26980,7 +26980,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 35.56 90)
+			(at 353.06 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26991,7 +26991,7 @@
 			)
 		)
 		(property "Description" "Diode, small symbol"
-			(at 353.06 35.56 0)
+			(at 353.06 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27002,7 +27002,7 @@
 			)
 		)
 		(property "MPN" "1N4148WS"
-			(at 353.06 35.56 0)
+			(at 353.06 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27013,7 +27013,7 @@
 			)
 		)
 		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 353.06 35.56 0)
+			(at 353.06 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27024,7 +27024,7 @@
 			)
 		)
 		(property "LCSC" "C2128"
-			(at 353.06 35.56 0)
+			(at 353.06 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27043,7 +27043,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "D1")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -27521,7 +27521,7 @@
 	(symbol
 		(lib_name "R_Small_US_14")
 		(lib_id "Device:R_Small_US")
-		(at 368.3 74.93 90)
+		(at 368.3 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27530,8 +27530,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2be0637b-c223-4fad-8de3-0377ac6c9778")
-		(property "Reference" "R19"
-			(at 364.3 72.63 90)
+		(property "Reference" "R15"
+			(at 364.3 38.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27541,7 +27541,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 372.2 72.63 90)
+			(at 372.2 38.34 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27551,7 +27551,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 368.3 74.93 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27562,7 +27562,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 74.93 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27573,7 +27573,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 368.3 74.93 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27584,7 +27584,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 368.3 74.93 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27595,7 +27595,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 368.3 74.93 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27606,7 +27606,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 368.3 74.93 0)
+			(at 368.3 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -27625,7 +27625,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "R19")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -28302,7 +28302,7 @@
 	(symbol
 		(lib_name "R_Small_US_10")
 		(lib_id "Device:R_Small_US")
-		(at 368.3 40.64 90)
+		(at 368.3 74.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28311,8 +28311,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34bf5674-85a1-4891-84c2-9c60613661d1")
-		(property "Reference" "R15"
-			(at 364.3 38.34 90)
+		(property "Reference" "R19"
+			(at 364.3 72.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28322,7 +28322,7 @@
 			)
 		)
 		(property "Value" "10kR"
-			(at 372.2 38.34 90)
+			(at 372.2 72.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28332,7 +28332,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 368.3 40.64 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28343,7 +28343,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 40.64 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28354,7 +28354,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 368.3 40.64 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28365,7 +28365,7 @@
 			)
 		)
 		(property "MPN" "0402WGF1002TCE"
-			(at 368.3 40.64 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28376,7 +28376,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 368.3 40.64 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28387,7 +28387,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 368.3 40.64 0)
+			(at 368.3 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28406,7 +28406,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "R15")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -28649,7 +28649,7 @@
 	(symbol
 		(lib_name "R_Small_US_15")
 		(lib_id "Device:R_Small_US")
-		(at 378.46 80.01 0)
+		(at 378.46 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28658,8 +28658,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38bc31ab-2bd9-4164-9259-a40fa0053c81")
-		(property "Reference" "R20"
-			(at 379.96 78.91 0)
+		(property "Reference" "R16"
+			(at 379.96 44.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28670,7 +28670,7 @@
 			)
 		)
 		(property "Value" "22kR"
-			(at 379.96 81.41 0)
+			(at 379.96 47.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28681,7 +28681,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 378.46 80.01 0)
+			(at 378.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28692,7 +28692,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 378.46 80.01 0)
+			(at 378.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28703,7 +28703,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 378.46 80.01 0)
+			(at 378.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28714,7 +28714,7 @@
 			)
 		)
 		(property "MPN" "0402WGF2202TCE"
-			(at 378.46 80.01 0)
+			(at 378.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28725,7 +28725,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
-			(at 378.46 80.01 0)
+			(at 378.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28736,7 +28736,7 @@
 			)
 		)
 		(property "LCSC" "C25768"
-			(at 378.46 80.01 0)
+			(at 378.46 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -28755,7 +28755,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "R20")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -31308,7 +31308,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Small")
-		(at 353.06 69.85 270)
+		(at 353.06 35.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31317,8 +31317,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "57cdac26-acac-485a-9267-c76f5cf38607")
-		(property "Reference" "D3"
-			(at 345.5 66.53 90)
+		(property "Reference" "D1"
+			(at 345.5 32.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31328,7 +31328,7 @@
 			)
 		)
 		(property "Value" "1N4148WS"
-			(at 345.5 69.03 90)
+			(at 345.5 34.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31338,7 +31338,7 @@
 			)
 		)
 		(property "Footprint" "koireader:D_SOD-323"
-			(at 353.06 69.85 0)
+			(at 353.06 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31349,7 +31349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 69.85 90)
+			(at 353.06 35.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31360,7 +31360,7 @@
 			)
 		)
 		(property "Description" "Diode, small symbol"
-			(at 353.06 69.85 0)
+			(at 353.06 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31371,7 +31371,7 @@
 			)
 		)
 		(property "MPN" "1N4148WS"
-			(at 353.06 69.85 0)
+			(at 353.06 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31382,7 +31382,7 @@
 			)
 		)
 		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 353.06 69.85 0)
+			(at 353.06 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31393,7 +31393,7 @@
 			)
 		)
 		(property "LCSC" "C2128"
-			(at 353.06 69.85 0)
+			(at 353.06 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -31412,7 +31412,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "D3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -37756,7 +37756,7 @@
 				)
 			)
 		)
-		(property "Value" "47R"
+		(property "Value" "33R"
 			(at 250.2 254.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37799,7 +37799,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F470JT5E"
+		(property "MPN" "0805W8F330JT5E"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -37821,7 +37821,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17714"
+		(property "LCSC" "C17634"
 			(at 246.38 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -39538,7 +39538,7 @@
 	(symbol
 		(lib_name "SW_Push_1")
 		(lib_id "Switch:SW_Push")
-		(at 342.9 40.64 0)
+		(at 342.9 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39547,8 +39547,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d76f94d2-bc26-46d3-8fa7-0494704db000")
-		(property "Reference" "SW1"
-			(at 344.17 38.1 0)
+		(property "Reference" "SW3"
+			(at 344.17 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39558,8 +39558,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "A"
-			(at 342.9 42.164 0)
+		(property "Value" "C"
+			(at 342.9 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39569,7 +39569,7 @@
 			)
 		)
 		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
-			(at 342.9 40.64 0)
+			(at 342.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39580,7 +39580,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 35.56 0)
+			(at 342.9 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39591,7 +39591,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 342.9 40.64 0)
+			(at 342.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39602,7 +39602,7 @@
 			)
 		)
 		(property "MPN" "SKRTLAE010"
-			(at 342.9 40.64 0)
+			(at 342.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39613,7 +39613,7 @@
 			)
 		)
 		(property "Manufacturer" "ALPSALPINE"
-			(at 342.9 40.64 0)
+			(at 342.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39624,7 +39624,7 @@
 			)
 		)
 		(property "LCSC" "C110293"
-			(at 342.9 40.64 0)
+			(at 342.9 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -39643,7 +39643,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW1")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -40803,7 +40803,7 @@
 	(symbol
 		(lib_name "SW_Push_3")
 		(lib_id "Switch:SW_Push")
-		(at 342.9 74.93 0)
+		(at 342.9 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -40812,8 +40812,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e68bbcde-7e2e-428f-9f65-7c08bb25e106")
-		(property "Reference" "SW3"
-			(at 344.17 72.39 0)
+		(property "Reference" "SW1"
+			(at 344.17 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40823,8 +40823,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 342.9 76.454 0)
+		(property "Value" "A"
+			(at 342.9 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40834,7 +40834,7 @@
 			)
 		)
 		(property "Footprint" "koireader:SW_Push_1P1T-MP_NO_Horizontal_Alps_SKRTLAE010"
-			(at 342.9 74.93 0)
+			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40845,7 +40845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 69.85 0)
+			(at 342.9 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40856,7 +40856,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 342.9 74.93 0)
+			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40867,7 +40867,7 @@
 			)
 		)
 		(property "MPN" "SKRTLAE010"
-			(at 342.9 74.93 0)
+			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40878,7 +40878,7 @@
 			)
 		)
 		(property "Manufacturer" "ALPSALPINE"
-			(at 342.9 74.93 0)
+			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40889,7 +40889,7 @@
 			)
 		)
 		(property "LCSC" "C110293"
-			(at 342.9 74.93 0)
+			(at 342.9 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -40908,7 +40908,7 @@
 		(instances
 			(project "koireader"
 				(path "/f42d2fdb-41f3-41d5-8aa4-0a10cf4b8776"
-					(reference "SW3")
+					(reference "SW1")
 					(unit 1)
 				)
 			)

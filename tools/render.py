@@ -80,8 +80,8 @@ def explode_script():
         move_part(f"screw {place}:1", 52)
     for bodies, offset in [(["case_front"], [0, 0, 36]),
                            (["case_back"], [0, 0, -38]),
-                           (["button_a", "button_b", "button_c"], [0, -12, 0]),
-                           (["unlock_button"], [0, 12, 0])]:
+                           (["button_a", "button_b", "button_c"], [0, 12, 0]),
+                           (["unlock_button"], [0, -12, 0])]:
         step("solid.move", bodies=bodies, translate=offset)
     return steps
 

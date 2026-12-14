@@ -37,7 +37,7 @@ The behaviour below is the plan the firmware will follow.
 
 ## Electronics
 
-A 2-layer, 1.0 mm board of 88 × 48 mm in `boards/koireader/` (KiCad).
+A 4-layer, 1.0 mm board of 88 × 48 mm in `boards/koireader/` (KiCad).
 
 | Parts side | Screen side |
 |---|---|
@@ -175,7 +175,7 @@ seam runs round them. The models are in `mech/` (SolidCraft).
 
 | Part | Quantity | Notes |
 |---|---|---|
-| Assembled board | 1 | 2 layers, 1.0 mm, 88 × 48 mm; the fab places every component |
+| Assembled board | 1 | 4 layers, 1.0 mm, 88 × 48 mm; the fab places every component |
 | Good Display GDEY029T94-FL03 | 1 | the version with the frontlight |
 | LiPo cell with protection and bare wires | 1 | about 600 mAh and no bigger than 40 × 30 × 5 mm |
 | M2 × 6 socket head cap screws, black | 4 | standard machine screws, 1.5 mm hex |

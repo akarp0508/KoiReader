@@ -60,8 +60,9 @@ stock; only the battery wires are soldered by hand. The design review in
 
 ### Frontlight
 
-The panel's four LEDs take at most 60 mA at 2.8–3.3 V. A 47 Ω resistor from the
-battery rail sets the maximum, and PWM dims below it.
+The panel's four LEDs take at most 60 mA at 2.8–3.3 V. R23, a 33 Ω resistor from the
+battery rail, sets the maximum (about 58 mA from USB, 42 mA at 4.2 V), and PWM dims
+below it.
 
 These are estimates, not measurements: the panel specification gives no
 brightness figure.
@@ -73,7 +74,9 @@ brightness figure.
 | Medium, about 35% | 7.5 mA | 25–45 cd/m² |
 | High, 100% | 21 mA | 65–135 cd/m² |
 
-Currents are for a battery at 3.8 V. The maximum is about 29 mA on a full
+Currents are for a battery at 3.8 V and were worked out for the earlier 47 Ω
+resistor; R23 is now 33 Ω, so they are higher and need
+recalculating. The maximum is about 29 mA on a full
 battery, and about 39 mA typical (47 mA worst case) on USB. Low should be
 enough to read in total darkness.
 
@@ -167,7 +170,7 @@ seam runs round them. The models are in `mech/` (SolidCraft).
 > Before ordering:
 > - some parts carry a per-part loading fee at the fab: accept it or swap them
 > - check that the side-button rule is still in `koireader.kicad_dru`
-> - bench-test the frontlight to settle its resistor (47 Ω now)
+> - bench-test the frontlight to settle R23 (33 Ω now)
 > - confirm the battery's size, charging temperature range and wire side
 > - look over the routing around the USB-C
 

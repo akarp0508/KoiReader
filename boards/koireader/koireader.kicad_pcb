@@ -25996,6 +25996,14 @@
 		(uuid "5c8b6a65-de46-40b6-9437-bf9c8cc7c193")
 	)
 	(segment
+		(start 127.5 70)
+		(end 127.5 70.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "5e6b214a-0474-407c-a24c-02028c44397a")
+	)
+	(segment
 		(start 142.5 78.614576)
 		(end 143.06 79.174576)
 		(width 0.2)
@@ -26098,14 +26106,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "6f9ab6d1-50c4-48fd-86e9-f2fcb2b81625")
-	)
-	(segment
-		(start 127.5 70)
-		(end 127.5 70.49)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "70b32dd6-e11e-4e6f-85cd-6c1e3f462403")
 	)
 	(segment
 		(start 142.5 100.99)
@@ -26450,14 +26450,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "cf8ad682-31ae-4cfe-874b-a77055d6372c")
-	)
-	(segment
-		(start 127.5 70.49)
-		(end 127.49 70.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "d3cedac1-212a-4641-88fa-c3937a8e4033")
 	)
 	(segment
 		(start 142.5 77.5)
@@ -35164,15 +35156,15 @@
 			"1d22c08f-1cba-4a80-a8bb-61ec7241c7b6" "221dcad9-1c30-4cea-bede-d8768099bbcc"
 			"372c939f-71da-4152-9f36-58b27f64e857" "3b2b5d7b-ec91-42eb-be68-fa0c65f61704"
 			"498b3d03-e852-49fb-9145-81daab7bd2b9" "528aa55e-492e-4a12-a29a-f1a772d92b72"
-			"55e69d08-8422-4d7b-8af2-47c3e6cde31a" "6343dc5a-df33-4b1a-a5a6-dec274ed242e"
-			"685cba54-f45b-4512-b1e0-7fd791ad708a" "6d33693c-0abb-4297-903b-a0014609a4f1"
-			"722a8864-5bba-40f8-91fa-92a5c904b09c" "866e3c5e-4a24-46f2-b4a2-2553d08bcaf5"
-			"8bcf90c2-8b8c-4568-afb4-9ca245e2ad64" "95c59551-2531-4c2c-9466-133ca1cf711f"
-			"97a700f4-8abe-48a6-b3b0-abb977114a53" "97ec2370-61df-4991-a0ca-ce63fd6ddfd5"
-			"9d18c56f-6ed5-4d0b-a22c-610dddebf2bd" "b2ee99fb-8d6b-470c-93c3-acc811671ed1"
-			"b55eed80-54c1-4080-82d2-f8a2962fc6ec" "bcd064e2-d4a0-4480-82ae-3029f1ef4b47"
-			"cf9a290f-9608-49e2-8e86-a4ab5ea49198" "d704007e-87f1-4771-bfd9-2ae7c737e852"
-			"f0c7a13d-354f-42a8-b95c-66aba424af38"
+			"55e69d08-8422-4d7b-8af2-47c3e6cde31a" "5e6b214a-0474-407c-a24c-02028c44397a"
+			"6343dc5a-df33-4b1a-a5a6-dec274ed242e" "685cba54-f45b-4512-b1e0-7fd791ad708a"
+			"6d33693c-0abb-4297-903b-a0014609a4f1" "722a8864-5bba-40f8-91fa-92a5c904b09c"
+			"866e3c5e-4a24-46f2-b4a2-2553d08bcaf5" "8bcf90c2-8b8c-4568-afb4-9ca245e2ad64"
+			"95c59551-2531-4c2c-9466-133ca1cf711f" "97a700f4-8abe-48a6-b3b0-abb977114a53"
+			"97ec2370-61df-4991-a0ca-ce63fd6ddfd5" "9d18c56f-6ed5-4d0b-a22c-610dddebf2bd"
+			"b2ee99fb-8d6b-470c-93c3-acc811671ed1" "b55eed80-54c1-4080-82d2-f8a2962fc6ec"
+			"bcd064e2-d4a0-4480-82ae-3029f1ef4b47" "cf9a290f-9608-49e2-8e86-a4ab5ea49198"
+			"d704007e-87f1-4771-bfd9-2ae7c737e852" "f0c7a13d-354f-42a8-b95c-66aba424af38"
 		)
 	)
 	(group "Microcontroller"
@@ -35343,9 +35335,8 @@
 		(members "411cf202-ef42-45ed-940a-15ed8aeddb8d" "54293915-bf99-4944-b0f9-5b5b0c202e9d"
 			"597767cf-d4fa-4bd9-9ba2-03ac249fc448" "5e316d08-373d-4543-9c38-bc6bbc9b5fec"
 			"64bfd20e-3d41-4d81-8dc6-58fadce84a7f" "6f9ab6d1-50c4-48fd-86e9-f2fcb2b81625"
-			"70b32dd6-e11e-4e6f-85cd-6c1e3f462403" "98372a53-7c80-4eef-abd4-3e9a39ebf7da"
-			"ab8cf8d7-0d21-440a-b0b2-a72775d9804a" "ae2eef80-264a-4329-ac36-79ff753176ca"
-			"b5062a06-a3bf-4d77-8a43-35bfd07d8c0d" "d3cedac1-212a-4641-88fa-c3937a8e4033"
+			"98372a53-7c80-4eef-abd4-3e9a39ebf7da" "ab8cf8d7-0d21-440a-b0b2-a72775d9804a"
+			"ae2eef80-264a-4329-ac36-79ff753176ca" "b5062a06-a3bf-4d77-8a43-35bfd07d8c0d"
 			"d7d7539a-58ff-4770-8666-571c7157ce41"
 		)
 	)

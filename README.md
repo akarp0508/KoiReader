@@ -21,8 +21,8 @@ The behaviour below is the plan the firmware will follow.
 
 | Control | Where (seen from the screen) | What it does |
 |---|---|---|
-| A, B, C | bottom edge, left to right | set in firmware, for example next page, previous page and menu |
-| Unlock | top edge, right | guards against presses in a pocket; how exactly is not decided |
+| A, B, C | top edge, left to right | set in firmware, for example next page, previous page and menu |
+| Unlock | bottom edge, right | guards against presses in a pocket; how exactly is not decided |
 | USB-C | right short edge | charges the battery and loads books |
 | RESET, BOOT | back, marked R and B | for installing firmware |
 
@@ -60,25 +60,24 @@ stock; only the battery wires are soldered by hand. The design review in
 
 ### Frontlight
 
-The panel's four LEDs take at most 60 mA at 2.8–3.3 V. R23, a 33 Ω resistor from the
-battery rail, sets the maximum (about 58 mA from USB, 42 mA at 4.2 V), and PWM dims
-below it.
+The panel's four LEDs take at most 60 mA at 2.8–3.3 V. R23, a 33 Ω resistor from
+the battery rail, sets the maximum, and PWM dims below it. The maximum is about
+21 mA at 3.5 V, 42 mA at 4.2 V and 58 mA on USB (4.7 V), just under the panel's
+60 mA rating.
 
 These are estimates, not measurements: the panel specification gives no
-brightness figure.
+brightness figure. The brightness column scales with current from an earlier
+estimate.
 
 | Level | Average current | Screen brightness |
 |---|---|---|
-| Very low, about 3% | under 1 mA | 2–4 cd/m² |
-| Low, about 10% | 2.5 mA | 8–17 cd/m² |
-| Medium, about 35% | 7.5 mA | 25–45 cd/m² |
-| High, 100% | 21 mA | 65–135 cd/m² |
+| Very low, about 3% | under 1 mA | 3–6 cd/m² |
+| Low, about 10% | 3 mA | 11–24 cd/m² |
+| Medium, about 35% | 10.5 mA | 36–64 cd/m² |
+| High, 100% | 30 mA | 93–193 cd/m² |
 
-Currents are for a battery at 3.8 V and were worked out for the earlier 47 Ω
-resistor; R23 is now 33 Ω, so they are higher and need
-recalculating. The maximum is about 29 mA on a full
-battery, and about 39 mA typical (47 mA worst case) on USB. Low should be
-enough to read in total darkness.
+Currents are for a battery at 3.8 V. Low should be enough to read in total
+darkness.
 
 ### Battery life
 
@@ -111,9 +110,9 @@ of the LEDs.
 | Level | Total current | Reading time |
 |---|---|---|
 | Very low | 21 mA | about 22 hours |
-| Low | 22.5 mA | about 21 hours |
-| Medium | 27.5 mA | about 17 hours |
-| High | 41 mA | about 11 hours |
+| Low | 23 mA | about 20 hours |
+| Medium | 30.5 mA | about 15 hours |
+| High | 50 mA | about 9 hours |
 
 At the lower levels the microcontroller uses far more than the light, so
 slowing its clock while it waits is the biggest saving available.
@@ -214,11 +213,11 @@ from it:
 
 | Function | GPIO |
 |---|---|
-| Buttons A, B, C, unlock | 12, 13, 14, 25 |
-| Power hold | 15 |
+| Buttons A, B, C, unlock | 23, 24, 25, 12 |
+| Power hold | 13 |
 | Frontlight PWM | 22 |
-| Charge status | 23 |
-| USB present | 24 |
+| Charge status | 17 |
+| USB present | 14 |
 | Battery voltage (half of it) | 26 (ADC0) |
 | Display SCK, MOSI, CS, DC, RST, BUSY | 6, 3, 7, 8, 9, 10 |
 
@@ -232,7 +231,8 @@ from it:
   accurate.
 - Charge status is open drain: enable its pull-up only while USB is present.
 - The frontlight gets brighter on a fuller battery and on USB; the battery
-  reading can be used to keep the levels steady.
+  reading can be used to keep the levels steady. On USB it reaches about 58 mA,
+  so cap the PWM duty at about 85 percent there to stay under the panel's 60 mA.
 
 ## Tools
 
